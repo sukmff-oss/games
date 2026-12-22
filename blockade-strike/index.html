@@ -1,0 +1,424 @@
+<!DOCTYPE html><html lang="zh-TW"><head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"/>
+<title>拯救台北101 · SAVE TAIPEI 101</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:100%; height:100%; overflow:hidden; background:#0a0c10;
+    font-family:"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    -webkit-user-select:none; user-select:none;
+    touch-action:none; overscroll-behavior:none;
+    -webkit-tap-highlight-color:transparent; }
+  #app { position:fixed; inset:0; }
+  canvas.game { display:block; transition:filter .25s; }
+
+  /* ============ HUD ============ */
+  #hud { position:fixed; inset:0; pointer-events:none; opacity:0; transition:opacity .5s; }
+  #hud.on { opacity:1; }
+
+  /* 准星 */
+  #crosshair { position:absolute; left:50%; top:50%; width:22px; height:22px;
+    transform:translate(-50%,-50%); }
+  #crosshair span { position:absolute; background:#fff; box-shadow:0 0 3px rgba(0,0,0,.8);
+    transition:all .08s; }
+  #crosshair .t{left:50%;top:0;width:2px;height:6px;transform:translateX(-50%)}
+  #crosshair .b{left:50%;bottom:0;width:2px;height:6px;transform:translateX(-50%)}
+  #crosshair .l{left:0;top:50%;width:6px;height:2px;transform:translateY(-50%)}
+  #crosshair .r{right:0;top:50%;width:6px;height:2px;transform:translateY(-50%)}
+  #crosshair.ads { opacity:0; }
+  /* 开镜红点 */
+  #reddot { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%);
+    width:10px; height:10px; border-radius:50%; display:none;
+    background:radial-gradient(circle,#ff2a2a 0%,#ff2a2a 35%,rgba(255,42,42,0) 70%);
+    box-shadow:0 0 8px 2px rgba(255,40,40,.55); }
+  #reddot.on { display:block; }
+  /* 命中标记 */
+  #hitmark { position:absolute; left:50%; top:50%; width:34px; height:34px;
+    transform:translate(-50%,-50%) rotate(0deg); opacity:0; }
+  #hitmark span { position:absolute; background:#ff3333; width:3px; height:11px;
+    box-shadow:0 0 4px rgba(255,0,0,.8); }
+  #hitmark .a{left:4px;top:2px;transform:rotate(-45deg)}
+  #hitmark .b{right:4px;top:2px;transform:rotate(45deg)}
+  #hitmark .c{left:4px;bottom:2px;transform:rotate(45deg)}
+  #hitmark .d{right:4px;bottom:2px;transform:rotate(-45deg)}
+  #hitmark.pop { animation:hitpop .28s ease-out; }
+  @keyframes hitpop { 0%{opacity:1;transform:translate(-50%,-50%) scale(1.35)}
+    100%{opacity:0;transform:translate(-50%,-50%) scale(.9)} }
+
+  /* 小地图 */
+  #minimap { position:absolute; left:22px; top:22px; width:168px; height:168px;
+    border-radius:6px; overflow:hidden; border:2px solid rgba(255,255,255,.16);
+    box-shadow:0 4px 18px rgba(0,0,0,.45); background:#20242c; }
+
+  /* 罗盘 + 比分 */
+  #topbar { position:absolute; left:50%; top:14px; transform:translateX(-50%);
+    width:460px; text-align:center; }
+  #compass { width:100%; height:26px; display:block; }
+  #scoreline { display:flex; justify-content:center; align-items:center; gap:14px;
+    margin-top:2px; color:#fff; font-weight:700; letter-spacing:1px;
+    text-shadow:0 1px 4px rgba(0,0,0,.7); font-size:15px; }
+  #scoreline .blue { color:#5db2ff; font-size:20px; }
+  #scoreline .red  { color:#ff6a5d; font-size:20px; }
+  #scoreline .mid  { font-size:12px; opacity:.85; font-weight:600; }
+
+  /* 击杀播报 */
+  #killfeed { position:absolute; right:22px; top:22px; display:flex;
+    flex-direction:column; gap:6px; align-items:flex-end; }
+  .feed { background:rgba(10,14,20,.62); border:1px solid rgba(255,255,255,.12);
+    border-radius:4px; padding:5px 12px; color:#e8ecf2; font-size:12.5px;
+    font-weight:600; letter-spacing:.4px; animation:feedin .25s ease-out; }
+  .feed .b{color:#5db2ff}.feed .r{color:#ff6a5d}.feed .w{color:#ffd27a;margin:0 7px}
+  @keyframes feedin { from{transform:translateX(30px);opacity:0} to{transform:none;opacity:1} }
+
+  /* 击杀中央提示 */
+  #killtoast { position:absolute; left:50%; top:26%; transform:translateX(-50%);
+    text-align:center; opacity:0; pointer-events:none; }
+  #killtoast .big { color:#fff; font-size:26px; font-weight:800; letter-spacing:6px;
+    text-shadow:0 2px 10px rgba(0,0,0,.8), 0 0 26px rgba(255,210,120,.35); }
+  #killtoast .pts { color:#ffd27a; font-size:17px; font-weight:700; letter-spacing:2px;
+    margin-top:6px; text-shadow:0 1px 6px rgba(0,0,0,.8); }
+  #killtoast.show { animation:toast 1.6s ease-out; }
+  @keyframes toast { 0%{opacity:0;transform:translateX(-50%) scale(.8)}
+    12%{opacity:1;transform:translateX(-50%) scale(1.06)}
+    22%{transform:translateX(-50%) scale(1)} 78%{opacity:1}
+    100%{opacity:0;transform:translateX(-50%) translateY(-14px)} }
+
+  /* 左下 血量 */
+  #hpbox { position:absolute; left:26px; bottom:26px; color:#fff; }
+  #hpnum { font-size:26px; font-weight:800; text-shadow:0 1px 5px rgba(0,0,0,.7); }
+  #hpnum small { font-size:11px; font-weight:600; opacity:.7; letter-spacing:2px;
+    display:block; margin-bottom:2px; }
+  #hpbar { width:190px; height:7px; background:rgba(255,255,255,.14);
+    border-radius:4px; margin-top:6px; overflow:hidden;
+    box-shadow:0 1px 6px rgba(0,0,0,.4); }
+  #hpfill { height:100%; width:100%; border-radius:4px;
+    background:linear-gradient(90deg,#e8e8e8,#ffffff); transition:width .18s, background .3s; }
+  #hpfill.low { background:linear-gradient(90deg,#d33,#f66); }
+
+  /* 右下 弹药 */
+  #ammobox { position:absolute; right:30px; bottom:24px; color:#fff;
+    text-align:right; text-shadow:0 1px 5px rgba(0,0,0,.7); }
+  #gears { font-size:11px; letter-spacing:1px; opacity:.85; margin-bottom:6px;
+    display:flex; gap:10px; justify-content:flex-end; }
+  #gears b { border:1px solid rgba(255,255,255,.35); border-radius:3px;
+    padding:1px 5px; font-weight:600; }
+  #ammo { font-size:38px; font-weight:800; line-height:1; }
+  #ammo small { font-size:16px; font-weight:600; opacity:.65; margin-left:6px; }
+  #ammo.reload { color:#ffb04a; animation:blink .5s infinite alternate; }
+  @keyframes blink { from{opacity:1} to{opacity:.45} }
+
+  /* 受击方向指示 */
+  .dmgdir { position:absolute; left:50%; top:50%; width:120px; height:120px;
+    margin:-60px 0 0 -60px; pointer-events:none; opacity:0; }
+  .dmgdir::before { content:""; position:absolute; left:50%; top:-38px;
+    transform:translateX(-50%); border:14px solid transparent;
+    border-bottom:26px solid rgba(255,255,255,.85); filter:blur(1px); }
+  .dmgdir.show { animation:ddir .8s ease-out; }
+  @keyframes ddir { 0%{opacity:1} 100%{opacity:0} }
+
+  /* 暗角 / 阵亡 */
+  #vignette { position:fixed; inset:0; pointer-events:none; opacity:0;
+    background:radial-gradient(ellipse at center, rgba(0,0,0,0) 42%, rgba(0,0,0,.6) 78%, rgba(0,0,0,.88) 100%);
+    transition:opacity .3s; }
+  #dmgflash { position:fixed; inset:0; pointer-events:none; opacity:0;
+    background:radial-gradient(ellipse at center, rgba(255,255,255,.1) 0%, rgba(255,255,255,.28) 100%); }
+
+  /* 狙击镜遮罩 */
+  #scope { position:fixed; inset:0; display:none; pointer-events:none;
+    background:radial-gradient(circle at center, transparent 0 31vmin, rgba(0,0,0,.97) 33vmin); }
+  #scope.on { display:block; }
+  #scope .ch-h { position:absolute; left:50%; top:50%; width:62vmin; height:1.5px;
+    background:rgba(0,0,0,.9); transform:translate(-50%,-50%); }
+  #scope .ch-v { position:absolute; left:50%; top:50%; width:1.5px; height:62vmin;
+    background:rgba(0,0,0,.9); transform:translate(-50%,-50%); }
+  #scope .ring { position:absolute; left:50%; top:50%; width:62vmin; height:62vmin;
+    border:2px solid rgba(0,0,0,.85); border-radius:50%; transform:translate(-50%,-50%); }
+  #scope .zoomtag { position:absolute; left:50%; top:calc(50% + 34vmin); transform:translateX(-50%);
+    color:#e8dfc8; font:bold 15px Consolas,monospace; letter-spacing:2px; text-shadow:0 1px 3px #000;
+    background:rgba(0,0,0,.45); padding:4px 14px; border-radius:4px; border:1px solid rgba(232,223,200,.3); }
+
+  /* 触屏控件 */
+  #touchui { position:fixed; inset:0; display:none; z-index:5; }
+  body.touch #touchui.ingame { display:block; }
+  #joy { position:absolute; left:5%; bottom:9%; width:130px; height:130px;
+    border-radius:50%; background:rgba(255,255,255,.08);
+    border:2px solid rgba(255,255,255,.25); pointer-events:auto; touch-action:none; }
+  #joyknob { position:absolute; left:50%; top:50%; width:54px; height:54px;
+    border-radius:50%; background:rgba(255,255,255,.35);
+    transform:translate(-50%,-50%); }
+  #lookzone { position:absolute; right:0; top:0; width:55%; height:100%;
+    pointer-events:auto; touch-action:none; }
+  .tbtn { position:absolute; pointer-events:auto; touch-action:none;
+    display:flex; align-items:center; justify-content:center;
+    border-radius:50%; background:rgba(255,255,255,.12);
+    border:2px solid rgba(255,255,255,.3); color:#fff; font-weight:700;
+    font-size:14px; letter-spacing:1px; }
+  .tbtn:active, .tbtn.on { background:rgba(255,176,74,.45); }
+  #btnFire { right:5%; bottom:9%; width:96px; height:96px; font-size:17px;
+    background:rgba(255,90,60,.3); border-color:rgba(255,120,80,.6); }
+  #btnAds { right:19%; bottom:7%; width:64px; height:64px; }
+  #btnJump { right:6%; bottom:32%; width:64px; height:64px; }
+  #btnReload { right:18%; bottom:26%; width:56px; height:56px; font-size:12px; }
+  #btnNade { right:29%; bottom:13%; width:56px; height:56px; font-size:12px; }
+  #btnSwap { right:28%; bottom:29%; width:56px; height:56px; font-size:12px; }
+  #btnAct { right:17%; bottom:45%; width:60px; height:60px; font-size:13px;
+    background:rgba(126,200,255,.22); border-color:rgba(126,200,255,.5); }
+  #btnQuit { left:50%; top:52px; transform:translateX(-50%);
+    width:54px; height:30px; border-radius:8px; font-size:12px; }
+
+  /* 触屏说明文字切换 */
+  .touchkeys { display:none; }
+  body.touch .touchkeys { display:block; }
+  body.touch .deskkeys { display:none; }
+
+  /* 地图轮播（唯读显示 · 每 30 分钟自动换图 · 固定夕阳） */
+  #maproster { margin-top:26px; text-align:center; pointer-events:auto; }
+  #rotMap { color:#f5f5f7; font:600 16px -apple-system,"PingFang TC",sans-serif; letter-spacing:1px; }
+  #rotNext { color:#dcdce1; font:12.5px -apple-system,"PingFang TC",sans-serif; margin-top:6px; letter-spacing:.5px; }
+
+  /* 移动端响应式 */
+  @media (max-width: 900px) {
+    #minimap { width:104px; height:104px; left:10px; top:10px; }
+    #topbar { width:300px; top:8px; }
+    #compass { height:20px; }
+    #scoreline { font-size:12px; gap:10px; }
+    #scoreline .blue, #scoreline .red { font-size:16px; }
+    #hpbox { left:12px; bottom:auto; top:124px; }
+    #hpbar { width:110px; }
+    #hpnum { font-size:18px; }
+    #ammobox { right:12px; top:10px; bottom:auto; }
+    #ammo { font-size:26px; }
+    #goldbox { top:72px; right:12px; font-size:13px; }
+    #killfeed { right:10px; top:112px; }
+    #objective { top:206px; max-width:190px; font-size:11px; }
+    .feed { font-size:11px; padding:4px 8px; }
+    .title { font-size:34px; letter-spacing:6px; }
+    .keys { font-size:12px; padding:0 20px; }
+    .playbtn { padding:12px 50px; font-size:16px; margin-top:24px; }
+  }
+
+  /* 连杀庆祝播报 */
+  #streak { position:absolute; left:50%; top:18%; transform:translateX(-50%);
+    text-align:center; opacity:0; pointer-events:none; }
+  #streak .big { font-size:44px; font-weight:900; letter-spacing:10px;
+    color:#ffd24a; -webkit-text-stroke:1.5px rgba(120,60,0,.6);
+    text-shadow:0 0 30px rgba(255,180,50,.8), 0 4px 12px rgba(0,0,0,.8); }
+  #streak .sub { font-size:15px; font-weight:700; letter-spacing:4px;
+    color:#fff; margin-top:6px; text-shadow:0 2px 8px rgba(0,0,0,.8); }
+  #streak.tier1 .big { color:#ff9a3a; }
+  #streak.tier2 .big { color:#ff5a3a; font-size:52px;
+    text-shadow:0 0 44px rgba(255,80,30,.9), 0 4px 12px rgba(0,0,0,.8); }
+  #streak.show { animation:streakpop 1.8s ease-out; }
+  @keyframes streakpop {
+    0%{opacity:0; transform:translateX(-50%) scale(.4)}
+    15%{opacity:1; transform:translateX(-50%) scale(1.15)}
+    25%{transform:translateX(-50%) scale(1)}
+    75%{opacity:1}
+    100%{opacity:0; transform:translateX(-50%) scale(1.05) translateY(-16px)} }
+
+  /* 护甲条 */
+  #armorbar { width:190px; height:5px; background:rgba(255,255,255,.12);
+    border-radius:3px; margin-top:5px; overflow:hidden; display:none; }
+  #armorfill { height:100%; background:linear-gradient(90deg,#3a7ad8,#6ab0ff);
+    border-radius:3px; transition:width .2s; }
+
+  /* 中央系统消息 */
+  #sysmsg { position:absolute; left:50%; top:38%; transform:translateX(-50%);
+    color:#fff; font-size:20px; font-weight:700; letter-spacing:3px;
+    text-shadow:0 2px 8px rgba(0,0,0,.8); opacity:0; transition:opacity .4s;
+    text-align:center; z-index:6; }
+  #sysmsg.show { opacity:1; }
+
+  /* ============ 开始 / 结算界面（仿 Apple 風格 · 金屬深灰） ============ */
+  .screen { position:fixed; inset:0; display:flex; flex-direction:column;
+    align-items:center; justify-content:center; z-index:10; overflow-y:auto;
+    background:linear-gradient(165deg, #4b4e54 0%, #35383d 40%, #24262a 75%, #18191c 100%);
+    color:#f5f5f7;
+    font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","PingFang TC","Microsoft JhengHei",sans-serif;
+    transition:opacity .5s; }
+  .screen.hidden { opacity:0; pointer-events:none; }
+  .title { color:#f5f5f7; font-size:56px; font-weight:700; letter-spacing:2px;
+    text-shadow:0 2px 12px rgba(0,0,0,.25); }
+  .title em { font-style:normal; color:#0a84ff; }
+  .subtitle { color:#e5e5ea; margin-top:8px; letter-spacing:3px; font-size:15px; font-weight:500; }
+  .keys { margin-top:30px; color:#e5e5ea; font-size:13px; line-height:2.1;
+    text-align:center; letter-spacing:.5px; }
+  .keys b { color:#fff; border:1px solid rgba(255,255,255,.4); border-radius:980px;
+    padding:1px 10px; margin:0 3px; font-weight:600; background:rgba(255,255,255,.14); }
+  .playbtn { margin-top:34px; pointer-events:auto; cursor:pointer;
+    background:#0a84ff; color:#fff;
+    font-size:19px; font-weight:600; letter-spacing:3px; padding:14px 68px;
+    border:none; border-radius:980px; box-shadow:0 6px 20px rgba(10,132,255,.35);
+    transition:background .2s, transform .15s; }
+  .playbtn:hover { background:#2a95ff; transform:scale(1.02); }
+  .playbtn:active { transform:scale(.98); }
+  #endTitle { color:#f5f5f7; font-size:44px; font-weight:700; letter-spacing:4px; }
+  #endScore { color:#f5f5f7; font-size:20px; margin-top:16px; letter-spacing:2px; }
+  #endScore .b{color:#64b5ff}#endScore .r{color:#ff6961}
+  #endStats { color:#e5e5ea; margin-top:10px; font-size:14px; letter-spacing:1px; }
+
+  /* ===== V5：金币 / 保护 / BOSS / 任务 / 交互 ===== */
+  #goldbox { position:absolute; right:16px; top:14px; color:#ffd27a; font:bold 16px Consolas,monospace;
+    background:rgba(10,14,20,.5); padding:5px 12px; border-radius:6px; border:1px solid rgba(255,210,122,.35); }
+  #protect { position:absolute; left:50%; top:12%; transform:translateX(-50%); display:none;
+    color:#7ec8ff; font:bold 15px sans-serif; background:rgba(20,40,60,.55); padding:5px 16px;
+    border-radius:6px; border:1px solid rgba(126,200,255,.4); }
+  #bossbar { position:absolute; left:50%; top:9%; transform:translateX(-50%); display:none; width:340px;
+    text-align:center; }
+  #bossname { color:#ffd700; font:bold 14px sans-serif; letter-spacing:2px; text-shadow:0 1px 3px #000; }
+  #bosstrack { height:10px; background:rgba(0,0,0,.55); border:1px solid rgba(255,215,0,.5); border-radius:5px; margin-top:3px; }
+  #bossfill { height:100%; width:100%; background:linear-gradient(90deg,#ffd700,#ff8a3a); border-radius:4px; }
+  #objective { position:absolute; left:16px; top:190px; display:none; max-width:250px;
+    color:#ffb08a; font:13px sans-serif; background:rgba(10,14,20,.5); padding:7px 11px;
+    border-radius:6px; border-left:3px solid #ff6a3a; line-height:1.6; }
+  #plantbar { position:absolute; left:50%; bottom:26%; transform:translateX(-50%); display:none; width:280px;
+    text-align:center; color:#ffd27a; font:bold 13px sans-serif; }
+  #planttrack { height:12px; background:rgba(0,0,0,.6); border:1px solid rgba(255,210,122,.5); border-radius:6px; margin-top:4px; }
+  #plantfill { height:100%; width:0; background:linear-gradient(90deg,#ffb04a,#ff5a3a); border-radius:5px; }
+  #interact { position:absolute; left:50%; bottom:32%; transform:translateX(-50%); display:none;
+    color:#fff; font:bold 16px sans-serif; background:rgba(10,14,20,.65); padding:8px 20px;
+    border-radius:8px; border:1px solid rgba(255,255,255,.35); }
+
+  /* ===== 連線合作（自動配房） ===== */
+  #coopStatus { margin-top:10px; color:#e5e5ea; font-size:12.5px; letter-spacing:1px;
+    min-height:16px; }
+  #coopinfo { position:absolute; left:22px; top:196px; display:none;
+    color:#e8ecf2; font:12px sans-serif; line-height:1.8;
+    background:rgba(10,14,20,.5); padding:7px 11px; border-radius:6px;
+    border-left:3px solid #5db2ff; }
+
+  /* ===== 世界殺敵排行（黑色卡片風） ===== */
+  #lbBox { margin-top:18px; width:min(480px, 92vw); pointer-events:auto;
+    background:#1c1c1e; border:1px solid #3a3a3c; border-radius:18px; padding:14px 18px;
+    box-shadow:0 4px 24px rgba(0,0,0,.4); }
+  #lbTitle { color:#f5f5f7; font:600 14px -apple-system,"PingFang TC",sans-serif; letter-spacing:1px; margin-bottom:8px; }
+  #lbList { font:12.5px -apple-system,"PingFang TC",sans-serif; color:#e5e5ea; max-height:180px; overflow:auto; }
+  .lbrow { display:flex; gap:8px; padding:3px 0; border-bottom:1px solid #2c2c2e; }
+  .lbrow .rk { width:26px; color:#8e8e93; }
+  .lbrow .nm { flex:1; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .lbrow .kl { color:#64b5ff; width:64px; text-align:right; font-weight:600; }
+  .lbrow .mp { color:#8e8e93; width:72px; text-align:right; font-size:11px; }
+  .lbrow.g1 .rk, .lbrow.g1 .nm { color:#ffd60a; font-weight:700; }
+  .lbrow.g2 .rk, .lbrow.g2 .nm { color:#aeaeb2; font-weight:600; }
+  .lbrow.g3 .rk, .lbrow.g3 .nm { color:#c98a5e; font-weight:600; }
+  .lbrow.me .nm { color:#32d74b; font-weight:700; }
+  #lbNameRow { margin-top:8px; color:#8e8e93; font:12px -apple-system,"PingFang TC",sans-serif; }
+  #lbName { background:#2c2c2e; border:1px solid #3a3a3c; color:#f5f5f7; border-radius:980px; padding:4px 12px; font:12px -apple-system,"PingFang TC",sans-serif; width:110px; }
+  #lbNameSave { background:#3a3a3c; color:#f5f5f7; border:none; border-radius:980px; padding:4px 14px; font:12px -apple-system,"PingFang TC",sans-serif; cursor:pointer; }
+  #lbNameSave:hover { background:#48484a; }
+
+  #startbar { display:flex; gap:12px; margin-top:14px; align-items:center; }
+  .sbtn { padding:8px 18px; border-radius:980px; border:1px solid rgba(255,255,255,.4); cursor:pointer;
+    color:#fff; font:14px -apple-system,"PingFang TC",sans-serif; background:rgba(255,255,255,.14); }
+  .sbtn:hover { background:rgba(255,255,255,.24); }
+  #startgold { color:#ffd27a; font:600 16px -apple-system,"PingFang TC",sans-serif; }
+  #startstats { color:#e5e5ea; font:12px -apple-system,"PingFang TC",sans-serif; margin-top:8px; }
+  #endGold { color:#ffd27a; font:600 15px -apple-system,"PingFang TC",sans-serif; margin-top:8px; }
+</style>
+<script src="https://www.kimi.com/sdk-seed.js" defer=""></script></head>
+<body>
+<div id="app"></div>
+
+<!-- HUD -->
+<div id="hud">
+  <canvas id="minimap" width="168" height="168"></canvas>
+  <div id="topbar">
+    <canvas id="compass" width="460" height="26"></canvas>
+    <div id="scoreline">
+      <span class="blue" id="scoreB">0</span>
+      <span class="mid" id="timer">10:00</span>
+      <span class="red" id="scoreR">0</span>
+    </div>
+  </div>
+  <div id="killfeed"></div>
+  <div id="killtoast"><div class="big">ENEMY ELIMINATED</div><div class="pts">+100</div></div>
+  <div id="streak"><div class="big">DOUBLE KILL</div><div class="sub">雙殺</div></div>
+  <div id="crosshair"><span class="t"></span><span class="b"></span><span class="l"></span><span class="r"></span></div>
+  <div id="reddot"></div>
+  <div id="scope"><div class="ring"></div><div class="ch-h"></div><div class="ch-v"></div><div class="zoomtag" id="scopezoom">4× · Z 變倍</div></div>
+  <div id="hitmark"><span class="a"></span><span class="b"></span><span class="c"></span><span class="d"></span></div>
+  <div id="hpbox">
+    <div id="hpnum"><small>HEALTH</small>100</div>
+    <div id="hpbar"><div id="hpfill"></div></div>
+    <div id="armorbar"><div id="armorfill"></div></div>
+  </div>
+  <div id="ammobox">
+    <div id="gears"><span><b>G</b> 手雷 ×<span id="nadenum">2</span></span><span id="wpnname">AK-47</span></div>    <div id="ammo">30<small>/ 210</small></div>
+  </div>
+  <div class="dmgdir" id="dmgdir0"></div>
+  <div class="dmgdir" id="dmgdir1"></div>
+  <div id="sysmsg"></div>
+  <div id="goldbox" style="display:none"><span id="goldnum">0</span></div>
+  <div id="protect"></div>
+  <div id="bossbar"><div id="bossname">BOSS</div><div id="bosstrack"><div id="bossfill"></div></div></div>
+  <div id="objective"></div>
+  <div id="coopinfo"></div>
+  <div id="plantbar">安裝炸彈中……<div id="planttrack"><div id="plantfill"></div></div></div>
+  <div id="interact"></div>
+</div>
+<div id="vignette"></div>
+<div id="dmgflash"></div>
+
+<!-- 触屏控件 -->
+<div id="touchui">
+  <div id="lookzone"></div>
+  <div id="joy"><div id="joyknob"></div></div>
+  <div class="tbtn" id="btnFire">開火</div>
+  <div class="tbtn" id="btnAds">開鏡</div>
+  <div class="tbtn" id="btnJump">跳</div>
+  <div class="tbtn" id="btnReload">換彈</div>
+  <div class="tbtn" id="btnNade">手雷</div>
+  <div class="tbtn" id="btnSwap">換槍</div>
+  <div class="tbtn" id="btnAct">互動</div>
+  <div class="tbtn" id="btnQuit">退出</div>
+</div>
+
+<!-- 开始界面 -->
+<div class="screen" id="startScreen">
+  <div class="title">拯救<em>台北101</em></div>
+  <div class="subtitle">SAVE TAIPEI 101 · 連線合作</div>
+  <div class="keys deskkeys">
+    <b>W A S D</b> 移動   <b>Shift</b> 疾跑   <b>空格</b> 跳躍   <b>G</b> 手雷   <b>Z</b> 狙擊變倍<br/>
+    <b>左键</b> 射擊   <b>右键</b> 瞄準   <b>R</b> 換彈   <b>E / P</b> 上下車 / 炸彈 / 傳送門   <b>1~0</b> 切換 10 種武器
+  </div>
+  <div class="keys touchkeys">
+    <b>左搖桿</b> 移動（推滿疾跑）  <b>右側滑動</b> 轉視角<br/>
+    <b>開火 / 開鏡 / 跳 / 換彈 / 手雷 / 換槍</b> 點按右側按鈕  <b>互動</b> 安裝炸彈 · 進出傳送門
+  </div>
+  <div id="maproster">
+    <div id="rotMap">🌙 本輪地圖：小鎮街道（夜晚）</div>
+    <div id="rotNext">每 30 分鐘自動換圖 · 不限時</div>
+  </div>
+  <div id="coopStatus"></div>
+  <button class="playbtn" id="playBtn">進入戰鬥</button>
+  <div id="startbar">
+    <span id="startgold">0</span>
+  </div>
+  <div id="startstats"></div>
+  <div id="lbBox">
+    <div id="lbTitle">🌍 世界殺敵排行 TOP 15</div>
+    <div id="lbList">載入中…</div>
+    <div id="lbNameRow">我的名字：<input id="lbName" maxlength="12" /> <button id="lbNameSave">改名</button></div>
+  </div>
+</div>
+
+<!-- 结算界面 -->
+<div class="screen hidden" id="endScreen">
+  <div id="endTitle">勝利</div>
+  <div id="endScore"><span class="b">0</span>  :  <span class="r">0</span></div>
+  <div id="endStats"></div>
+  <div id="endGold"></div>
+  <button class="playbtn" id="againBtn">再來一局</button>
+</div>
+
+<script src="https://unpkg.com/peerjs@1.5.5/dist/peerjs.min.js" defer></script>
+<script type="importmap">
+{ "imports": {
+  "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+} }
+</script>
+<script type="module" src="./js/main.js"></script>
+
+
+</body></html>

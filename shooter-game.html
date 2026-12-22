@@ -1,0 +1,3390 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>叢林槍戰突圍 · 2.5D Isometric</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 100%; height: 100%;
+    background: #0b0e14;
+    overflow: hidden;
+    font-family: "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  #game { display: block; width: 100%; height: 100%; }
+
+  .overlay {
+    position: fixed; inset: 0;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    background: rgba(8, 10, 16, 0.82);
+    backdrop-filter: blur(6px);
+    z-index: 10;
+    color: #e8ecf4;
+    text-align: center;
+    padding: 24px;
+  }
+  .overlay.hidden { display: none; }
+  .overlay h1 {
+    font-size: clamp(36px, 8vw, 64px);
+    letter-spacing: 0.15em;
+    color: #ffd34d;
+    text-shadow: 0 0 24px rgba(255, 211, 77, 0.45);
+    margin-bottom: 12px;
+  }
+  .overlay p { color: #9aa4b8; line-height: 1.9; font-size: 15px; margin-bottom: 28px; }
+  .overlay p b { color: #e8ecf4; }
+  .btn {
+    display: inline-block;
+    padding: 14px 52px;
+    font-size: 20px;
+    letter-spacing: 0.3em;
+    text-indent: 0.3em;
+    color: #0b0e14;
+    background: linear-gradient(135deg, #ffd34d, #ff9d3c);
+    border: none; border-radius: 10px;
+    cursor: pointer;
+    font-weight: 700;
+    box-shadow: 0 0 24px rgba(255, 170, 60, 0.35);
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+  }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 0 36px rgba(255, 170, 60, 0.55); }
+  .btn:active { transform: translateY(1px); }
+  #finalScore { font-size: 42px; color: #ffd34d; margin: 6px 0 22px; font-weight: 800; }
+
+  #hud {
+    position: fixed; top: 0; left: 0; right: 0;
+    display: flex; justify-content: space-between; align-items: flex-start;
+    padding: 14px 18px;
+    z-index: 5; pointer-events: none;
+    color: #e8ecf4;
+  }
+  #hud.hidden { display: none; }
+  #hpWrap {
+    width: min(240px, 38vw); height: 14px;
+    background: rgba(255,255,255,0.12);
+    border-radius: 7px; overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.18);
+  }
+  #hpBar {
+    height: 100%; width: 100%;
+    background: linear-gradient(90deg, #ff5a5a, #ffb84d);
+    transition: width 0.15s ease;
+  }
+  #scoreBox { font-size: 18px; font-weight: 700; letter-spacing: 0.08em; text-align: right; }
+  #scoreBox span { color: #ffd34d; font-size: 24px; }
+  #waveBox { font-size: 13px; color: #9aa4b8; margin-top: 2px; }
+
+  /* 右上 HUD 容器 — flex 垂直堆疊,避免重疊 */
+  #rightHud {
+    position: fixed;
+    top: 14px; right: 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 6px;
+    z-index: 5;
+    pointer-events: none;
+    max-width: 60vw;
+  }
+  /* 升級標籤 (右上角堆疊) */
+  .upgrade-tag {
+    font-size: 12px; font-weight: 700;
+    color: #ffd34d;
+    background: rgba(255, 170, 60, 0.18);
+    border: 1px solid rgba(255, 211, 77, 0.5);
+    padding: 4px 10px;
+    border-radius: 6px;
+    letter-spacing: 0.1em;
+    pointer-events: none;
+    display: none;
+    white-space: nowrap;
+  }
+  .upgrade-tag.show {
+    display: block;
+    animation: tagPulse 1.4s ease-in-out infinite;
+  }
+  #shieldTag.show { color: #6bd4ff; border-color: rgba(107, 212, 255, 0.5); background: rgba(107, 212, 255, 0.12); }
+  #droneTag.show  { color: #a4ff6b; border-color: rgba(164, 255, 107, 0.5); background: rgba(164, 255, 107, 0.12); }
+  #teammateTag.show { color: #a4ff6b; border-color: rgba(255, 200, 60, 0.5); background: rgba(255, 200, 60, 0.12); }
+  /* 機槍班裝備員 黃色 */
+  #goldWeaponTag {
+    font-size: 12px; font-weight: 700;
+    color: #ffd34d;
+    background: rgba(255, 220, 100, 0.15);
+    border: 1px solid rgba(255, 220, 100, 0.6);
+    padding: 4px 10px;
+    border-radius: 6px;
+    letter-spacing: 0.1em;
+    pointer-events: none;
+    display: none;
+    white-space: nowrap;
+    animation: goldPulse 1.2s ease-in-out infinite;
+  }
+  @keyframes tagPulse {
+    0%, 100% { box-shadow: 0 0 8px rgba(255, 170, 60, 0.3); }
+    50% { box-shadow: 0 0 16px rgba(255, 170, 60, 0.7); }
+  }
+  /* 左上 HUD 容器 — flex 垂直堆疊,避免重疊 */
+  #leftHud {
+    position: fixed;
+    top: 14px; left: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    z-index: 5;
+    pointer-events: none;
+    max-width: 60vw;
+  }
+  /* 角色面板 (左上) */
+  .char-panel {
+    background: linear-gradient(180deg, rgba(40, 24, 24, 0.85), rgba(20, 12, 12, 0.92));
+    border: 1px solid rgba(180, 50, 50, 0.4);
+    border-radius: 8px;
+    padding: 8px 10px;
+    display: flex; align-items: center; gap: 8px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+    pointer-events: none;
+  }
+  #charAvatar {
+    background: linear-gradient(135deg, #3a2a2a, #1a0a0a);
+    border-radius: 6px;
+    border: 1px solid #5a3a3a;
+  }
+  .char-info { display: flex; flex-direction: column; gap: 2px; min-width: 140px; }
+  .char-stats {
+    display: flex; align-items: center; gap: 6px;
+    font-size: 11px; color: #e8ecf4; font-weight: 700;
+  }
+  .char-icon { font-size: 13px; }
+  .char-hp-text { color: #ff6b6b; min-width: 56px; }
+  .char-lv {
+    margin-left: auto;
+    color: #ffd34d;
+    background: rgba(255, 211, 77, 0.15);
+    border: 1px solid rgba(255, 211, 77, 0.5);
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-size: 10px;
+  }
+  .hp-bar, .exp-bar {
+    width: 140px; height: 6px;
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 3px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  .hp-bar { height: 8px; }
+  #charHpBar {
+    height: 100%; width: 100%;
+    background: linear-gradient(90deg, #ff3030, #ff8030, #ffd34d);
+    transition: width 0.2s ease;
+  }
+  #charExpBar {
+    height: 100%; width: 0%;
+    background: linear-gradient(90deg, #8a4aff, #c080ff);
+    transition: width 0.3s ease;
+  }
+
+  /* 進化卡片 (右上) */
+  .evo-card {
+    width: 200px;
+    background: linear-gradient(180deg, rgba(40, 30, 20, 0.92), rgba(20, 14, 8, 0.95));
+    border: 1px solid rgba(255, 200, 100, 0.5);
+    border-radius: 8px;
+    padding: 8px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+    pointer-events: none;
+  }
+  .evo-title {
+    font-size: 12px; font-weight: 700; color: #ffd34d;
+    letter-spacing: 1px; margin-bottom: 6px;
+    border-bottom: 1px solid rgba(255, 200, 100, 0.3);
+    padding-bottom: 4px;
+  }
+  .evo-body { display: flex; gap: 8px; align-items: center; }
+  #evoAvatar {
+    background: linear-gradient(135deg, #3a2a1a, #1a0a08);
+    border-radius: 6px;
+    border: 1px solid #5a3a1a;
+    flex-shrink: 0;
+  }
+  .evo-info { display: flex; flex-direction: column; gap: 2px; flex: 1; }
+  .evo-label { font-size: 10px; color: #e8c898; line-height: 1.3; }
+  .evo-progress { font-size: 10px; color: #9aa4b8; }
+  .evo-stars { font-size: 11px; color: #ffd34d; letter-spacing: 1px; }
+
+  /* 音訊開關按鈕 */
+  #audioBtn {
+    position: fixed; top: 14px; left: 50%;
+    transform: translateX(-50%);
+    z-index: 50;
+    background: rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    width: 44px; height: 44px;
+    font-size: 20px;
+    border-radius: 50%;
+    cursor: pointer;
+    backdrop-filter: blur(4px);
+    transition: transform 0.15s ease, background 0.15s ease;
+    display: flex; align-items: center; justify-content: center;
+  }
+  #audioBtn:hover { background: rgba(255, 255, 255, 0.15); transform: translateX(-50%) scale(1.08); }
+  #audioBtn:active { transform: translateX(-50%) scale(0.95); }
+  #scoreBox { color: #e8ecf4; font-size: 14px; font-weight: 700; text-align: right; }
+  #goldWeaponTag.show { display: block; }
+  @keyframes goldPulse {
+    0%, 100% { box-shadow: 0 0 8px rgba(255, 220, 100, 0.4); }
+    50% { box-shadow: 0 0 20px rgba(255, 220, 100, 0.9); }
+  }
+</style>
+</head>
+<body>
+<canvas id="game"></canvas>
+
+<button id="audioBtn" title="音效開/關">🔊</button>
+
+<div id="hud" class="hidden">
+  <div id="leftHud">
+    <div class="char-panel" id="charPanel">
+      <canvas id="charAvatar" width="56" height="56"></canvas>
+      <div class="char-info">
+        <div class="char-stats">
+          <span class="char-icon">❤️</span>
+          <span id="charHpText" class="char-hp-text">100/100</span>
+          <span class="char-lv">Lv.<span id="charLv">1</span></span>
+        </div>
+        <div class="hp-bar"><div id="charHpBar"></div></div>
+        <div class="exp-bar"><div id="charExpBar"></div></div>
+      </div>
+    </div>
+
+    <div class="evo-card" id="evoCard">
+      <div class="evo-title">⚔️ 下次進化</div>
+      <div class="evo-body">
+        <canvas id="evoAvatar" width="48" height="48"></canvas>
+        <div class="evo-info">
+          <div class="evo-label" id="evoLabel">擊敗 5 隻灰暗屍靈</div>
+          <div class="evo-progress"><span id="evoNow">0</span>/<span id="evoMax">5</span></div>
+          <div class="evo-stars" id="evoStars">★★☆☆☆</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div id="rightHud">
+    <div id="scoreBox">
+      得分 <span id="score" style="color:#ffd34d;font-size:18px;">0</span>
+      <div id="waveBox" style="font-size:11px;color:#9aa4b8;margin-top:2px;">第 1 波</div>
+    </div>
+    <div id="dualTag" class="upgrade-tag">⚡ 雙槍模式</div>
+    <div id="shieldTag" class="upgrade-tag">🛡 防護罩掉落</div>
+    <div id="droneTag" class="upgrade-tag">🛸 無人機×<span id="droneCount">0</span></div>
+    <div id="teammateTag" class="upgrade-tag">🪖 機槍班 (<span id="teammateCount">60</span>s)</div>
+    <div id="goldWeaponTag">✨ <span id="goldWeaponName">GOLDEN</span> 武器</div>
+  </div>
+</div>
+
+<div id="menu" class="overlay">
+  <h1>叢林槍戰突圍</h1>
+  <p>
+    <b>WASD / 方向鍵</b> 移動 ・ <b>滑鼠</b> 瞄準 ・ <b>左鍵 / 空白鍵</b> 射擊<br>
+    手機：<b>左半邊拖曳</b> 移動，<b>點右半邊</b> 朝該方向射擊<br>
+    <span style="color:#6bd4ff">第 5 波</span> 防護罩掉落 ・ <span style="color:#a4ff6b">第 7 波</span> 無人機 ・ <span style="color:#ffd34d">第 9 波</span> 雙無人機<br>
+    <span style="color:#c8ff60">第 11 波</span> 召喚機槍班 (60s) 支援<br>
+    撐越久越強！
+  </p>
+  <button class="btn" id="startBtn">開始遊戲</button>
+</div>
+
+<div id="gameover" class="overlay hidden">
+  <h1 style="color:#ff6b6b;text-shadow:0 0 24px rgba(255,107,107,.45)">任務失敗</h1>
+  <div id="finalScore">0</div>
+  <button class="btn" id="retryBtn">再來一次</button>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  // ===== Canvas 設定 =====
+  var canvas = document.getElementById("game");
+  var ctx = canvas.getContext("2d");
+
+  var menuEl = document.getElementById("menu");
+  var overEl = document.getElementById("gameover");
+  var hudEl = document.getElementById("hud");
+  var scoreEl = document.getElementById("score");
+  // 舊版 HUD 使用 #hpBar；目前角色面板使用 #charHpBar，保留相容 fallback
+  var hpBarEl = document.getElementById("hpBar") || document.getElementById("charHpBar");
+  var waveEl = document.getElementById("waveBox");
+  var finalScoreEl = document.getElementById("finalScore");
+  var dualTagEl = document.getElementById("dualTag");
+  var shieldTagEl = document.getElementById("shieldTag");
+  var droneTagEl = document.getElementById("droneTag");
+  var droneCountEl = document.getElementById("droneCount");
+  var teammateTagEl = document.getElementById("teammateTag");
+  var teammateCountEl = document.getElementById("teammateCount");
+  var goldWeaponTagEl = document.getElementById("goldWeaponTag");
+  var goldWeaponNameEl = document.getElementById("goldWeaponName");
+
+  var W = 0, H = 0, DPR = 1;
+  function resize() {
+    DPR = Math.min(window.devicePixelRatio || 1, 2);
+    W = window.innerWidth;
+    H = window.innerHeight;
+    canvas.width = Math.floor(W * DPR);
+    canvas.height = Math.floor(H * DPR);
+    canvas.style.width = W + "px";
+    canvas.style.height = H + "px";
+    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+  }
+  window.addEventListener("resize", resize);
+  resize();
+
+  var ISO_Y_SCALE = 0.55;
+
+  var STATE = { MENU: 0, PLAY: 1, OVER: 2 };
+  var state = STATE.MENU;
+
+  var player, bullets, enemies, particles, pickups, drones, missiles, explosions, aiTeammates, scenery, bosses, goldWeapons, teammates, snowParticles;
+  var score, wave, spawnTimer, waveTimer, shake, flash, aiSupportTimer;
+  var lastTime = 0, gameTime = 0;
+
+  var keys = {};
+  var mouse = { x: W / 2, y: H / 2, down: false };
+  var touchMove = null;
+  var touchFire = null;
+
+  var _prevPx = 0, _prevPy = 0;
+
+  // ===== 升級里程碑 =====
+  var UNLOCK = { DUAL_WAVE: 3, SHIELD_WAVE: 5, DRONE1_WAVE: 5, TEAMMATE_WAVE: 11, BOSS_WAVE: 13 };
+
+  // ===== 音訊系統 (Web Audio API, 純程式生成) =====
+  var audioCtx = null;
+  var audioEnabled = true;
+  var bgmGain = null;
+  var bgmInterval = null;
+
+  function initAudio() {
+    if (audioCtx) return;
+    try {
+      audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      bgmGain = audioCtx.createGain();
+      bgmGain.gain.value = 0.08;  // BGM 音量較低
+      bgmGain.connect(audioCtx.destination);
+    } catch (e) {
+      audioEnabled = false;
+      console.warn("Audio not supported:", e);
+    }
+  }
+
+  function playShoot() {
+    if (!audioEnabled || !audioCtx) return;
+    if (audioCtx.state === "suspended") audioCtx.resume();
+    var t = audioCtx.currentTime;
+    var osc = audioCtx.createOscillator();
+    var gain = audioCtx.createGain();
+    osc.type = "sawtooth";
+    osc.frequency.setValueAtTime(180, t);
+    osc.frequency.exponentialRampToValueAtTime(80, t + 0.08);
+    gain.gain.setValueAtTime(0.18, t);
+    gain.gain.exponentialRampToValueAtTime(0.001, t + 0.1);
+    osc.connect(gain);
+    gain.connect(audioCtx.destination);
+    osc.start(t);
+    osc.stop(t + 0.1);
+  }
+
+  function playExplosion() {
+    if (!audioEnabled || !audioCtx) return;
+    if (audioCtx.state === "suspended") audioCtx.resume();
+    var t = audioCtx.currentTime;
+    // 噪音緩衝 (白噪音)
+    var bufferSize = audioCtx.sampleRate * 0.3;
+    var buffer = audioCtx.createBuffer(1, bufferSize, audioCtx.sampleRate);
+    var data = buffer.getChannelData(0);
+    for (var i = 0; i < bufferSize; i++) {
+      data[i] = (Math.random() * 2 - 1) * (1 - i / bufferSize);
+    }
+    var noise = audioCtx.createBufferSource();
+    noise.buffer = buffer;
+    var filter = audioCtx.createBiquadFilter();
+    filter.type = "lowpass";
+    filter.frequency.value = 800;
+    var gain = audioCtx.createGain();
+    gain.gain.setValueAtTime(0.25, t);
+    gain.gain.exponentialRampToValueAtTime(0.001, t + 0.3);
+    noise.connect(filter);
+    filter.connect(gain);
+    gain.connect(audioCtx.destination);
+    noise.start(t);
+    noise.stop(t + 0.3);
+    // 低頻轟鳴
+    var osc = audioCtx.createOscillator();
+    var og = audioCtx.createGain();
+    osc.type = "sine";
+    osc.frequency.setValueAtTime(80, t);
+    osc.frequency.exponentialRampToValueAtTime(30, t + 0.2);
+    og.gain.setValueAtTime(0.2, t);
+    og.gain.exponentialRampToValueAtTime(0.001, t + 0.25);
+    osc.connect(og);
+    og.connect(audioCtx.destination);
+    osc.start(t);
+    osc.stop(t + 0.25);
+  }
+
+  function playPickup() {
+    if (!audioEnabled || !audioCtx) return;
+    if (audioCtx.state === "suspended") audioCtx.resume();
+    var t = audioCtx.currentTime;
+    var osc = audioCtx.createOscillator();
+    var gain = audioCtx.createGain();
+    osc.type = "triangle";
+    osc.frequency.setValueAtTime(800, t);
+    osc.frequency.exponentialRampToValueAtTime(1200, t + 0.1);
+    gain.gain.setValueAtTime(0.15, t);
+    gain.gain.exponentialRampToValueAtTime(0.001, t + 0.15);
+    osc.connect(gain);
+    gain.connect(audioCtx.destination);
+    osc.start(t);
+    osc.stop(t + 0.15);
+  }
+
+  function playGold() {
+    if (!audioEnabled || !audioCtx) return;
+    if (audioCtx.state === "suspended") audioCtx.resume();
+    var t = audioCtx.currentTime;
+    // 三音和弦 (C-E-G 上行)
+    var notes = [523, 659, 784];
+    for (var i = 0; i < notes.length; i++) {
+      var osc = audioCtx.createOscillator();
+      var gain = audioCtx.createGain();
+      osc.type = "sine";
+      osc.frequency.value = notes[i];
+      var startT = t + i * 0.08;
+      gain.gain.setValueAtTime(0.18, startT);
+      gain.gain.exponentialRampToValueAtTime(0.001, startT + 0.4);
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start(startT);
+      osc.stop(startT + 0.4);
+    }
+  }
+
+  function startBGM() {
+    if (!audioEnabled || !audioCtx || bgmInterval) return;
+    if (audioCtx.state === "suspended") audioCtx.resume();
+    var bpm = 90;
+    var beatTime = 60 / bpm;
+    var noteIdx = 0;
+    // 簡單低音旋律 (C minor)
+    var pattern = [130, 130, 196, 130, 146, 130, 174, 130];
+    function tickNote() {
+      if (!audioEnabled || !audioCtx || !bgmGain) return;
+      var freq = pattern[noteIdx % pattern.length];
+      var t = audioCtx.currentTime;
+      var osc = audioCtx.createOscillator();
+      var gain = audioCtx.createGain();
+      osc.type = "triangle";
+      osc.frequency.value = freq;
+      gain.gain.setValueAtTime(0, t);
+      gain.gain.linearRampToValueAtTime(0.06, t + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.001, t + beatTime * 0.8);
+      osc.connect(gain);
+      gain.connect(bgmGain);
+      osc.start(t);
+      osc.stop(t + beatTime * 0.9);
+      // 第二拍加踢鼓 (低頻噪音)
+      if (noteIdx % 2 === 0) {
+        var kickBuf = audioCtx.createBuffer(1, audioCtx.sampleRate * 0.1, audioCtx.sampleRate);
+        var kd = kickBuf.getChannelData(0);
+        for (var i = 0; i < kd.length; i++) kd[i] = (Math.random() * 2 - 1) * (1 - i / kd.length);
+        var ks = audioCtx.createBufferSource();
+        ks.buffer = kickBuf;
+        var kf = audioCtx.createBiquadFilter();
+        kf.type = "lowpass";
+        kf.frequency.value = 150;
+        var kg = audioCtx.createGain();
+        kg.gain.setValueAtTime(0.08, t);
+        kg.gain.exponentialRampToValueAtTime(0.001, t + 0.1);
+        ks.connect(kf); kf.connect(kg); kg.connect(bgmGain);
+        ks.start(t); ks.stop(t + 0.1);
+      }
+      noteIdx++;
+    }
+    bgmInterval = setInterval(tickNote, beatTime * 1000);
+  }
+
+  function stopBGM() {
+    if (bgmInterval) {
+      clearInterval(bgmInterval);
+      bgmInterval = null;
+    }
+  }
+
+  function toggleAudio() {
+    if (!audioCtx) {
+      initAudio();
+      startBGM();
+      audioEnabled = true;
+    } else {
+      audioEnabled = !audioEnabled;
+      if (audioEnabled) {
+        if (audioCtx.state === "suspended") audioCtx.resume();
+        startBGM();
+      } else {
+        stopBGM();
+      }
+    }
+    updateAudioBtn();
+  }
+
+  function updateAudioBtn() {
+    var btn = document.getElementById("audioBtn");
+    if (btn) btn.textContent = audioEnabled ? "🔊" : "🔇";
+  }
+
+  function resetGame() {
+    player = {
+      x: W / 2, y: H / 2,
+      r: 14,
+      speed: 260,
+      hp: 100, maxHp: 100,
+      exp: 0, level: 1, expToNext: 100,
+      angle: 0,
+      facing: 0,
+      fireCd: 0, fireRate: 0.16,
+      fireCd2: 0, fireRate2: 0.14,
+      inv: 0,
+      dual: false, dualUnlocked: false,
+      shield: { active: false, time: 0, max: 10 },  // 防護罩
+      bodyH: 38, bodyW: 22, headR: 9, legLen: 14, armLen: 13,
+      gunLen: 26, gunThick: 4, shadowR: 18
+    };
+    bullets = [];
+    enemies = [];
+    particles = [];
+    pickups = [];
+    drones = [];
+    missiles = [];
+    explosions = [];
+    aiTeammates = [];
+    aiSupportTimer = 0;
+    scenery = [];
+    bosses = [];
+    goldWeapons = null;
+    teammates = [];
+    snowParticles = [];
+    killsThisWave = 0;
+    evoGoal = 5 + Math.floor(wave * 0.5);
+    score = 0;
+    wave = 1;
+    spawnTimer = 0;
+    waveTimer = 0;
+    shake = 0;
+    flash = 0;
+    gameTime = 0;
+    _prevPx = player.x;
+    _prevPy = player.y;
+    // 重置升級標籤
+    if (dualTagEl) dualTagEl.classList.remove("show");
+    if (shieldTagEl) shieldTagEl.classList.remove("show");
+    if (droneTagEl) droneTagEl.classList.remove("show");
+    if (teammateTagEl) teammateTagEl.classList.remove("show");
+    if (goldWeaponTagEl) goldWeaponTagEl.classList.remove("show");
+    updateHud();
+  }
+
+  // ===== 輸入 =====
+  window.addEventListener("keydown", function (e) {
+    keys[e.code] = true;
+    if (e.code === "Space") e.preventDefault();
+  });
+  window.addEventListener("keyup", function (e) { keys[e.code] = false; });
+
+  canvas.addEventListener("mousemove", function (e) { mouse.x = e.clientX; mouse.y = e.clientY; });
+  canvas.addEventListener("mousedown", function (e) { if (e.button === 0) mouse.down = true; });
+  window.addEventListener("mouseup", function () { mouse.down = false; });
+  canvas.addEventListener("contextmenu", function (e) { e.preventDefault(); });
+
+  canvas.addEventListener("touchstart", function (e) {
+    e.preventDefault();
+    for (var i = 0; i < e.changedTouches.length; i++) {
+      var t = e.changedTouches[i];
+      if (t.clientX < W / 2 && !touchMove) {
+        touchMove = { id: t.identifier, sx: t.clientX, sy: t.clientY, dx: 0, dy: 0 };
+      } else if (!touchFire) {
+        touchFire = { id: t.identifier, x: t.clientX, y: t.clientY };
+        mouse.x = t.clientX; mouse.y = t.clientY; mouse.down = true;
+      }
+    }
+  }, { passive: false });
+
+  canvas.addEventListener("touchmove", function (e) {
+    e.preventDefault();
+    for (var i = 0; i < e.changedTouches.length; i++) {
+      var t = e.changedTouches[i];
+      if (touchMove && t.identifier === touchMove.id) {
+        var dx = t.clientX - touchMove.sx, dy = t.clientY - touchMove.sy;
+        var len = Math.hypot(dx, dy), max = 60;
+        if (len > max) { dx = dx / len * max; dy = dy / len * max; }
+        touchMove.dx = dx / max; touchMove.dy = dy / max;
+      }
+      if (touchFire && t.identifier === touchFire.id) {
+        touchFire.x = t.clientX; touchFire.y = t.clientY;
+        mouse.x = t.clientX; mouse.y = t.clientY;
+      }
+    }
+  }, { passive: false });
+
+  function endTouch(e) {
+    e.preventDefault();
+    for (var i = 0; i < e.changedTouches.length; i++) {
+      var t = e.changedTouches[i];
+      if (touchMove && t.identifier === touchMove.id) touchMove = null;
+      if (touchFire && t.identifier === touchFire.id) { touchFire = null; mouse.down = false; }
+    }
+  }
+  canvas.addEventListener("touchend", endTouch, { passive: false });
+  canvas.addEventListener("touchcancel", endTouch, { passive: false });
+
+  // ===== 顏色組 =====
+  var COLOR = {
+    player: {
+      helmet: "#2a3a1a", helmetRim: "#1a2810", helmetHL: "#4a5a2a",
+      skin: "#c89878", skinShadow: "#a87858", skinHL: "#e0b890",
+      vest: "#3d4f2a", vestShadow: "#1a2810", vestHighlight: "#5a6f3a", vestZip: "#9aa888",
+      pants: "#1f261a", pantsShadow: "#0f140a", pantsHL: "#3a4530",
+      boots: "#0a0a08", bootsHL: "#2a2a28",
+      gun: "#2a2a2a", gunHighlight: "#6a6a6a", gunShadow: "#0a0a0a", gunStock: "#3a3a3a", gunWood: "#5a3818",
+      pack: "#2a3818", packShadow: "#1a2810",
+      arm: "#3d4f2a", armShadow: "#1a2810", armHL: "#5a6f3a",
+      glove: "#0a0a08", gloveHL: "#2a2a28"
+    },
+    normal: {
+      helmet: "#5a1a1a", helmetHL: "#8a3030",
+      skin: "#c89878", skinShadow: "#a87858",
+      vest: "#8a2828", vestShadow: "#4a1010", vestHighlight: "#b04040",
+      pants: "#3a1010", pantsShadow: "#1a0808",
+      boots: "#0a0a08",
+      gun: "#1a1a1a", gunHighlight: "#4a4a4a",
+      arm: "#8a2828", armShadow: "#4a1010"
+    },
+    fast: {
+      helmet: "#a05820", helmetHL: "#d07a30",
+      skin: "#b88860", skinShadow: "#905e3a",
+      vest: "#c8742a", vestShadow: "#7a3a10", vestHighlight: "#e89040",
+      pants: "#5a2a10", pantsShadow: "#2a1008",
+      boots: "#0a0a08",
+      gun: "#1a1a1a", gunHighlight: "#4a4a4a",
+      arm: "#c8742a", armShadow: "#7a3a10"
+    },
+    heavy: {
+      helmet: "#3a1a4a", helmetHL: "#5a2a6a",
+      skin: "#a87858", skinShadow: "#7a5038",
+      vest: "#5a1a6a", vestShadow: "#2a0a3a", vestHighlight: "#7a2a8a", vestHL: "#9a4aaa",
+      pants: "#2a0a3a", pantsShadow: "#1a0520",
+      boots: "#0a0a08",
+      gun: "#1a1a1a", gunHighlight: "#5a5a5a",
+      arm: "#5a1a6a", armShadow: "#2a0a3a", armHL: "#9a4aaa",
+      pack: "#2a0a3a"
+    }
+  };
+
+  // ===== 工具函式 =====
+  function fillCylinder(cx, cy, w, h, lightColor, midColor, shadowColor) {
+    ctx.fillStyle = midColor;
+    ctx.fillRect(cx - w / 2, cy - h / 2, w, h);
+    ctx.fillStyle = lightColor;
+    ctx.fillRect(cx - w / 2, cy - h / 2, w, h * 0.25);
+    ctx.fillStyle = shadowColor;
+    ctx.fillRect(cx - w / 2, cy + h / 2 - h * 0.25, w, h * 0.25);
+  }
+  function fillSphere(cx, cy, r, lightColor, midColor, shadowColor, hlOffsetX, hlOffsetY, hlR) {
+    ctx.fillStyle = shadowColor;
+    ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = midColor;
+    ctx.beginPath(); ctx.arc(cx, cy, r * 0.85, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = lightColor;
+    ctx.beginPath();
+    ctx.arc(cx + (hlOffsetX || 0), cy + (hlOffsetY || 0), hlR || r * 0.4, 0, Math.PI * 2);
+    ctx.fill();
+  }
+
+  // ===== 武器繪製 (共用) =====
+  function drawWeapon(type, gunBaseX, gunBaseY, gunLen, gunThick, palette) {
+    var c = palette.gun;
+    var hl = palette.gunHighlight;
+    var sh = palette.gunShadow || "#0a0a0a";
+    var wood = palette.gunWood;
+
+    ctx.save();
+    ctx.translate(gunBaseX, gunBaseY);
+
+    if (type === "rifle" || type === "ak") {
+      ctx.fillStyle = wood || "#5a3818";
+      ctx.fillRect(-gunLen * 0.25, -gunThick * 0.8, gunLen * 0.22, gunThick * 1.6);
+      ctx.fillStyle = "#7a5028";
+      ctx.fillRect(-gunLen * 0.25, -gunThick * 0.8, gunLen * 0.22, gunThick * 0.3);
+      ctx.fillStyle = sh;
+      ctx.fillRect(-gunLen * 0.05, -gunThick * 0.95, gunLen * 0.30, gunThick * 1.9);
+      ctx.fillStyle = c;
+      ctx.fillRect(-gunLen * 0.05, -gunThick * 0.85, gunLen * 0.30, gunThick * 1.7);
+      ctx.fillStyle = hl;
+      ctx.fillRect(-gunLen * 0.05, -gunThick * 0.85, gunLen * 0.30, gunThick * 0.25);
+      ctx.fillStyle = sh;
+      ctx.fillRect(gunLen * 0.02, -gunThick * 1.1, gunLen * 0.10, gunThick * 0.3);
+      ctx.fillStyle = sh;
+      ctx.fillRect(gunLen * 0.22, -gunThick * 1.15, gunThick * 0.6, gunThick * 0.5);
+      ctx.fillStyle = hl;
+      ctx.fillRect(gunLen * 0.22, -gunThick * 1.15, gunThick * 0.4, 1);
+      fillCylinder(gunLen * 0.4, 0, gunLen * 0.35, gunThick * 0.9, hl, c, sh);
+      ctx.fillStyle = sh;
+      ctx.fillRect(gunLen * 0.75, -gunThick * 0.6, gunLen * 0.06, gunThick * 1.2);
+      ctx.fillStyle = sh;
+      ctx.fillRect(-gunLen * 0.05, gunThick * 0.95, gunThick * 1.4, gunLen * 0.18);
+      ctx.fillStyle = c;
+      ctx.fillRect(-gunLen * 0.05, gunThick * 0.95, gunThick * 1.4, gunLen * 0.15);
+      ctx.fillStyle = sh;
+      for (var i = 0; i < 3; i++) {
+        ctx.fillRect(-gunLen * 0.05, gunThick * 1.05 + i * 2, gunThick * 1.4, 0.5);
+      }
+      ctx.fillStyle = sh;
+      ctx.fillRect(-gunLen * 0.05, gunThick * 1.1 + gunLen * 0.15, gunThick * 1.3, gunThick * 0.3);
+      ctx.fillStyle = sh;
+      ctx.fillRect(-gunLen * 0.18, gunThick * 0.9, gunThick * 1.0, gunLen * 0.10);
+      ctx.fillStyle = c;
+      ctx.fillRect(-gunLen * 0.18, gunThick * 0.9, gunThick * 1.0, gunLen * 0.08);
+      ctx.fillStyle = sh;
+      for (var j = 0; j < 3; j++) {
+        ctx.fillRect(-gunLen * 0.18 + j * 1.5, gunThick * 0.95, 0.5, gunLen * 0.07);
+      }
+    } else if (type === "smg") {
+      ctx.fillStyle = sh;
+      ctx.fillRect(-gunLen * 0.18, -gunThick * 0.4, gunLen * 0.16, gunThick * 0.8);
+      ctx.fillStyle = c;
+      ctx.fillRect(-gunLen * 0.04, -gunThick * 0.85, gunLen * 0.32, gunThick * 1.7);
+      ctx.fillStyle = hl;
+      ctx.fillRect(-gunLen * 0.04, -gunThick * 0.85, gunLen * 0.32, gunThick * 0.25);
+      fillCylinder(gunLen * 0.36, 0, gunLen * 0.36, gunThick * 0.7, hl, c, sh);
+      ctx.fillStyle = sh;
+      ctx.fillRect(gunLen * 0.72, -gunThick * 0.5, gunLen * 0.05, gunThick);
+      ctx.fillStyle = c;
+      ctx.fillRect(-gunLen * 0.05, gunThick * 0.95, gunThick * 0.9, gunLen * 0.13);
+      ctx.fillStyle = sh;
+      ctx.fillRect(-gunLen * 0.05, gunThick * 0.95, gunThick * 0.9, 0.8);
+      ctx.fillStyle = c;
+      ctx.fillRect(gunLen * 0.18, gunThick * 0.95, gunThick * 0.7, gunLen * 0.08);
+    } else if (type === "pistol") {
+      ctx.fillStyle = sh;
+      ctx.fillRect(-gunLen * 0.08, -gunThick * 0.4, gunLen * 0.14, gunThick * 1.8);
+      ctx.fillStyle = c;
+      ctx.fillRect(-gunLen * 0.08, -gunThick * 0.4, gunLen * 0.14, gunThick * 1.6);
+      ctx.fillStyle = hl;
+      ctx.fillRect(-gunLen * 0.08, -gunThick * 0.4, gunLen * 0.14, 0.6);
+      fillCylinder(gunLen * 0.25, -gunThick * 0.25, gunLen * 0.5, gunThick * 0.6, hl, c, sh);
+      ctx.fillStyle = hl;
+      ctx.fillRect(gunLen * 0.45, -gunThick * 0.55, 0.6, 1);
+    } else if (type === "shotgun") {
+      ctx.fillStyle = wood || "#5a3818";
+      ctx.fillRect(-gunLen * 0.30, -gunThick * 0.9, gunLen * 0.22, gunThick * 1.8);
+      ctx.fillStyle = "#7a5028";
+      ctx.fillRect(-gunLen * 0.30, -gunThick * 0.9, gunLen * 0.22, gunThick * 0.3);
+      ctx.fillStyle = c;
+      ctx.fillRect(-gunLen * 0.10, -gunThick * 1.0, gunLen * 0.22, gunThick * 2.0);
+      ctx.fillStyle = hl;
+      ctx.fillRect(-gunLen * 0.10, -gunThick * 1.0, gunLen * 0.22, 0.4);
+      fillCylinder(gunLen * 0.35, 0, gunLen * 0.45, gunThick * 1.1, hl, c, sh);
+      ctx.fillStyle = sh;
+      ctx.fillRect(gunLen * 0.20, -gunThick * 0.7, 1.5, gunThick * 1.4);
+      ctx.fillRect(gunLen * 0.55, -gunThick * 0.7, 1.5, gunThick * 1.4);
+    } else if (type === "mg") {
+      ctx.fillStyle = sh;
+      ctx.fillRect(-gunLen * 0.30, -gunThick * 0.7, gunLen * 0.20, gunThick * 1.4);
+      ctx.fillStyle = c;
+      ctx.fillRect(-gunLen * 0.30, -gunThick * 0.7, gunLen * 0.20, gunThick * 1.2);
+      ctx.fillStyle = c;
+      ctx.fillRect(-gunLen * 0.12, -gunThick * 0.85, gunLen * 0.24, gunThick * 1.7);
+      ctx.fillStyle = hl;
+      ctx.fillRect(-gunLen * 0.12, -gunThick * 0.85, gunLen * 0.24, 0.5);
+      fillCylinder(gunLen * 0.32, 0, gunLen * 0.30, gunThick * 1.0, hl, c, sh);
+      ctx.fillStyle = sh;
+      ctx.fillRect(gunLen * 0.62, -gunThick * 0.7, gunLen * 0.06, gunThick * 1.4);
+      fillSphere(0, gunThick * 1.4, gunThick * 1.5, "#3a3a3a", "#1a1a1a", "#0a0a0a", -1, -1, 1.5);
+      ctx.fillStyle = "#2a2a2a";
+      for (var k = 0; k < 4; k++) {
+        ctx.fillRect(-gunLen * 0.05 + k * 1.2, gunThick * 1.5, 1, 1.5);
+      }
+    } else {
+      ctx.fillStyle = palette.gunStock || "#3a3a3a";
+      ctx.fillRect(-2, -gunThick * 0.7, 4, gunThick * 1.4);
+      ctx.fillStyle = palette.gun;
+      ctx.fillRect(2, -gunThick * 0.5, gunLen, gunThick);
+      ctx.fillRect(gunLen, -gunThick * 0.7, 2, gunThick * 1.4);
+      ctx.fillRect(gunLen * 0.6, -gunThick * 0.5 - 2, 1.5, 2);
+      ctx.fillStyle = palette.gunHighlight;
+      ctx.fillRect(2, -gunThick * 0.5 + 0.5, gunLen, 0.8);
+    }
+    ctx.restore();
+  }
+
+  // ===== 動畫關節點 =====
+  function calcJointSwing(phase, isMoving) {
+    if (!isMoving) return { shoulder: 0, elbow: 0, hip: 0, knee: 0 };
+    var s = Math.sin(phase * 1.4);
+    var c = Math.cos(phase * 1.4);
+    return {
+      shoulder: s * 0.3,
+      elbow: 0.15 + Math.max(0, c) * 0.1,
+      hip: s * 0.25,
+      knee: 0.2 + Math.max(0, -c) * 0.3
+    };
+  }
+
+  // ===== 遊戲邏輯 =====
+  function spawnEnemy() {
+    var side = Math.floor(Math.random() * 4);
+    var x, y;
+    if (side === 0) { x = -30; y = Math.random() * H; }
+    else if (side === 1) { x = W + 30; y = Math.random() * H; }
+    else if (side === 2) { x = Math.random() * W; y = -30; }
+    else { x = Math.random() * W; y = H + 30; }
+
+    var typeRoll = Math.random();
+    var e;
+    if (wave >= 3 && typeRoll < 0.15) {
+      e = { type: "heavy", r: 22, hp: 60 + wave * 8, speed: 55 + wave * 2, color: "#c14bff",
+            dmg: 25, score: 30, scale: 1.35, weapon: "mg" };
+    } else if (wave >= 2 && typeRoll < 0.4) {
+      e = { type: "fast", r: 11, hp: 12 + wave * 2, speed: 170 + wave * 6, color: "#ffb84d",
+            dmg: 8, score: 15, scale: 0.85, weapon: "pistol" };
+    } else {
+      e = { type: "normal", r: 14, hp: 24 + wave * 4, speed: 95 + wave * 4, color: "#ff5a5a",
+            dmg: 15, score: 10, scale: 1.0, weapon: "smg" };
+    }
+    e.x = x; e.y = y; e.maxHp = e.hp; e.hitFlash = 0;
+    e._lastX = x; e._lastY = y;
+    e._animPhase = Math.random() * Math.PI * 2;
+    e.facing = Math.floor(Math.random() * 4);
+    enemies.push(e);
+  }
+
+  function shoot() {
+    var a = player.angle;
+    var spread = (Math.random() - 0.5) * 0.06;
+    var gunTipDist = player.bodyW * 0.3 + player.gunLen;
+    var gunTipX = player.x + Math.cos(a) * gunTipDist;
+    var gunTipY = player.y + Math.sin(a) * gunTipDist;
+    var bulletSpeed = 640;
+    var bulletDmg = 14;
+    // 金色武器加成
+    if (goldWeapons === "crimson_rifle") bulletDmg = 21;  // +50% 攻擊
+    if (goldWeapons === "platinum_pistol") bulletSpeed = 960; // +50% 射程/速度
+    if (goldWeapons === "golden_launcher") bulletSpeed = 480; // 慢但 AoE
+    bullets.push({
+      x: gunTipX, y: gunTipY, z: 14,
+      vx: Math.cos(a + spread) * bulletSpeed,
+      vy: Math.sin(a + spread) * bulletSpeed,
+      vz: 0,
+      r: goldWeapons === "golden_launcher" ? 7 : 4,
+      dmg: bulletDmg,
+      life: 1.2, rot: 0,
+      gold: !!goldWeapons,
+      goldType: goldWeapons
+    });
+    for (var i = 0; i < 3; i++) {
+      particles.push({
+        x: gunTipX + Math.cos(a) * 4, y: gunTipY + Math.sin(a) * 4,
+        vx: Math.cos(a + (Math.random() - 0.5)) * 120,
+        vy: Math.sin(a + (Math.random() - 0.5)) * 120,
+        r: 2 + Math.random() * 2, life: 0.12, maxLife: 0.12, color: "#ffd34d"
+      });
+    }
+    playShoot();
+  }
+  function shootSecondary() {
+    var a = player.angle;
+    var spread = (Math.random() - 0.5) * 0.08;
+    var gunTipDist = player.bodyW * 0.3 + player.gunLen;
+    var perpX = -Math.sin(a) * 6;
+    var perpY = Math.cos(a) * 6;
+    var gunTipX = player.x + Math.cos(a) * gunTipDist + perpX;
+    var gunTipY = player.y + Math.sin(a) * gunTipDist + perpY;
+    bullets.push({
+      x: gunTipX, y: gunTipY, z: 14,
+      vx: Math.cos(a + spread) * 640, vy: Math.sin(a + spread) * 640, vz: 0,
+      r: 4, life: 1.2, rot: 0
+    });
+    for (var i = 0; i < 3; i++) {
+      particles.push({
+        x: gunTipX + Math.cos(a) * 4, y: gunTipY + Math.sin(a) * 4,
+        vx: Math.cos(a + (Math.random() - 0.5)) * 120,
+        vy: Math.sin(a + (Math.random() - 0.5)) * 120,
+        r: 2 + Math.random() * 2, life: 0.12, maxLife: 0.12, color: "#ffd34d"
+      });
+    }
+    playShoot();
+  }
+
+  function burst(x, y, color, n) {
+    for (var i = 0; i < n; i++) {
+      var a = Math.random() * Math.PI * 2, s = 60 + Math.random() * 220;
+      particles.push({
+        x: x, y: y,
+        vx: Math.cos(a) * s, vy: Math.sin(a) * s,
+        r: 2 + Math.random() * 3.5, life: 0.35 + Math.random() * 0.3,
+        maxLife: 0.6, color: color
+      });
+    }
+  }
+
+  function updateHud() {
+    scoreEl.textContent = score;
+    hpBarEl.style.width = Math.max(0, player.hp / player.maxHp * 100) + "%";
+    waveEl.textContent = "第 " + wave + " 波";
+    if (droneCountEl) droneCountEl.textContent = drones.length;
+    // 角色面板 (左上)
+    var charHpText = document.getElementById("charHpText");
+    if (charHpText) charHpText.textContent = Math.max(0, Math.ceil(player.hp)) + "/" + player.maxHp;
+    var charHpBar = document.getElementById("charHpBar");
+    if (charHpBar) charHpBar.style.width = Math.max(0, player.hp / player.maxHp * 100) + "%";
+    var charExpBar = document.getElementById("charExpBar");
+    if (charExpBar) charExpBar.style.width = Math.max(0, player.exp / player.expToNext * 100) + "%";
+    var charLv = document.getElementById("charLv");
+    if (charLv) charLv.textContent = player.level;
+    // 進化卡片 (右上)
+    var evoNow = document.getElementById("evoNow");
+    var evoMax = document.getElementById("evoMax");
+    var evoStars = document.getElementById("evoStars");
+    if (evoNow) evoNow.textContent = killsThisWave;
+    if (evoMax) evoMax.textContent = evoGoal;
+    if (evoStars) evoStars.textContent = "★".repeat(Math.min(5, Math.floor(player.level / 2))) + "☆".repeat(5 - Math.min(5, Math.floor(player.level / 2)));
+  }
+
+  // ===== 角色頭像 (骷髏) =====
+  function drawCharAvatar() {
+    var cv = document.getElementById("charAvatar");
+    if (!cv) return;
+    var c = cv.getContext("2d");
+    c.clearRect(0, 0, 56, 56);
+    // 背景
+    var bgGrad = c.createLinearGradient(0, 0, 0, 56);
+    bgGrad.addColorStop(0, "#3a2a2a");
+    bgGrad.addColorStop(1, "#1a0a0a");
+    c.fillStyle = bgGrad;
+    c.fillRect(0, 0, 56, 56);
+    // 骷髏 (圓頭 + 眼窩 + 嘴)
+    c.fillStyle = "#e8d8c0";
+    c.beginPath();
+    c.arc(28, 24, 16, 0, Math.PI * 2);
+    c.fill();
+    // 下顎
+    c.fillRect(20, 36, 16, 8);
+    // 牙齒
+    c.fillStyle = "#1a0a0a";
+    for (var t = 0; t < 4; t++) {
+      c.fillRect(22 + t * 3, 38, 1, 4);
+    }
+    // 眼窩 (大紅眼)
+    c.fillStyle = "#aa1010";
+    c.beginPath();
+    c.arc(23, 24, 4, 0, Math.PI * 2);
+    c.fill();
+    c.beginPath();
+    c.arc(33, 24, 4, 0, Math.PI * 2);
+    c.fill();
+    // 眼窩黑邊
+    c.fillStyle = "#000";
+    c.beginPath();
+    c.arc(23, 24, 2.5, 0, Math.PI * 2);
+    c.fill();
+    c.beginPath();
+    c.arc(33, 24, 2.5, 0, Math.PI * 2);
+    c.fill();
+    // 紅眼高光
+    c.fillStyle = "#ff5050";
+    c.beginPath();
+    c.arc(23, 24, 1, 0, Math.PI * 2);
+    c.fill();
+    c.beginPath();
+    c.arc(33, 24, 1, 0, Math.PI * 2);
+    c.fill();
+    // 鼻孔
+    c.fillStyle = "#1a0a0a";
+    c.beginPath();
+    c.moveTo(28, 30);
+    c.lineTo(26, 34);
+    c.lineTo(30, 34);
+    c.closePath();
+    c.fill();
+    // 紅頭巾 (頂部)
+    c.fillStyle = "#aa3030";
+    c.fillRect(14, 10, 28, 6);
+    c.fillRect(12, 14, 32, 4);
+  }
+
+  // ===== 進化頭像 (木乃伊/骷髏戰士) =====
+  function drawEvoAvatar() {
+    var cv = document.getElementById("evoAvatar");
+    if (!cv) return;
+    var c = cv.getContext("2d");
+    c.clearRect(0, 0, 48, 48);
+    // 背景
+    var bgGrad = c.createLinearGradient(0, 0, 0, 48);
+    bgGrad.addColorStop(0, "#3a2a1a");
+    bgGrad.addColorStop(1, "#1a0a08");
+    c.fillStyle = bgGrad;
+    c.fillRect(0, 0, 48, 48);
+    // 木乃伊纏繃帶
+    c.fillStyle = "#d4c4a8";
+    c.beginPath();
+    c.arc(24, 20, 13, 0, Math.PI * 2);
+    c.fill();
+    // 繃帶紋路
+    c.strokeStyle = "#9a8a6e";
+    c.lineWidth = 1;
+    for (var b = 0; b < 4; b++) {
+      c.beginPath();
+      c.moveTo(12, 14 + b * 5);
+      c.lineTo(36, 14 + b * 5);
+      c.stroke();
+    }
+    // 眼睛縫隙 (深紅光)
+    c.fillStyle = "#aa2020";
+    c.fillRect(19, 18, 4, 2);
+    c.fillRect(25, 18, 4, 2);
+    // 盾牌 (右下小圖示)
+    c.fillStyle = "#7a5a2a";
+    c.beginPath();
+    c.arc(34, 36, 4, 0, Math.PI * 2);
+    c.fill();
+    c.strokeStyle = "#ffd34d";
+    c.lineWidth = 1;
+    c.beginPath();
+    c.arc(34, 36, 4, 0, Math.PI * 2);
+    c.stroke();
+    c.fillStyle = "#ffd34d";
+    c.fillRect(33, 36, 2, 2);
+  }
+
+  // 升級計數 (擊殺累積)
+  var killsThisWave = 0;
+  var evoGoal = 5;
+
+  function clamp(v, a, b) { return v < a ? a : (v > b ? b : v); }
+
+  function angleToFacing(angle) {
+    var a = angle;
+    while (a < 0) a += Math.PI * 2;
+    while (a >= Math.PI * 2) a -= Math.PI * 2;
+    var step = Math.PI / 2;
+    return Math.floor((a + step / 2) / step) % 4;
+  }
+
+  // ===== 升級解鎖 =====
+  function unlockWave(w) {
+    if (w >= UNLOCK.DUAL_WAVE && !player.dualUnlocked) {
+      player.dual = true; player.dualUnlocked = true;
+      if (dualTagEl) dualTagEl.classList.add("show");
+      burst(player.x, player.y, "#ffd34d", 24);
+      flash = 0.3;
+    }
+    if (w >= UNLOCK.SHIELD_WAVE) {
+      if (shieldTagEl) shieldTagEl.classList.add("show");
+    }
+    if (w >= UNLOCK.DRONE1_WAVE) {
+      if (droneTagEl) droneTagEl.classList.add("show");
+    }
+    // 每 5 波召喚 1 台無人機 (5/10/15/...) — 取消舊的 wave 7/9 固定 2 台上限
+    if (w >= 5 && w % 5 === 0) {
+      spawnDrone(drones.length);
+      if (droneCountEl) droneCountEl.textContent = drones.length;
+    }
+    if (w >= UNLOCK.TEAMMATE_WAVE && w === UNLOCK.TEAMMATE_WAVE) {
+      spawnTeammates();
+    }
+    // 7/9 波召喚 MG 隊員 (無敵)
+    if (w === 7 || w === 9) {
+      spawnMgTeammate();
+    } else if (w >= 3 && w % 3 === 0) {
+      // 其餘每 3 波召喚 1 名隨機隊友 (3/6/12/15/...)
+      spawnTeammateRandom();
+    }
+  }
+
+  function spawnDruneDroneId(idx) {
+    // 環形編隊: 多機均分 360°
+    var phaseOffset = idx * (Math.PI * 2 / Math.max(drones.length + 1, 2));
+    drones.push({
+      angle: phaseOffset,                  // 環形位置 (相對玩家)
+      orbitRadius: 100 + (idx * 4),        // 不同無人機半徑略不同
+      bobAmp: 6 + idx * 2,                 // 飄動幅度
+      bobFreq: 1.5 + idx * 0.3,            // 飄動頻率
+      x: player.x, y: player.y,
+      targetEnemy: null,
+      fireCd: 0, fireRate: 1.4,            // 每 1.4 秒發射一次
+      spin: 0                              // 旋翼動畫
+    });
+  }
+  // alias
+  function spawnDrone(idx) { spawnDruneDroneId(idx); }
+
+  // ===== BOSS 生成 =====
+  // 3 種類型: tank(裝甲)、heavy(重火力)、spitter(刺蛇)
+  function spawnBoss() {
+    var types = ["tank", "heavy", "spitter"];
+    var type = types[Math.floor(Math.random() * 3)];
+    var boss;
+    // 從畫面外生成,確保玩家能看到它走進來
+    var side = Math.floor(Math.random() * 4);
+    var x, y;
+    if (side === 0) { x = -60; y = Math.random() * H; }
+    else if (side === 1) { x = W + 60; y = Math.random() * H; }
+    else if (side === 2) { x = Math.random() * W; y = -60; }
+    else { x = Math.random() * W; y = H + 60; }
+
+    if (type === "tank") {
+      boss = {
+        type: "tank", r: 32, hp: 2000, maxHp: 2000,
+        speed: 50 + wave * 1, scale: 1.6,
+        weapon: "mg", color: "#888", score: 50,
+        dmg: 35,
+        armor: 0.3,  // 30% 傷害減免
+        fireCd: 0, fireRate: 0.3,
+        viewRange: 500
+      };
+    } else if (type === "heavy") {
+      boss = {
+        type: "heavy", r: 36, hp: 3000, maxHp: 3000,
+        speed: 35 + wave * 0.5, scale: 1.8,
+        weapon: "shotgun", color: "#5a2a6a", score: 50,
+        dmg: 50,
+        armor: 0.2,
+        fireCd: 0, fireRate: 1.2,
+        viewRange: 450,
+        burstCount: 3  // 一次 3 發
+      };
+    } else { // spitter
+      boss = {
+        type: "spitter", r: 28, hp: 1500, maxHp: 1500,
+        speed: 65 + wave * 1.2, scale: 1.7,
+        weapon: "spit", color: "#3a8a3a", score: 50,
+        dmg: 20,
+        armor: 0,
+        fireCd: 0, fireRate: 1.5,
+        viewRange: 350,
+        spitRadius: 80  // AoE
+      };
+    }
+    boss.x = x; boss.y = y; boss.hitFlash = 0;
+    boss._lastX = x; boss._lastY = y;
+    boss._animPhase = Math.random() * Math.PI * 2;
+    boss.facing = Math.floor(Math.random() * 4);
+    bosses.push(boss);
+  }
+
+  // ===== 隊友系統 (每 3 波召喚 1 名隨機隊友, 無上限) =====
+  // 5 種類型: 機槍兵/火箭兵/武士/手槍兵/雷射兵
+  var TEAMMATE_TYPES = {
+    machinegun: { name: "MG 兵", hp: 9999, weapon: "mg", fireRate: 0.125, dmg: 3,
+                  followOffset: { x: -130, y: 80 },
+                  palette: { vest: "#3a4030", helmet: "#3a4030", skin: "#c89878",
+                             pants: "#1a2010", boots: "#0a0a08", gun: "#2a2a2a",
+                             arm: "#3a4030", pack: "#2a3020" },
+                  label: "🔫 MG", labelColor: "#a4ff6b" },
+    rocket: { name: "火箭兵", hp: 9999, weapon: "rocket", fireRate: 1.5, dmg: 1000,
+              aoeRadius: 100, range: 280,
+              followOffset: { x: 0, y: -250 },
+              palette: { vest: "#5a4a3a", helmet: "#5a4a3a", skin: "#c89878",
+                         pants: "#3a2a1a", boots: "#0a0a08", gun: "#3a3a3a",
+                         arm: "#5a4a3a", pack: "#3a2a1a" },
+              label: "🚀 RKT", labelColor: "#ff8c5a" },
+    samurai: { name: "武士", hp: 9999, weapon: "katana", fireRate: 0.33, dmg: 40,
+               melee: true, range: 50, burst: 3,
+               followOffset: { x: 0, y: -80 },
+               palette: { vest: "#8a1a1a", helmet: "#8a1a1a", skin: "#e8c098",
+                          pants: "#3a1a1a", boots: "#0a0a08", gun: "#e8e8e8",
+                          arm: "#8a1a1a", pack: "#5a1a1a" },
+               label: "⚔️ SAMURAI", labelColor: "#ffaaaa" },
+    pistol: { name: "手槍兵", hp: 9999, weapon: "pistol", fireRate: 0.2, dmg: 8,
+              followOffset: { x: 130, y: 80 },
+              palette: { vest: "#2a4a5a", helmet: "#2a4a5a", skin: "#c89878",
+                         pants: "#1a2a3a", boots: "#0a0a08", gun: "#2a2a2a",
+                         arm: "#2a4a5a", pack: "#1a3040" },
+              label: "🔫 PISTOL", labelColor: "#5ad4ff" },
+    laser: { name: "雷射兵", hp: 9999, weapon: "laser", fireRate: 0.5, dmg: 20,
+             piercing: true,
+             followOffset: { x: -150, y: -100 },
+             palette: { vest: "#3a2a5a", helmet: "#3a2a5a", skin: "#b898d8",
+                       pants: "#1a0a3a", boots: "#0a0a08", gun: "#6a8aff",
+                       arm: "#3a2a5a", pack: "#2a1a4a" },
+             label: "⚡ LASER", labelColor: "#8aafff" }
+  };
+
+  function spawnTeammateRandom() {
+    // 隨機選一種
+    var typeKeys = Object.keys(TEAMMATE_TYPES);
+    var typeName = typeKeys[Math.floor(Math.random() * typeKeys.length)];
+    spawnTeammateByType(typeName);
+  }
+
+  // 7/9 波召喚 MG 隊員 (無敵) — 強制 machinegun 類型
+  function spawnMgTeammate() {
+    spawnTeammateByType("machinegun");
+  }
+
+  function spawnTeammateByType(typeName) {
+    var def = TEAMMATE_TYPES[typeName] || TEAMMATE_TYPES.machinegun;
+    var off = def.followOffset;
+    teammates.push({
+      type: typeName,
+      x: clamp(player.x + off.x, 30, W - 30),
+      y: clamp(player.y + off.y, 30, H - 30),
+      hp: def.hp, maxHp: def.hp,
+      fireCd: Math.random() * 0.5,
+      fireRate: def.fireRate,
+      viewRange: def.range || 350,
+      target: null,
+      def: def,
+      bobPhase: Math.random() * Math.PI * 2,
+      facing: 0
+    });
+    burst(player.x + off.x, player.y + off.y, def.labelColor, 18);
+    flash = 0.2;
+  }
+
+  // ===== 場景生成 (種子隨機, 確保重生一致) =====
+  // 使用簡易 LCG 隨機
+  var _scnSeed = 12345;
+  function scnRand() {
+    _scnSeed = (_scnSeed * 1664525 + 1013904223) % 4294967296;
+    return _scnSeed / 4294967296;
+  }
+
+  function generateScenery() {
+    scenery = [];
+    _scnSeed = 12345; // 確保每次重玩都一致
+    // 石碑 (碰撞體) — 6-10 個, 寬 18-28 高 26-36 px
+    var graveCount = 6 + Math.floor(scnRand() * 5);
+    for (var i = 0; i < graveCount; i++) {
+      var x = 80 + scnRand() * (W - 160);
+      var y = 80 + scnRand() * (H - 160);
+      var gw = 18 + scnRand() * 10;
+      var gh = 26 + scnRand() * 10;
+      scenery.push({
+        type: "gravestone",
+        x: x, y: y,
+        w: gw, h: gh,
+        radius: Math.max(gw, gh) * 0.45,
+        collide: true,
+        stoneColor: ["#5a5a5a", "#6a6a6a", "#707070"][Math.floor(scnRand() * 3)],
+        snowOnTop: scnRand() < 0.7,
+        rot: (scnRand() - 0.5) * 0.4  // 微傾斜
+      });
+    }
+    // 柵欄 (裝飾, 不碰撞) — 5-8 段, 80-120 px 長
+    var fenceCount = 5 + Math.floor(scnRand() * 4);
+    for (var f = 0; f < fenceCount; f++) {
+      var fx = 60 + scnRand() * (W - 120);
+      var fy = 60 + scnRand() * (H - 120);
+      var flen = 80 + scnRand() * 40;
+      var fang = scnRand() * Math.PI;
+      scenery.push({
+        type: "fence",
+        x: fx, y: fy,
+        length: flen,
+        angle: fang,
+        radius: 0,
+        collide: false
+      });
+    }
+    // 拱門 (裝飾, 不碰撞) — 2-3 個
+    var archCount = 2 + Math.floor(scnRand() * 2);
+    for (var a = 0; a < archCount; a++) {
+      var ax = 100 + scnRand() * (W - 200);
+      var ay = 100 + scnRand() * (H - 200);
+      scenery.push({
+        type: "arch",
+        x: ax, y: ay,
+        radius: 0,
+        collide: false
+      });
+    }
+    // 墓堆 (小裝飾, 不碰撞) — 8-12 堆
+    var moundCount = 8 + Math.floor(scnRand() * 5);
+    for (var m = 0; m < moundCount; m++) {
+      var mx = 40 + scnRand() * (W - 80);
+      var my = 40 + scnRand() * (H - 80);
+      var msz = 8 + scnRand() * 6;
+      scenery.push({
+        type: "mound",
+        x: mx, y: my,
+        size: msz,
+        radius: 0,
+        collide: false,
+        dirtColor: ["#3a2818", "#4a3018", "#2a1a10"][Math.floor(scnRand() * 3)]
+      });
+    }
+  }
+
+  // 檢查某點是否碰到碰撞體
+  function collidesWithScenery(x, y, r) {
+    for (var i = 0; i < scenery.length; i++) {
+      var s = scenery[i];
+      if (!s.collide) continue;
+      if (Math.hypot(x - s.x, y - s.y) < r + s.radius) return s;
+    }
+    return null;
+  }
+
+  // 召喚機槍班: 2 位 AI 臥姿趴著 + 沙包銃架
+  function spawnTeammates() {
+    aiTeammates = [];
+    // 隨玩家位置 200-300 px 範圍內隨機生成 (左右各一)
+    var cx = player.x, cy = player.y;
+    var side = Math.random() < 0.5 ? -1 : 1;
+    var offsets = [
+      [side * (220 + Math.random() * 80), -30 + Math.random() * 60],
+      [-side * (220 + Math.random() * 80), -30 + Math.random() * 60]
+    ];
+    for (var i = 0; i < 2; i++) {
+      aiTeammates.push({
+        x: clamp(cx + offsets[i][0], 30, W - 30),
+        y: clamp(cy + offsets[i][1], 30, H - 30),
+        hp: 500, maxHp: 500,
+        fireCd: i * 0.3,
+        fireRate: 0.12,
+        viewRange: 400,
+        target: null,
+        bobPhase: Math.random() * Math.PI * 2,
+        facing: side * i > 0 ? 0 : 2  // 朝向玩家方向
+      });
+    }
+    if (teammateTagEl) {
+      teammateTagEl.classList.add("show");
+      teammateTagEl.innerHTML = '🪖 機槍班 ×<span id="teammateCount">2</span>';
+    }
+    for (var k = 0; k < aiTeammates.length; k++) {
+      burst(aiTeammates[k].x, aiTeammates[k].y, "#a4ff6b", 20);
+    }
+    flash = 0.3;
+  }
+
+  // ===== Update =====
+  function update(dt) {
+    gameTime += dt;
+
+    // --- 玩家移動 ---
+    var mx = 0, my = 0;
+    if (keys["KeyW"] || keys["ArrowUp"]) my -= 1;
+    if (keys["KeyS"] || keys["ArrowDown"]) my += 1;
+    if (keys["KeyA"] || keys["ArrowLeft"]) mx -= 1;
+    if (keys["KeyD"] || keys["ArrowRight"]) mx += 1;
+    if (touchMove) { mx += touchMove.dx; my += touchMove.dy; }
+    var ml = Math.hypot(mx, my);
+    if (ml > 1) { mx /= ml; my /= ml; }
+
+    _prevPx = player.x; _prevPy = player.y;
+    var newX = clamp(player.x + mx * player.speed * dt, player.r, W - player.r);
+    var newY = clamp(player.y + my * player.speed * dt, player.r, H - player.r);
+    // 場景碰撞: 如果新位置會撞到,只允許 X 或 Y 方向的移動
+    if (!collidesWithScenery(newX, newY, player.r)) {
+      player.x = newX; player.y = newY;
+    } else if (!collidesWithScenery(newX, player.y, player.r)) {
+      player.x = newX;  // 只 X
+    } else if (!collidesWithScenery(player.x, newY, player.r)) {
+      player.y = newY;  // 只 Y
+    }
+    // 否則擋住不動
+
+    player.angle = Math.atan2(mouse.y - player.y, mouse.x - player.x);
+    player.facing = angleToFacing(player.angle);
+
+    player.fireCd -= dt;
+    if ((mouse.down || keys["Space"]) && player.fireCd <= 0) {
+      shoot(); player.fireCd = player.fireRate;
+    }
+    if (player.dual) {
+      if (player.fireCd2 < 0) player.fireCd2 = 0;
+      player.fireCd2 -= dt;
+      if ((mouse.down || keys["Space"]) && player.fireCd2 <= 0) {
+        shootSecondary(); player.fireCd2 = player.fireRate2;
+      }
+    }
+    if (player.inv > 0) player.inv -= dt;
+
+    // --- 防護罩計時 ---
+    if (player.shield.active) {
+      player.shield.time -= dt;
+      if (player.shield.time <= 0) {
+        player.shield.active = false;
+        player.shield.time = 0;
+        burst(player.x, player.y, "#6bd4ff", 16);
+      }
+    }
+
+    // --- 波次 ---
+    spawnTimer -= dt;
+    var spawnInterval = Math.max(0.35, 1.4 - wave * 0.12);
+    if (spawnTimer <= 0) { spawnEnemy(); spawnTimer = spawnInterval; }
+    waveTimer += dt;
+    if (waveTimer > 22) {
+      waveTimer = 0;
+      wave++;
+      unlockWave(wave);
+      // 第 13 波起,每波生成 1 隻 BOSS
+      if (wave >= UNLOCK.BOSS_WAVE) {
+        spawnBoss();
+      }
+      // 每波重置擊殺計數 + 動態調整目標
+      killsThisWave = 0;
+      evoGoal = 5 + Math.floor(wave * 0.5);
+      updateHud();
+    }
+
+    // --- 子彈 (玩家) ---
+    for (var i = bullets.length - 1; i >= 0; i--) {
+      var b = bullets[i];
+      b.x += b.vx * dt; b.y += b.vy * dt;
+      b.z = (b.z || 0) + (b.vz || 0) * dt;
+      b.vz = (b.vz || 0) + 380 * dt;
+      b.life -= dt;
+      b.rot = (b.rot || 0) + 12 * dt;
+      // 子彈撞到場景碰撞體 → 消失 + 火花
+      var hitScn = collidesWithScenery(b.x, b.y, b.r);
+      if (hitScn) {
+        burst(b.x, b.y, "#ffd34d", 3);
+        bullets.splice(i, 1);
+        continue;
+      }
+      // 刺蛇毒液: 落地後爆炸 AoE
+      if (b.spit && (b.life <= 0 || b.z < 0)) {
+        triggerExplosion(b.x, b.y, b.spitRadius || 60, b.spitDmg || 20);
+        bullets.splice(i, 1);
+        continue;
+      }
+      // 隊友火箭: 落地爆炸
+      if (b.rocket && (b.life <= 0 || b.z < 0)) {
+        triggerExplosion(b.x, b.y, b.aoeRadius || 80, b.dmg || 50);
+        bullets.splice(i, 1);
+        continue;
+      }
+      // BOSS 子彈打到玩家
+      if (b.fromBoss && Math.hypot(b.x - player.x, b.y - player.y) < b.r + player.r) {
+        if (!player.shield.active && player.inv <= 0) {
+          player.hp -= 10;
+          player.inv = 0.5;
+          burst(player.x, player.y, "#ff5a5a", 6);
+          shake = 6;
+          updateHud();
+          if (player.hp <= 0) { gameOver(); return; }
+        }
+        bullets.splice(i, 1);
+        continue;
+      }
+      if (b.life <= 0 || b.x < -40 || b.x > W + 40 || b.y < -40 || b.y > H + 40 || b.z < -2) {
+        bullets.splice(i, 1);
+      }
+    }
+
+    // --- 飛彈 (無人機) ---
+    for (var mi = missiles.length - 1; mi >= 0; mi--) {
+      var m = missiles[mi];
+      m.life -= dt;
+      // 追蹤邏輯: 若目標還活著,每幀微調速度向量往目標
+      if (m.target) {
+        var tgtStillAlive = false;
+        for (var ee = 0; ee < enemies.length; ee++) {
+          if (enemies[ee] === m.target && enemies[ee].hp > 0) { tgtStillAlive = true; break; }
+        }
+        if (tgtStillAlive) {
+          var da = Math.atan2(m.target.y - m.y, m.target.x - m.x);
+          var curA = Math.atan2(m.vy, m.vx);
+          // 角度差,平滑轉向
+          var diff = da - curA;
+          while (diff > Math.PI) diff -= Math.PI * 2;
+          while (diff < -Math.PI) diff += Math.PI * 2;
+          var turnRate = 6; // rad/s
+          if (diff > turnRate * dt) diff = turnRate * dt;
+          if (diff < -turnRate * dt) diff = -turnRate * dt;
+          var newA = curA + diff;
+          var sp = Math.hypot(m.vx, m.vy);
+          m.vx = Math.cos(newA) * sp;
+          m.vy = Math.sin(newA) * sp;
+        }
+      }
+      m.x += m.vx * dt; m.y += m.vy * dt;
+      m.rot = Math.atan2(m.vy, m.vx);
+
+      // 煙尾粒子
+      if (Math.random() < 0.6) {
+        particles.push({
+          x: m.x - Math.cos(m.rot) * 4,
+          y: m.y - Math.sin(m.rot) * 4,
+          vx: (Math.random() - 0.5) * 30,
+          vy: (Math.random() - 0.5) * 30,
+          r: 2 + Math.random() * 2,
+          life: 0.35, maxLife: 0.35,
+          color: Math.random() < 0.5 ? "#888" : "#aaa"
+        });
+      }
+
+      // 命中偵測
+      var hit = false;
+      for (var ej = enemies.length - 1; ej >= 0; ej--) {
+        var en = enemies[ej];
+        if (en.hp <= 0) continue;
+        if (Math.hypot(m.x - en.x, m.y - en.y) < m.r + en.r + 4) {
+          hit = true;
+          break;
+        }
+      }
+      // 撞到場景碰撞體
+      if (!hit && collidesWithScenery(m.x, m.y, m.r + 2)) hit = true;
+      // 距離過遠自爆
+      var distToPlayer = Math.hypot(m.x - player.x, m.y - player.y);
+      if (hit || m.life <= 0 || distToPlayer > 800) {
+        // 爆炸 (AoE)
+        triggerExplosion(m.x, m.y, 40, 30);
+        missiles.splice(mi, 1);
+        continue;
+      }
+    }
+
+    // --- 爆炸擴散 ---
+    for (var ex = explosions.length - 1; ex >= 0; ex--) {
+      var e = explosions[ex];
+      e.time -= dt;
+      if (e.time <= 0) explosions.splice(ex, 1);
+    }
+
+    // --- 敵人 ---
+    for (var j = enemies.length - 1; j >= 0; j--) {
+      var e = enemies[j];
+      var ea = Math.atan2(player.y - e.y, player.x - e.x);
+      e._lastX = e.x; e._lastY = e.y;
+      var eNewX = e.x + Math.cos(ea) * e.speed * dt;
+      var eNewY = e.y + Math.sin(ea) * e.speed * dt;
+      if (!collidesWithScenery(eNewX, eNewY, e.r)) {
+        e.x = eNewX; e.y = eNewY;
+      } else if (!collidesWithScenery(eNewX, e.y, e.r)) {
+        e.x = eNewX;
+      } else if (!collidesWithScenery(e.x, eNewY, e.r)) {
+        e.y = eNewY;
+      }
+      e.facing = angleToFacing(ea);
+      e._animPhase += 0.18;
+      if (e.hitFlash > 0) e.hitFlash -= dt;
+
+      // 撞玩家 (防護罩狀態下免疫)
+      var dp = Math.hypot(player.x - e.x, player.y - e.y);
+      if (dp < player.r + e.r && player.inv <= 0) {
+        if (!player.shield.active) {
+          player.hp -= e.dmg;
+          player.inv = 0.6;
+          shake = 8;
+          flash = 0.25;
+          burst(player.x, player.y, "#ff5a5a", 10);
+          updateHud();
+          if (player.hp <= 0) { gameOver(); return; }
+        } else {
+          // 防護罩把敵人彈開
+          var push = (dp - (player.r + e.r)) * -2;
+          e.x += push; e.y += push;
+        }
+      }
+      // 撞機槍班 AI (可扣血,並把敵人彈開)
+      for (var aiK = aiTeammates.length - 1; aiK >= 0; aiK--) {
+        var aiC = aiTeammates[aiK];
+        var adp = Math.hypot(aiC.x - e.x, aiC.y - e.y);
+        if (adp < 22 + e.r) {
+          aiC.hp -= e.dmg;
+          aiC.hitFlash = 0.1;
+          var apush = (adp - (22 + e.r)) * -2;
+          e.x += apush; e.y += apush;
+        }
+      }
+      // 撞隊友 (新系統, 無敵: 隊友不會扣血,只把敵人彈開)
+      for (var tm = teammates.length - 1; tm >= 0; tm--) {
+        var tmC = teammates[tm];
+        var tdp = Math.hypot(tmC.x - e.x, tmC.y - e.y);
+        if (tdp < 14 + e.r) {
+          var tpush = (tdp - (14 + e.r)) * -2;
+          e.x += tpush; e.y += tpush;
+        }
+      }
+
+      // 被子彈打中
+      for (var k = bullets.length - 1; k >= 0; k--) {
+        var bb = bullets[k];
+        if (Math.hypot(bb.x - e.x, bb.y - e.y) < bb.r + e.r) {
+          var dmg = bb.dmg || 14;
+          e.hp -= dmg;
+          e.hitFlash = 0.08;
+          burst(bb.x, bb.y, "#ffd34d", 3);
+          // 雷射/穿透子彈不消失
+          if (!bb.piercing && !bb.laser) {
+            bullets.splice(k, 1);
+          }
+          // golden_launcher 命中觸發小型 AoE
+          if (bb.goldType === "golden_launcher") {
+            triggerExplosion(bb.x, bb.y, 50, dmg * 0.5);
+          }
+          if (e.hp <= 0) {
+            score += e.score;
+            burst(e.x, e.y, e.color, 14);
+            // 第 5 波起,8% 機率掉防護罩,其餘掉補血包
+            if (Math.random() < 0.08) {
+              if (wave >= UNLOCK.SHIELD_WAVE) {
+                pickups.push({ x: e.x, y: e.y, r: 11, life: 12, pulse: 0, type: "shield" });
+              } else {
+                pickups.push({ x: e.x, y: e.y, r: 9, life: 8, pulse: 0, type: "hp" });
+              }
+            } else if (Math.random() < 0.5) {
+              pickups.push({ x: e.x, y: e.y, r: 9, life: 8, pulse: 0, type: "hp" });
+            }
+            enemies.splice(j, 1);
+            // 擊殺計數 + EXP
+            killsThisWave++;
+            player.exp += 5;
+            while (player.exp >= player.expToNext) {
+              player.exp -= player.expToNext;
+              player.level++;
+              player.maxHp += 20;
+              player.hp = player.maxHp;  // 升級補滿
+              player.expToNext = Math.floor(player.expToNext * 1.4);
+              burst(player.x, player.y, "#ffd34d", 24);
+              flash = 0.2;
+            }
+            updateHud();
+          }
+                        break;
+                      }
+                    }
+
+      // 被飛彈爆炸 AoE 波及
+      for (var ex2 = 0; ex2 < explosions.length; ex2++) {
+        var exp = explosions[ex2];
+        if (exp.hitIds && exp.hitIds.indexOf(e._id) >= 0) continue;
+        if (!exp.hitIds) exp.hitIds = [];
+        if (Math.hypot(e.x - exp.x, e.y - exp.y) < exp.radius) {
+          e.hp -= 40;  // AoE 傷害
+          e.hitFlash = 0.1;
+          exp.hitIds.push(e._id || (e._id = Math.random()));
+          if (e.hp <= 0) {
+            score += e.score;
+            burst(e.x, e.y, e.color, 14);
+            enemies.splice(j, 1);
+            updateHud();
+          }
+        }
+      }
+    }
+
+    // --- 拾取物 (補血 + 防護罩) ---
+    for (var p = pickups.length - 1; p >= 0; p--) {
+      var pk = pickups[p];
+      pk.life -= dt; pk.pulse += dt;
+      if (pk.life <= 0) { pickups.splice(p, 1); continue; }
+
+      // 自動吸入範圍 (50 px)
+      var suctionDist = 50;
+      var dp2 = Math.hypot(player.x - pk.x, player.y - pk.y);
+      if (dp2 < suctionDist) {
+        // 拉向玩家
+        var dx = player.x - pk.x, dy = player.y - pk.y;
+        var dlen = Math.hypot(dx, dy);
+        if (dlen > 0) {
+          var pullSp = 800;
+          pk.x += (dx / dlen) * pullSp * dt;
+          pk.y += (dy / dlen) * pullSp * dt;
+        }
+      }
+      // 接觸即觸發
+      if (Math.hypot(player.x - pk.x, player.y - pk.y) < player.r + pk.r + 4) {
+        if (pk.type === "hp") {
+          player.hp = Math.min(player.maxHp, player.hp + 20);
+          burst(pk.x, pk.y, "#6bff8f", 8);
+          playPickup();
+        } else if (pk.type === "shield") {
+          player.shield.active = true;
+          player.shield.time = player.shield.max;
+          burst(pk.x, pk.y, "#6bd4ff", 16);
+          flash = 0.15;
+          playPickup();
+        } else if (pk.type === "gold_weapon") {
+          // 立即裝備金色武器
+          goldWeapons = pk.weapon;
+          burst(pk.x, pk.y, "#ffd34d", 24);
+          burst(pk.x, pk.y, "#ffffff", 12);
+          flash = 0.4;
+          shake = 8;
+          playGold();
+          // 更新 HUD
+          if (goldWeaponTagEl && goldWeaponNameEl) {
+            var n = pk.weapon === "crimson_rifle" ? "CRIMSON"
+                   : pk.weapon === "platinum_pistol" ? "PLATINUM"
+                   : "GOLDEN";
+            goldWeaponNameEl.textContent = n;
+            goldWeaponTagEl.classList.add("show");
+          }
+        }
+        pickups.splice(p, 1);
+        updateHud();
+      }
+    }
+
+    // --- 無人機 ---
+    for (var di = 0; di < drones.length; di++) {
+      var d = drones[di];
+      d.spin += dt * 30;  // 旋翼動畫
+      d.fireCd -= dt;
+
+      // 環形跟隨 (基於 d.angle)
+      d.angle += dt * 0.6;  // 環形轉速
+      var bob = Math.sin(gameTime * d.bobFreq + di) * d.bobAmp;
+      var tx = player.x + Math.cos(d.angle) * d.orbitRadius;
+      var ty = player.y + Math.sin(d.angle) * d.orbitRadius * 0.6 + bob;
+      // 平滑跟隨
+      d.x += (tx - d.x) * Math.min(1, dt * 8);
+      d.y += (ty - d.y) * Math.min(1, dt * 8);
+
+      // 偵測最近敵人 (250 px 內)
+      var nearest = null, nearestD = 250;
+      for (var dn = 0; dn < enemies.length; dn++) {
+        if (enemies[dn].hp <= 0) continue;
+        var dd = Math.hypot(enemies[dn].x - d.x, enemies[dn].y - d.y);
+        if (dd < nearestD) { nearest = enemies[dn]; nearestD = dd; }
+      }
+      d.targetEnemy = nearest;
+      // 鎖定時顯示瞄準線
+      if (nearest && d.fireCd <= 0) {
+        var ang = Math.atan2(nearest.y - d.y, nearest.x - d.x);
+        // 雙發模式: 兩個彈並列 (主軸 ±8 px 偏移)
+        // 如果玩家有 golden_launcher → 升級為雙飛彈 (追蹤彈)
+        var useMissile = goldWeapons === "golden_launcher";
+        var burstOffsets = [-8, 8];  // 並列偏移
+        for (var bi = 0; bi < 2; bi++) {
+          var perpX = -Math.sin(ang) * burstOffsets[bi];
+          var perpY = Math.cos(ang) * burstOffsets[bi];
+          if (useMissile) {
+            // 雙飛彈 (追蹤)
+            missiles.push({
+              x: d.x + perpX, y: d.y + perpY,
+              vx: Math.cos(ang) * 380,
+              vy: Math.sin(ang) * 380,
+              r: 4, life: 4, rot: ang,
+              target: nearest
+            });
+          } else {
+            // 雙發子彈 (直線)
+            bullets.push({
+              x: d.x + perpX,
+              y: d.y + perpY,
+              z: 12,
+              vx: Math.cos(ang) * 640,
+              vy: Math.sin(ang) * 640,
+              vz: 0,
+              r: 4, life: 1.0, rot: 0,
+              fromDrone: true,
+              dmg: 10
+            });
+          }
+          // 發射火焰 (兩個位置各 2 顆)
+          for (var pf = 0; pf < 2; pf++) {
+            particles.push({
+              x: d.x + perpX - Math.cos(ang) * 4,
+              y: d.y + perpY - Math.sin(ang) * 4,
+              vx: Math.cos(ang + (Math.random() - 0.5)) * 90,
+              vy: Math.sin(ang + (Math.random() - 0.5)) * 90,
+              r: 1.5 + Math.random() * 2, life: 0.18, maxLife: 0.18, color: "#a4ff6b"
+            });
+          }
+        }
+        // 額外 2 顆粒子 (中間爆炸)
+        for (var pc = 0; pc < 2; pc++) {
+          particles.push({
+            x: d.x, y: d.y,
+            vx: (Math.random() - 0.5) * 60,
+            vy: (Math.random() - 0.5) * 60,
+            r: 1.5, life: 0.15, maxLife: 0.15, color: "#ffd34d"
+          });
+        }
+        d.fireCd = d.fireRate;
+      }
+    }
+
+    // --- BOSS (第 13 波起) ---
+    for (var bi = bosses.length - 1; bi >= 0; bi--) {
+      var boss = bosses[bi];
+      var bea = Math.atan2(player.y - boss.y, player.x - boss.x);
+      boss._lastX = boss.x; boss._lastY = boss.y;
+      var bNewX = boss.x + Math.cos(bea) * boss.speed * dt;
+      var bNewY = boss.y + Math.sin(bea) * boss.speed * dt;
+      if (!collidesWithScenery(bNewX, bNewY, boss.r)) {
+        boss.x = bNewX; boss.y = bNewY;
+      } else if (!collidesWithScenery(bNewX, boss.y, boss.r)) {
+        boss.x = bNewX;
+      } else if (!collidesWithScenery(boss.x, bNewY, boss.r)) {
+        boss.y = bNewY;
+      }
+      boss.facing = angleToFacing(bea);
+      boss._animPhase += 0.12;
+      if (boss.hitFlash > 0) boss.hitFlash -= dt;
+
+      // 撞玩家 (高傷)
+      var bdp = Math.hypot(player.x - boss.x, player.y - boss.y);
+      if (bdp < player.r + boss.r && player.inv <= 0) {
+        if (!player.shield.active) {
+          player.hp -= boss.dmg;
+          player.inv = 0.8;
+          shake = 14;
+          flash = 0.35;
+          burst(player.x, player.y, "#ff5a5a", 14);
+          updateHud();
+          if (player.hp <= 0) { gameOver(); return; }
+        }
+      }
+
+      // 被子彈打中 (含裝甲減免)
+      for (var bk = bullets.length - 1; bk >= 0; bk--) {
+        var bb = bullets[bk];
+        if (Math.hypot(bb.x - boss.x, bb.y - boss.y) < bb.r + boss.r) {
+          var dmg = 14 * (1 - (boss.armor || 0));
+          boss.hp -= dmg;
+          boss.hitFlash = 0.1;
+          burst(bb.x, bb.y, "#ffd34d", 5);
+          bullets.splice(bk, 1);
+          if (boss.hp <= 0) {
+            score += boss.score;
+            burst(boss.x, boss.y, boss.color, 24);
+            triggerExplosion(boss.x, boss.y, 60, 50);
+            // 0.1% 機率掉金色武器
+            if (Math.random() < 0.001) {
+              var wTypes = ["crimson_rifle", "platinum_pistol", "golden_launcher"];
+              var wType = wTypes[Math.floor(Math.random() * 3)];
+              pickups.push({
+                x: boss.x, y: boss.y, r: 14,
+                life: 30, pulse: 0,
+                type: "gold_weapon",
+                weapon: wType
+              });
+            }
+            bosses.splice(bi, 1);
+            updateHud();
+          }
+          break;
+        }
+      }
+
+      // BOSS 攻擊 (玩家範圍內才開火)
+      if (bdp < boss.viewRange) {
+        boss.fireCd -= dt;
+        if (boss.fireCd <= 0) {
+          if (boss.weapon === "spit") {
+            // 刺蛇: 噴毒液 AoE
+            for (var s = 0; s < 3; s++) {
+              var sa = bea + (s - 1) * 0.4;
+              bullets.push({
+                x: boss.x + Math.cos(sa) * 30,
+                y: boss.y + Math.sin(sa) * 30,
+                vx: Math.cos(sa) * 320, vy: Math.sin(sa) * 320,
+                r: 6, life: 1.5, rot: 0,
+                spit: true,
+                spitDmg: boss.dmg,
+                spitRadius: boss.spitRadius
+              });
+            }
+            // 毒液粒子
+            for (var sp = 0; sp < 5; sp++) {
+              particles.push({
+                x: boss.x + Math.cos(bea) * 30,
+                y: boss.y + Math.sin(bea) * 30,
+                vx: Math.cos(bea + (Math.random() - 0.5)) * 100,
+                vy: Math.sin(bea + (Math.random() - 0.5)) * 100,
+                r: 3, life: 0.4, maxLife: 0.4, color: "#5aff5a"
+              });
+            }
+            boss.fireCd = boss.fireRate;
+          } else if (boss.weapon === "shotgun") {
+            // Heavy: 三發齊射
+            for (var s2 = 0; s2 < (boss.burstCount || 3); s2++) {
+              var ba = bea + (s2 - 1) * 0.15;
+              bullets.push({
+                x: boss.x + Math.cos(ba) * 28,
+                y: boss.y + Math.sin(ba) * 28, z: 18,
+                vx: Math.cos(ba) * 520, vy: Math.sin(ba) * 520, vz: 0,
+                r: 4, life: 0.8, rot: 0, fromBoss: true
+              });
+            }
+            boss.fireCd = boss.fireRate;
+          } else {
+            // Tank MG: 高速單發
+            bullets.push({
+              x: boss.x + Math.cos(bea) * 28,
+              y: boss.y + Math.sin(bea) * 28, z: 16,
+              vx: Math.cos(bea) * 640, vy: Math.sin(bea) * 640, vz: 0,
+              r: 4, life: 1.2, rot: 0, fromBoss: true
+            });
+            boss.fireCd = boss.fireRate;
+          }
+        }
+      }
+    }
+
+    // --- 隊友 (每 5 波召喚, 無敵 + 跟隨玩家) ---
+    for (var ti2 = 0; ti2 < teammates.length; ti2++) {
+      var t = teammates[ti2];
+      t.fireCd -= dt;
+
+      // 跟隨玩家: lerp 到站位 (世界座標偏移, 玩家移動時自動跟上)
+      var off = t.def.followOffset;
+      var targetX = clamp(player.x + off.x, 30, W - 30);
+      var targetY = clamp(player.y + off.y, 30, H - 30);
+      var followSp = 6;
+      t.x += (targetX - t.x) * Math.min(1, dt * followSp);
+      t.y += (targetY - t.y) * Math.min(1, dt * followSp);
+      // 偵測最近敵人
+      var tn = null, tnD = t.viewRange;
+      for (var tk = 0; tk < enemies.length; tk++) {
+        if (enemies[tk].hp <= 0) continue;
+        var dd = Math.hypot(enemies[tk].x - t.x, enemies[tk].y - t.y);
+        if (dd < tnD) { tn = enemies[tk]; tnD = dd; }
+      }
+      // 也偵測 BOSS
+      for (var tb = 0; tb < bosses.length; tb++) {
+        if (bosses[tb].hp <= 0) continue;
+        var dd2 = Math.hypot(bosses[tb].x - t.x, bosses[tb].y - t.y);
+        if (dd2 < tnD) { tn = bosses[tb]; tnD = dd2; }
+      }
+      t.target = tn;
+      if (tn) {
+        t.facing = angleToFacing(Math.atan2(tn.y - t.y, tn.x - t.x));
+        if (t.fireCd <= 0) {
+          var ang = Math.atan2(tn.y - t.y, tn.x - t.x);
+          var wep = t.def.weapon;
+          if (wep === "mg") {
+            bullets.push({
+              x: t.x + Math.cos(ang) * 18, y: t.y + Math.sin(ang) * 18 - 8, z: 12,
+              vx: Math.cos(ang) * 640, vy: Math.sin(ang) * 640, vz: 0,
+              r: 4, life: 0.8, rot: 0, fromTeammate: true, dmg: t.def.dmg
+            });
+            for (var pf1 = 0; pf1 < 2; pf1++) {
+              particles.push({ x: t.x + Math.cos(ang) * 18, y: t.y + Math.sin(ang) * 18 - 8,
+                vx: Math.cos(ang + (Math.random() - 0.5)) * 100,
+                vy: Math.sin(ang + (Math.random() - 0.5)) * 100,
+                r: 1.5, life: 0.1, maxLife: 0.1, color: "#a4ff6b" });
+            }
+            playShoot();
+            t.fireCd = t.fireRate;
+          } else if (wep === "pistol") {
+            bullets.push({
+              x: t.x + Math.cos(ang) * 16, y: t.y + Math.sin(ang) * 16 - 8, z: 12,
+              vx: Math.cos(ang) * 720, vy: Math.sin(ang) * 720, vz: 0,
+              r: 3, life: 0.7, rot: 0, fromTeammate: true, dmg: t.def.dmg
+            });
+            playShoot();
+            t.fireCd = t.fireRate;
+          } else if (wep === "rocket") {
+            // 火箭: 高拋物線,落地爆炸
+            bullets.push({
+              x: t.x + Math.cos(ang) * 22, y: t.y + Math.sin(ang) * 22 - 10, z: 18,
+              vx: Math.cos(ang) * 320, vy: Math.sin(ang) * 320, vz: 380,
+              r: 7, life: 1.5, rot: 0, fromTeammate: true, dmg: t.def.dmg,
+              rocket: true, aoeRadius: t.def.aoeRadius
+            });
+            // 火箭尾焰
+            for (var pf2 = 0; pf2 < 4; pf2++) {
+              particles.push({ x: t.x, y: t.y,
+                vx: (Math.random() - 0.5) * 80, vy: (Math.random() - 0.5) * 80,
+                r: 2 + Math.random() * 2, life: 0.3, maxLife: 0.3, color: "#ff8030" });
+            }
+            t.fireCd = t.fireRate;
+          } else if (wep === "laser") {
+            // 雷射: 快速穿透
+            bullets.push({
+              x: t.x + Math.cos(ang) * 16, y: t.y + Math.sin(ang) * 16 - 6, z: 14,
+              vx: Math.cos(ang) * 880, vy: Math.sin(ang) * 880, vz: 0,
+              r: 5, life: 1.0, rot: 0, fromTeammate: true, dmg: t.def.dmg,
+              laser: true, piercing: true
+            });
+            // 雷射光暈
+            for (var pf3 = 0; pf3 < 3; pf3++) {
+              particles.push({ x: t.x + Math.cos(ang) * 16, y: t.y + Math.sin(ang) * 16 - 6,
+                vx: Math.cos(ang + (Math.random() - 0.5)) * 150,
+                vy: Math.sin(ang + (Math.random() - 0.5)) * 150,
+                r: 1.5, life: 0.15, maxLife: 0.15, color: "#8aafff" });
+            }
+            playShoot();
+            t.fireCd = t.fireRate;
+          } else if (wep === "katana") {
+            // 武士: 三連擊, 近戰範圍 50 px
+            var hitAny = false;
+            for (var tk2 = enemies.length - 1; tk2 >= 0; tk2--) {
+              var ee = enemies[tk2];
+              if (ee.hp <= 0) continue;
+              if (Math.hypot(ee.x - t.x, ee.y - t.y) < (t.def.range || 50)) {
+                ee.hp -= t.def.dmg;
+                ee.hitFlash = 0.1;
+                burst(ee.x, ee.y, "#ffffff", 4);
+                hitAny = true;
+                if (ee.hp <= 0) {
+                  score += ee.score;
+                  burst(ee.x, ee.y, ee.color, 12);
+                  enemies.splice(tk2, 1);
+                  updateHud();
+                }
+              }
+            }
+            // 武士刀視覺 (3 條斬擊弧)
+            if (hitAny) {
+              for (var pf4 = 0; pf4 < 6; pf4++) {
+                particles.push({
+                  x: t.x + Math.cos(ang) * 30,
+                  y: t.y + Math.sin(ang) * 30,
+                  vx: Math.cos(ang + (Math.random() - 0.5)) * 200,
+                  vy: Math.sin(ang + (Math.random() - 0.5)) * 200,
+                  r: 2, life: 0.2, maxLife: 0.2, color: "#ffffff"
+                });
+              }
+              playShoot();
+            }
+            t.fireCd = t.fireRate;
+          }
+        }
+      }
+    }
+
+    // --- 機槍班 AI ---
+    if (aiTeammates.length > 0) {
+      for (var ai = aiTeammates.length - 1; ai >= 0; ai--) {
+        var aiT = aiTeammates[ai];
+        // HP <= 0 → 死亡
+        if (aiT.hp <= 0) {
+          burst(aiT.x, aiT.y, "#ff5050", 18);
+          burst(aiT.x, aiT.y, "#888", 8);
+          aiTeammates.splice(ai, 1);
+          if (teammateTagEl) {
+            teammateTagEl.innerHTML = '🪖 機槍班 ×<span id="teammateCount">' + aiTeammates.length + '</span>';
+            if (aiTeammates.length === 0) teammateTagEl.classList.remove("show");
+          }
+          continue;
+        }
+        aiT.fireCd -= dt;
+        // 偵測最近敵人 (400 px 內)
+        var nearest = null, nearestD = aiT.viewRange;
+        for (var an = 0; an < enemies.length; an++) {
+          if (enemies[an].hp <= 0) continue;
+          var dd = Math.hypot(enemies[an].x - aiT.x, enemies[an].y - aiT.y);
+          if (dd < nearestD) { nearest = enemies[an]; nearestD = dd; }
+        }
+        aiT.target = nearest;
+        // 開火
+        if (nearest && aiT.fireCd <= 0) {
+          var ang = Math.atan2(nearest.y - aiT.y, nearest.x - aiT.x);
+          // 臥姿射擊: 子彈從沙包上緣射出 (y 稍微抬高)
+          var bx = aiT.x + Math.cos(ang) * 18;
+          var by = aiT.y + Math.sin(ang) * 18 - 6;
+          bullets.push({
+            x: bx, y: by, z: 12,
+            vx: Math.cos(ang) * 640, vy: Math.sin(ang) * 640, vz: 0,
+            r: 4, life: 1.2, rot: 0, fromAI: true
+          });
+          for (var pf = 0; pf < 3; pf++) {
+            particles.push({
+              x: bx + Math.cos(ang) * 4,
+              y: by + Math.sin(ang) * 4,
+              vx: Math.cos(ang + (Math.random() - 0.5)) * 120,
+              vy: Math.sin(ang + (Math.random() - 0.5)) * 120,
+              r: 2 + Math.random() * 2, life: 0.12, maxLife: 0.12, color: "#a4ff6b"
+            });
+          }
+          aiT.fireCd = aiT.fireRate;
+        }
+      }
+    }
+
+    // --- 粒子 ---
+    for (var q = particles.length - 1; q >= 0; q--) {
+      var pt = particles[q];
+      pt.x += pt.vx * dt; pt.y += pt.vy * dt;
+      pt.vx *= 0.92; pt.vy *= 0.92;
+      pt.life -= dt;
+      if (pt.life <= 0) particles.splice(q, 1);
+    }
+
+    if (shake > 0) shake = Math.max(0, shake - 30 * dt);
+    if (flash > 0) flash = Math.max(0, flash - dt);
+
+    // 雪花飄落 (世界座標, 不受場景碰撞影響)
+    for (var sf = 0; sf < snowParticles.length; sf++) {
+      var sp = snowParticles[sf];
+      sp.drift += dt;
+      sp.x += sp.vx * dt + Math.sin(sp.drift * 1.5) * 8 * dt;
+      sp.y += sp.vy * dt;
+      if (sp.y > H + 5) {
+        sp.y = -5;
+        sp.x = Math.random() * W;
+      }
+      if (sp.x < -10) sp.x = W + 10;
+      if (sp.x > W + 10) sp.x = -10;
+    }
+  }
+
+  function triggerExplosion(x, y, radius, damage) {
+    playExplosion();
+    // 火花粒子
+    for (var i = 0; i < 20; i++) {
+      var a = Math.random() * Math.PI * 2, s = 100 + Math.random() * 250;
+      particles.push({
+        x: x, y: y,
+        vx: Math.cos(a) * s, vy: Math.sin(a) * s,
+        r: 2 + Math.random() * 3, life: 0.4 + Math.random() * 0.3,
+        maxLife: 0.7,
+        color: ["#ffd34d", "#ff8030", "#ff3030"][Math.floor(Math.random() * 3)]
+      });
+    }
+    // 衝擊波 (expansion)
+    explosions.push({
+      x: x, y: y, radius: 0, maxRadius: radius,
+      time: 0.35, maxTime: 0.35,
+      damage: damage, hitIds: null
+    });
+    shake = Math.max(shake, 10);
+    flash = Math.max(flash, 0.2);
+  }
+
+  // ======================================================
+  // ===== 場景物件繪製 =====
+    function drawScenery() {
+      if (!scenery) return;
+      for (var i = 0; i < scenery.length; i++) {
+        var s = scenery[i];
+        if (s.type === "gravestone") {
+          ctx.save();
+          ctx.translate(s.x, s.y);
+          ctx.rotate(s.rot);
+          // 石碑陰影
+          ctx.fillStyle = "rgba(0,0,0,0.45)";
+          ctx.beginPath();
+          ctx.ellipse(0, s.h * 0.4, s.w * 0.7, s.w * 0.2, 0, 0, Math.PI * 2);
+          ctx.fill();
+          // 石碑主體 (矩形 + 圓頂)
+          ctx.fillStyle = s.stoneColor;
+          // 矩形底
+          ctx.fillRect(-s.w / 2, -s.h / 2, s.w, s.h);
+          // 圓頂
+          ctx.beginPath();
+          ctx.arc(0, -s.h / 2, s.w / 2, Math.PI, 0);
+          ctx.fill();
+          // 雪花蓋頂 (75% 機率)
+          if (s.snowOnTop) {
+            ctx.fillStyle = "rgba(255,255,255,0.85)";
+            ctx.beginPath();
+            ctx.arc(0, -s.h / 2, s.w / 2 * 0.8, Math.PI, 0);
+            ctx.fill();
+            // 矩形上也鋪雪
+            ctx.fillRect(-s.w / 2 * 0.85, -s.h / 2 + 1, s.w * 0.85, 3);
+          }
+          // 碑文裂痕 (深色線)
+          ctx.strokeStyle = "rgba(0,0,0,0.5)";
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.moveTo(-2, -s.h / 4);
+          ctx.lineTo(1, 0);
+          ctx.lineTo(-1, s.h / 4);
+          ctx.stroke();
+          // 高光 (左側光源)
+          ctx.fillStyle = "rgba(255,255,255,0.15)";
+          ctx.fillRect(-s.w / 2, -s.h / 2 + 2, s.w * 0.25, s.h - 4);
+          ctx.restore();
+        } else if (s.type === "fence") {
+          ctx.save();
+          ctx.translate(s.x, s.y);
+          ctx.rotate(s.angle);
+          // 黑色鐵柵欄 (細條 + 連桿)
+          ctx.fillStyle = "#0a0a0a";
+          // 上橫桿
+          ctx.fillRect(-s.length / 2, -16, s.length, 1.5);
+          // 下橫桿
+          ctx.fillRect(-s.length / 2, 12, s.length, 1.5);
+          // 直條 (每隔 8 px 一條)
+          var n = Math.floor(s.length / 8);
+          for (var k = 0; k < n; k++) {
+            var bx = -s.length / 2 + k * 8 + 4;
+            ctx.fillRect(bx, -18, 1, 36);
+            // 頂端尖刺
+            ctx.beginPath();
+            ctx.moveTo(bx - 0.5, -18);
+            ctx.lineTo(bx + 0.5, -18);
+            ctx.lineTo(bx, -22);
+            ctx.closePath();
+            ctx.fill();
+          }
+          ctx.restore();
+        } else if (s.type === "arch") {
+          ctx.save();
+          ctx.translate(s.x, s.y);
+          // 拱門底座
+          ctx.fillStyle = "#2a1a10";
+          ctx.fillRect(-30, 0, 60, 4);
+          // 左柱
+          ctx.fillRect(-28, -40, 6, 40);
+          // 右柱
+          ctx.fillRect(22, -40, 6, 40);
+          // 拱頂弧
+          ctx.beginPath();
+          ctx.moveTo(-30, -40);
+          ctx.lineTo(-28, -40);
+          ctx.arc(0, -50, 28, Math.PI, 0);
+          ctx.lineTo(28, -40);
+          ctx.lineTo(30, -40);
+          ctx.lineTo(30, -36);
+          ctx.arc(0, -46, 24, 0, Math.PI);
+          ctx.lineTo(-30, -36);
+          ctx.closePath();
+          ctx.fill();
+          // 雪花蓋頂
+          ctx.fillStyle = "rgba(255,255,255,0.85)";
+          ctx.fillRect(-30, -42, 60, 2);
+          ctx.beginPath();
+          ctx.arc(0, -50, 28, Math.PI, 0);
+          ctx.fill();
+          ctx.restore();
+        } else if (s.type === "mound") {
+          ctx.save();
+          ctx.translate(s.x, s.y);
+          // 墓堆陰影
+          ctx.fillStyle = "rgba(0,0,0,0.4)";
+          ctx.beginPath();
+          ctx.ellipse(0, 3, s.size * 1.2, s.size * 0.4, 0, 0, Math.PI * 2);
+          ctx.fill();
+          // 墓堆主體
+          ctx.fillStyle = s.dirtColor;
+          ctx.beginPath();
+          ctx.ellipse(0, 0, s.size, s.size * 0.6, 0, 0, Math.PI * 2);
+          ctx.fill();
+          // 高光
+          ctx.fillStyle = "rgba(255,255,255,0.18)";
+          ctx.beginPath();
+          ctx.ellipse(-s.size * 0.3, -s.size * 0.2, s.size * 0.4, s.size * 0.2, 0, 0, Math.PI * 2);
+          ctx.fill();
+          // 雪花 (30% 機率)
+          if (scnRand() < 0.3) {
+            ctx.fillStyle = "rgba(255,255,255,0.8)";
+            ctx.fillRect(-s.size * 0.5, -s.size * 0.1, s.size, 1);
+          }
+          ctx.restore();
+        }
+      }
+    }
+
+    // ===== 雪花繪製 (覆蓋在所有場景物件之上) =====
+    if (snowParticles) {
+      ctx.fillStyle = "rgba(255, 255, 255, 0.85)";
+      for (var sd = 0; sd < snowParticles.length; sd++) {
+        var sp2 = snowParticles[sd];
+        ctx.beginPath();
+        ctx.arc(sp2.x, sp2.y, sp2.r, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+
+    // ===== 2.5D 角色繪製 (含 dual 旗標) =====
+  // ======================================================
+  function drawCharacter2_5D(x, y, palette, opts) {
+    var facing = opts.facing;
+    var scale = opts.scale || 1.0;
+    var isMoving = opts.isMoving;
+    var phase = opts.phase || 0;
+    var isPlayer = !!opts.isPlayer;
+    var weapon = opts.weapon || (isPlayer ? "rifle" : "smg");
+    var gunLen = isPlayer ? player.gunLen : (opts.gunLen || 22);
+    var gunThick = isPlayer ? player.gunThick : 3.2;
+    var bodyH = (isPlayer ? 38 : 32) * scale;
+    var bodyW = (isPlayer ? 22 : 18) * scale;
+    var headR = (isPlayer ? 9 : 8) * scale;
+    var legLen = (isPlayer ? 14 : 12) * scale;
+    var armLen = (isPlayer ? 13 : 11) * scale;
+
+    var J = calcJointSwing(phase, isMoving);
+    var bodyBob = isMoving ? Math.abs(Math.cos(phase * 1.4)) * 2 : 0;
+
+    // 1) 地面陰影
+    ctx.save();
+    ctx.translate(x, y - 2);
+    ctx.scale(1, ISO_Y_SCALE);
+    ctx.fillStyle = "rgba(0,0,0,0.45)";
+    ctx.beginPath();
+    ctx.ellipse(0, 0, bodyW * 0.95, bodyW * 0.45, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+
+    ctx.save();
+    ctx.translate(x, y - bodyBob - bodyH / 2 + 2);
+
+    function drawLeg(hipX, isBackLeg) {
+      var sign = isBackLeg ? -1 : 1;
+      var swing = J.hip * sign;
+      ctx.save();
+      ctx.translate(hipX, bodyH * 0.05);
+      ctx.rotate(swing);
+      ctx.fillStyle = palette.pantsShadow || palette.pants;
+      ctx.fillRect(-legW * 0.5, 0, legW, legLen * 0.55);
+      ctx.fillStyle = palette.pants;
+      ctx.fillRect(-legW * 0.5, 0, legW, legLen * 0.55);
+      ctx.fillStyle = palette.pantsHL || palette.pants;
+      ctx.fillRect(-legW * 0.5, 0, legW * 0.3, legLen * 0.55);
+      fillSphere(0, legLen * 0.55, legW * 0.6, palette.pantsHL || palette.pants, palette.pants, palette.pantsShadow || palette.pants, -1, -1, 1);
+      ctx.save();
+      ctx.translate(0, legLen * 0.55);
+      ctx.rotate(J.knee * sign * 0.4);
+      ctx.fillStyle = palette.pantsShadow || palette.pants;
+      ctx.fillRect(-legW * 0.45, 0, legW * 0.9, legLen * 0.45);
+      ctx.fillStyle = palette.pants;
+      ctx.fillRect(-legW * 0.45, 0, legW * 0.9, legLen * 0.45);
+      ctx.fillStyle = palette.pantsHL || palette.pants;
+      ctx.fillRect(-legW * 0.45, 0, legW * 0.27, legLen * 0.45);
+      fillSphere(0, legLen * 0.45 + legW * 0.4, legW * 0.55, palette.bootsHL || palette.boots, palette.boots, sh, 0, 0, 1);
+      ctx.restore();
+      ctx.restore();
+    }
+    var legW = 4.5 * scale;
+    var sh = palette.pantsShadow || "#000";
+
+    function drawArm(shoulderX, isBackArm, gunType) {
+      var sign = isBackArm ? -1 : 1;
+      var swingSign = (isPlayer && opts.dual) ? 1 : sign;
+      var swing = J.shoulder * swingSign;
+      var hasGun = !isBackArm;
+      if (isPlayer && opts.dual && isBackArm) {
+        hasGun = true;
+        gunType = opts.dualWeapon || "smg";
+      }
+      ctx.save();
+      ctx.translate(shoulderX, -bodyH * 0.18);
+      ctx.rotate(swing);
+      ctx.fillStyle = palette.armShadow || palette.arm;
+      ctx.fillRect(-armW * 0.5, 0, armW, armLen * 0.5);
+      ctx.fillStyle = palette.arm;
+      ctx.fillRect(-armW * 0.5, 0, armW, armLen * 0.5);
+      ctx.fillStyle = palette.armHL || palette.arm;
+      ctx.fillRect(-armW * 0.5, 0, armW * 0.3, armLen * 0.5);
+      fillSphere(0, 0, armW * 0.55, palette.armHL || palette.arm, palette.arm, palette.armShadow || palette.arm, -0.5, -0.5, 1);
+      fillSphere(0, armLen * 0.5, armW * 0.55, palette.armHL || palette.arm, palette.arm, palette.armShadow || palette.arm, -0.5, -0.5, 1);
+      ctx.save();
+      ctx.translate(0, armLen * 0.5);
+      ctx.rotate(J.elbow * (hasGun ? 0.4 : 0.6));
+      ctx.fillStyle = palette.armShadow || palette.arm;
+      ctx.fillRect(-armW * 0.45, 0, armW * 0.9, armLen * 0.5);
+      ctx.fillStyle = palette.arm;
+      ctx.fillRect(-armW * 0.45, 0, armW * 0.9, armLen * 0.5);
+      ctx.fillStyle = palette.armHL || palette.arm;
+      ctx.fillRect(-armW * 0.45, 0, armW * 0.27, armLen * 0.5);
+      fillSphere(0, armLen * 0.5, armW * 0.6,
+        palette.gloveHL || palette.glove || "#0a0a08",
+        palette.glove || "#0a0a08", "#000", -0.5, -0.5, 1.2);
+      if (hasGun && gunType) {
+        drawWeapon(gunType, armW * 0.4, armLen * 0.5, gunLen, gunThick, palette);
+      }
+      ctx.restore();
+      ctx.restore();
+    }
+    var armW = 4 * scale;
+
+    if (facing === 1) {
+      drawLeg(-bodyW * 0.22 + J.hip * 1.5, true);
+      drawLeg(bodyW * 0.22 - J.hip * 1.5, false);
+      ctx.fillStyle = palette.vestShadow || palette.vest;
+      ctx.fillRect(-bodyW / 2, -bodyH / 2 + 2, bodyW, bodyH - legLen - 2);
+      ctx.fillStyle = palette.vest;
+      ctx.fillRect(-bodyW / 2 + 1, -bodyH / 2 + 3, bodyW - 2, bodyH - legLen - 4);
+      if (palette.vestHighlight) {
+        ctx.fillStyle = palette.vestHighlight;
+        ctx.fillRect(-bodyW / 2 + 1, -bodyH / 2 + 3, 3, bodyH - legLen - 4);
+      }
+      ctx.fillStyle = palette.pack || palette.vestShadow;
+      ctx.fillRect(-bodyW * 0.35, -bodyH / 2 + 6, bodyW * 0.7, bodyH * 0.45);
+      ctx.fillStyle = palette.packShadow || "#000";
+      ctx.fillRect(-bodyW * 0.35, -bodyH / 2 + 6, bodyW * 0.7, 2);
+      ctx.fillRect(-bodyW * 0.35, -bodyH / 2 + bodyH * 0.45 + 4, bodyW * 0.7, 2);
+      ctx.fillStyle = "rgba(0,0,0,0.5)";
+      ctx.fillRect(-0.5, -bodyH / 2 + 8, 1, bodyH * 0.4);
+      ctx.fillStyle = "#5a5a5a";
+      ctx.fillRect(bodyW * 0.35 - 2, -bodyH / 2 + bodyH * 0.2, 3, 3);
+      drawArm(-bodyW * 0.55, true, null);
+      fillSphere(0, -bodyH / 2 - headR * 0.4, headR + 0.5,
+        palette.skinHL || palette.skin, palette.skin, palette.skinShadow || palette.skin,
+        -headR * 0.3, -headR * 0.3, headR * 0.35);
+      fillSphere(0, -bodyH / 2 - headR * 0.4, headR + 1,
+        palette.helmetHL || palette.helmet, palette.helmet, palette.helmetRim || palette.helmet,
+        -headR * 0.3, -headR * 0.3, headR * 0.4);
+      ctx.fillStyle = palette.helmetRim || palette.helmet;
+      ctx.fillRect(-headR, -bodyH / 2 - headR * 1.1, headR * 2, 3);
+      ctx.fillStyle = "rgba(0,0,0,0.4)";
+      ctx.fillRect(-headR, -bodyH / 2 - headR * 0.05, headR * 2, 2);
+      drawArm(bodyW * 0.55, false, weapon);
+    } else if (facing === 3) {
+      drawLeg(-bodyW * 0.22 + J.hip * 1.5, true);
+      drawLeg(bodyW * 0.22 - J.hip * 1.5, false);
+      ctx.fillStyle = palette.vestShadow || palette.vest;
+      ctx.fillRect(-bodyW / 2, -bodyH / 2 + 2, bodyW, bodyH - legLen - 2);
+      ctx.fillStyle = palette.vest;
+      ctx.fillRect(-bodyW / 2 + 1, -bodyH / 2 + 3, bodyW - 2, bodyH - legLen - 4);
+      if (palette.vestHighlight) {
+        ctx.fillStyle = palette.vestHighlight;
+        ctx.fillRect(-bodyW / 2 + 2, -bodyH / 2 + 4, bodyW * 0.35, bodyH - legLen - 6);
+      }
+      ctx.fillStyle = palette.vestZip || "rgba(0,0,0,0.5)";
+      ctx.fillRect(-0.8, -bodyH / 2 + 4, 1.6, bodyH - legLen - 6);
+      ctx.fillStyle = "rgba(0,0,0,0.4)";
+      ctx.fillRect(-bodyW * 0.35, bodyH * 0.05, bodyW * 0.25, bodyH * 0.18);
+      ctx.fillRect(bodyW * 0.10, bodyH * 0.05, bodyW * 0.25, bodyH * 0.18);
+      ctx.fillStyle = "#9aa888";
+      ctx.fillRect(-bodyW * 0.35 + bodyW * 0.1, bodyH * 0.05 + bodyH * 0.18 - 1, 2, 1);
+      ctx.fillRect(bodyW * 0.10 + bodyW * 0.1, bodyH * 0.05 + bodyH * 0.18 - 1, 2, 1);
+      for (var bI = 0; bI < 4; bI++) {
+        ctx.fillStyle = "#3a2818";
+        ctx.fillRect(-bodyW * 0.3 + bI * 2.5, bodyH * 0.28, 1.8, 1.5);
+        ctx.fillStyle = "#9a7048";
+        ctx.fillRect(-bodyW * 0.3 + bI * 2.5, bodyH * 0.28, 1.8, 0.4);
+      }
+      ctx.fillStyle = "#888";
+      ctx.fillRect(bodyW * 0.05, -bodyH / 2 + 6, 3, 4);
+      ctx.fillStyle = "#5a5a5a";
+      ctx.fillRect(bodyW * 0.05, -bodyH / 2 + 9, 3, 0.5);
+      drawArm(-bodyW * 0.55, true, null);
+      fillSphere(0, -bodyH / 2 - headR * 0.5, headR,
+        palette.skinHL || palette.skin, palette.skin, palette.skinShadow || palette.skin,
+        -headR * 0.3, -headR * 0.3, headR * 0.35);
+      fillSphere(0, -bodyH / 2 - headR * 0.5, headR + 1,
+        palette.helmetHL || palette.helmet, palette.helmet, palette.helmetRim || palette.helmet,
+        -headR * 0.3, -headR * 0.3, headR * 0.4);
+      ctx.fillStyle = "rgba(0,0,0,0.85)";
+      ctx.fillRect(-headR * 0.85, -bodyH / 2 - headR * 0.5 - 1, headR * 1.7, headR * 0.4);
+      ctx.fillStyle = palette.helmetRim || "#000";
+      ctx.fillRect(-headR * 0.9, -bodyH / 2 - headR * 0.5 - 1.5, headR * 1.8, 0.8);
+      ctx.fillRect(-headR * 0.9, -bodyH / 2 - headR * 0.5 + headR * 0.4 - 0.5, headR * 1.8, 0.8);
+      ctx.fillStyle = "rgba(180,220,255,0.7)";
+      ctx.fillRect(-headR * 0.7, -bodyH / 2 - headR * 0.5 - 0.5, headR * 0.4, 1);
+      ctx.fillStyle = "rgba(180,220,255,0.4)";
+      ctx.fillRect(headR * 0.3, -bodyH / 2 - headR * 0.5 - 0.5, headR * 0.2, 0.8);
+      ctx.fillStyle = palette.skinShadow || palette.skin;
+      ctx.fillRect(-headR * 0.5, -bodyH / 2 - headR * 0.05, headR, headR * 0.5);
+      ctx.fillStyle = "rgba(0,0,0,0.5)";
+      ctx.fillRect(-headR * 0.4, -bodyH / 2 - headR * 0.05 + headR * 0.15, headR * 0.8, 0.5);
+      ctx.fillStyle = "rgba(0,0,0,0.5)";
+      ctx.fillRect(-headR, -bodyH / 2 - headR * 0.05, headR * 2, 1.5);
+      if (isPlayer) {
+        ctx.fillStyle = "#1a1a1a";
+        ctx.fillRect(headR * 0.4, -bodyH / 2 - headR * 1.6, 1, headR * 0.6);
+        ctx.fillStyle = "#ff3333";
+        ctx.fillRect(headR * 0.3, -bodyH / 2 - headR * 1.65, 2, 1.5);
+      }
+      drawArm(bodyW * 0.55, false, weapon);
+    } else if (facing === 0) {
+      drawLeg(-bodyW * 0.10 + J.hip * 1.2, true);
+      drawLeg(bodyW * 0.10 - J.hip * 1.2, false);
+      ctx.fillStyle = palette.vestShadow || palette.vest;
+      ctx.beginPath();
+      ctx.moveTo(-bodyW * 0.35, -bodyH / 2 + 2);
+      ctx.lineTo(bodyW * 0.35, -bodyH / 2 + 2);
+      ctx.lineTo(bodyW * 0.30, bodyH * 0.15);
+      ctx.lineTo(-bodyW * 0.30, bodyH * 0.15);
+      ctx.closePath();
+      ctx.fill();
+      ctx.fillStyle = palette.vest;
+      ctx.beginPath();
+      ctx.moveTo(-bodyW * 0.35, -bodyH / 2 + 2);
+      ctx.lineTo(-bodyW * 0.10, -bodyH / 2 + 2);
+      ctx.lineTo(-bodyW * 0.10, bodyH * 0.15);
+      ctx.lineTo(-bodyW * 0.30, bodyH * 0.15);
+      ctx.closePath();
+      ctx.fill();
+      ctx.fillStyle = "#5a5a5a";
+      ctx.beginPath();
+      ctx.arc(0, -bodyH * 0.15, 1, 0, Math.PI * 2);
+      ctx.fill();
+      drawArm(-bodyW * 0.40, true, null);
+      ctx.fillStyle = palette.skinShadow || palette.skin;
+      ctx.beginPath();
+      ctx.ellipse(bodyW * 0.15, -bodyH / 2 - headR * 0.3, headR * 0.95, headR, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = palette.skin;
+      ctx.beginPath();
+      ctx.ellipse(bodyW * 0.15, -bodyH / 2 - headR * 0.3, headR * 0.85, headR * 0.9, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = palette.skinShadow || palette.skin;
+      ctx.beginPath();
+      ctx.ellipse(bodyW * 0.15 + headR * 0.7, -bodyH / 2 - headR * 0.25, headR * 0.25, headR * 0.3, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = palette.skin;
+      ctx.beginPath();
+      ctx.ellipse(bodyW * 0.15 + headR * 0.7, -bodyH / 2 - headR * 0.35, headR * 0.2, headR * 0.2, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = palette.helmetRim || palette.helmet;
+      ctx.beginPath();
+      ctx.ellipse(bodyW * 0.15, -bodyH / 2 - headR * 0.4, headR + 0.5, headR * 1.1, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = palette.helmet;
+      ctx.beginPath();
+      ctx.ellipse(bodyW * 0.15, -bodyH / 2 - headR * 0.4, headR + 0.3, headR * 1.0, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = palette.helmetHL || palette.helmet;
+      ctx.beginPath();
+      ctx.ellipse(bodyW * 0.05, -bodyH / 2 - headR * 0.6, headR * 0.6, headR * 0.5, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = "rgba(0,0,0,0.85)";
+      ctx.fillRect(bodyW * 0.15 - headR * 0.4, -bodyH / 2 - headR * 0.4, headR * 1.2, headR * 0.35);
+      ctx.fillStyle = "rgba(180,220,255,0.7)";
+      ctx.fillRect(bodyW * 0.15 - headR * 0.3, -bodyH / 2 - headR * 0.4, headR * 0.4, 1);
+      drawArm(bodyW * 0.20, false, weapon);
+    } else if (facing === 2) {
+      ctx.scale(-1, 1);
+      drawLeg(-bodyW * 0.10 + J.hip * 1.2, true);
+      drawLeg(bodyW * 0.10 - J.hip * 1.2, false);
+      ctx.fillStyle = palette.vestShadow || palette.vest;
+      ctx.beginPath();
+      ctx.moveTo(-bodyW * 0.35, -bodyH / 2 + 2);
+      ctx.lineTo(bodyW * 0.35, -bodyH / 2 + 2);
+      ctx.lineTo(bodyW * 0.30, bodyH * 0.15);
+      ctx.lineTo(-bodyW * 0.30, bodyH * 0.15);
+      ctx.closePath();
+      ctx.fill();
+      ctx.fillStyle = palette.vest;
+      ctx.beginPath();
+      ctx.moveTo(-bodyW * 0.35, -bodyH / 2 + 2);
+      ctx.lineTo(-bodyW * 0.10, -bodyH / 2 + 2);
+      ctx.lineTo(-bodyW * 0.10, bodyH * 0.15);
+      ctx.lineTo(-bodyW * 0.30, bodyH * 0.15);
+      ctx.closePath();
+      ctx.fill();
+      ctx.fillStyle = "#5a5a5a";
+      ctx.beginPath();
+      ctx.arc(0, -bodyH * 0.15, 1, 0, Math.PI * 2);
+      ctx.fill();
+      drawArm(-bodyW * 0.40, true, null);
+      ctx.fillStyle = palette.skinShadow || palette.skin;
+      ctx.beginPath();
+      ctx.ellipse(bodyW * 0.15, -bodyH / 2 - headR * 0.3, headR * 0.95, headR, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = palette.skin;
+      ctx.beginPath();
+      ctx.ellipse(bodyW * 0.15, -bodyH / 2 - headR * 0.3, headR * 0.85, headR * 0.9, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = palette.skinShadow || palette.skin;
+      ctx.beginPath();
+      ctx.ellipse(bodyW * 0.15 + headR * 0.7, -bodyH / 2 - headR * 0.25, headR * 0.25, headR * 0.3, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = palette.skin;
+      ctx.beginPath();
+      ctx.ellipse(bodyW * 0.15 + headR * 0.7, -bodyH / 2 - headR * 0.35, headR * 0.2, headR * 0.2, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = palette.helmetRim || palette.helmet;
+      ctx.beginPath();
+      ctx.ellipse(bodyW * 0.15, -bodyH / 2 - headR * 0.4, headR + 0.5, headR * 1.1, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = palette.helmet;
+      ctx.beginPath();
+      ctx.ellipse(bodyW * 0.15, -bodyH / 2 - headR * 0.4, headR + 0.3, headR * 1.0, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = palette.helmetHL || palette.helmet;
+      ctx.beginPath();
+      ctx.ellipse(bodyW * 0.05, -bodyH / 2 - headR * 0.6, headR * 0.6, headR * 0.5, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = "rgba(0,0,0,0.85)";
+      ctx.fillRect(bodyW * 0.15 - headR * 0.4, -bodyH / 2 - headR * 0.4, headR * 1.2, headR * 0.35);
+      ctx.fillStyle = "rgba(180,220,255,0.7)";
+      ctx.fillRect(bodyW * 0.15 - headR * 0.3, -bodyH / 2 - headR * 0.4, headR * 0.4, 1);
+      drawArm(bodyW * 0.20, false, weapon);
+    }
+    ctx.restore();
+  }
+
+  // ===== 3D 立體子彈 =====
+  function drawBullet(b) {
+    var by2 = b.y - (b.z || 0);
+    ctx.save();
+    ctx.translate(b.x, by2);
+    ctx.rotate(b.rot || 0);
+    var tailLen = 12;
+    var tailGrad = ctx.createLinearGradient(-tailLen, 0, 0, 0);
+    if (b.gold) {
+      tailGrad.addColorStop(0, "rgba(255, 211, 77, 0)");
+      tailGrad.addColorStop(1, "rgba(255, 255, 200, 0.95)");
+    } else {
+      tailGrad.addColorStop(0, "rgba(255, 211, 77, 0)");
+      tailGrad.addColorStop(1, "rgba(255, 211, 77, 0.7)");
+    }
+    ctx.fillStyle = tailGrad;
+    ctx.beginPath();
+    ctx.moveTo(-tailLen, -b.r * 0.6);
+    ctx.lineTo(0, -b.r);
+    ctx.lineTo(0, b.r);
+    ctx.lineTo(-tailLen, b.r * 0.6);
+    ctx.closePath();
+    ctx.fill();
+    if (b.gold) {
+      fillSphere(0, 0, b.r, "#ffffff", "#ffd34d", "#aa8030", -b.r * 0.3, -b.r * 0.3, b.r * 0.35);
+      // 金色光暈
+      ctx.fillStyle = "rgba(255, 220, 100, 0.3)";
+      ctx.beginPath();
+      ctx.arc(0, 0, b.r * 1.8, 0, Math.PI * 2);
+      ctx.fill();
+    } else {
+      fillSphere(0, 0, b.r, "#ffffff", "#ffe98a", "#aa8030", -b.r * 0.3, -b.r * 0.3, b.r * 0.35);
+    }
+    ctx.restore();
+  }
+
+  // ===== 飛彈 (追蹤彈) =====
+  function drawMissile(m) {
+    ctx.save();
+    ctx.translate(m.x, m.y);
+    ctx.rotate(m.rot);
+    // 煙尾 (長)
+    var tailLen = 22;
+    var tailGrad = ctx.createLinearGradient(-tailLen, 0, 0, 0);
+    tailGrad.addColorStop(0, "rgba(164, 255, 107, 0)");
+    tailGrad.addColorStop(0.7, "rgba(164, 255, 107, 0.6)");
+    tailGrad.addColorStop(1, "rgba(255, 255, 255, 0.95)");
+    ctx.fillStyle = tailGrad;
+    ctx.beginPath();
+    ctx.moveTo(-tailLen, -3);
+    ctx.lineTo(-2, -3);
+    ctx.lineTo(-2, 3);
+    ctx.lineTo(-tailLen, 3);
+    ctx.closePath();
+    ctx.fill();
+    // 飛彈主體 (圓柱 + 錐頭)
+    ctx.fillStyle = "#a4ff6b";
+    ctx.fillRect(-4, -2.5, 10, 5);
+    ctx.fillStyle = "#6bd455";
+    ctx.fillRect(-4, 1.5, 10, 1);
+    // 錐頭
+    ctx.fillStyle = "#dfffb0";
+    ctx.beginPath();
+    ctx.moveTo(6, -2.5);
+    ctx.lineTo(10, 0);
+    ctx.lineTo(6, 2.5);
+    ctx.closePath();
+    ctx.fill();
+    // 翼 (後)
+    ctx.fillStyle = "#3a8a20";
+    ctx.fillRect(-6, -2.5, 2, 1.5);
+    ctx.fillRect(-6, 1, 2, 1.5);
+    ctx.restore();
+  }
+
+  // ===== 無人機 (主題型, 4 旋翼 + LED) =====
+  function drawDrone(d) {
+    ctx.save();
+    ctx.translate(d.x, d.y);
+    // 陰影 (地面投影)
+    ctx.fillStyle = "rgba(0,0,0,0.3)";
+    ctx.beginPath();
+    ctx.ellipse(0, 14, 14, 4, 0, 0, Math.PI * 2);
+    ctx.fill();
+    // 主體 (中央金屬盒)
+    fillSphere(0, 0, 7, "#888", "#444", "#222", -1.5, -1.5, 2);
+    // LED 燈 (脈動)
+    var ledPulse = 0.7 + Math.sin(gameTime * 6) * 0.3;
+    ctx.fillStyle = "rgba(255, 80, 80, " + ledPulse + ")";
+    ctx.beginPath();
+    ctx.arc(0, 0, 3, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = "rgba(255, 200, 200, 0.6)";
+    ctx.beginPath();
+    ctx.arc(0, 0, 1.5, 0, Math.PI * 2);
+    ctx.fill();
+    // 4 個旋翼支架 + 旋翼 (旋轉動畫)
+    var armOffsets = [
+      [-9, -6], [9, -6], [-9, 6], [9, 6]
+    ];
+    for (var i = 0; i < 4; i++) {
+      var ox = armOffsets[i][0], oy = armOffsets[i][1];
+      // 支架
+      ctx.fillStyle = "#555";
+      ctx.fillRect(ox - 1, oy - 1, 2, 2);
+      // 馬達座
+      ctx.fillStyle = "#222";
+      ctx.beginPath();
+      ctx.arc(ox, oy, 2, 0, Math.PI * 2);
+      ctx.fill();
+      // 旋翼 (透明高速旋轉效果)
+      ctx.save();
+      ctx.translate(ox, oy);
+      ctx.rotate(d.spin * (i % 2 === 0 ? 1 : -1));
+      // 旋翼輪廓 (模糊效果: 兩條交叉淡線 + 弧)
+      ctx.strokeStyle = "rgba(180,180,180,0.5)";
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.ellipse(0, 0, 7, 1.5, 0, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.ellipse(0, 0, 1.5, 7, 0, 0, Math.PI * 2);
+      ctx.stroke();
+      // 旋翼中心
+      ctx.fillStyle = "#aaa";
+      ctx.beginPath();
+      ctx.arc(0, 0, 1.5, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+    // 鎖定線 (瞄準最近的敵人)
+    if (d.targetEnemy) {
+      ctx.strokeStyle = "rgba(255, 80, 80, 0.6)";
+      ctx.lineWidth = 1;
+      ctx.setLineDash([3, 3]);
+      ctx.beginPath();
+      ctx.moveTo(0, 0);
+      ctx.lineTo(d.targetEnemy.x - d.x, d.targetEnemy.y - d.y);
+      ctx.stroke();
+      ctx.setLineDash([]);
+      // 敵人身上的紅圈
+      ctx.fillStyle = "rgba(255, 60, 60, 0.4)";
+      ctx.beginPath();
+      ctx.arc(d.targetEnemy.x - d.x, d.targetEnemy.y - d.y, 14, 0, Math.PI * 2);
+      ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  // ===== 爆炸擴散 (衝擊波) =====
+  function drawExplosion(e) {
+    var t = 1 - e.time / e.maxTime;
+    var r = e.maxRadius * t;
+    ctx.save();
+    // 外圈 (亮橙)
+    ctx.strokeStyle = "rgba(255, 200, 80, " + (1 - t) + ")";
+    ctx.lineWidth = 4 * (1 - t) + 1;
+    ctx.beginPath();
+    ctx.arc(e.x, e.y, r, 0, Math.PI * 2);
+    ctx.stroke();
+    // 內圈 (深紅)
+    ctx.strokeStyle = "rgba(255, 80, 30, " + (1 - t) * 0.7 + ")";
+    ctx.lineWidth = 2 * (1 - t);
+    ctx.beginPath();
+    ctx.arc(e.x, e.y, r * 0.6, 0, Math.PI * 2);
+    ctx.stroke();
+    // 中心火球
+    var fireR = 12 * (1 - t * 0.5);
+    fillSphere(e.x, e.y, fireR, "#ffeb70", "#ff8030", "#ff2010", -fireR * 0.3, -fireR * 0.3, fireR * 0.3);
+    ctx.restore();
+  }
+
+  // ===== BOSS 繪製 (大尺寸 + 加血條 + 類型指示) =====
+  function drawBoss(boss) {
+    // BOSS 配色 (依類型)
+    var palette = boss.type === "tank" ? COLOR.heavy
+                : boss.type === "heavy" ? COLOR.heavy
+                : COLOR.normal;
+
+    // 巨大的地面陰影
+    ctx.save();
+    ctx.translate(boss.x, boss.y - 4);
+    ctx.scale(1, ISO_Y_SCALE);
+    ctx.fillStyle = "rgba(0,0,0,0.6)";
+    ctx.beginPath();
+    ctx.ellipse(0, 0, boss.scale * 22, boss.scale * 10, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+
+    // 受擊白閃
+    if (boss.hitFlash > 0) {
+      ctx.save();
+      ctx.globalAlpha = 0.5 + Math.random() * 0.5;
+    }
+
+    // 用 drawCharacter2_5D 但 scale 加大
+    drawCharacter2_5D(boss.x, boss.y, palette, {
+      facing: boss.facing,
+      scale: boss.scale,
+      isMoving: Math.hypot(boss.x - boss._lastX, boss.y - boss._lastY) > 0.5,
+      phase: boss._animPhase,
+      weapon: boss.weapon === "spit" ? "smg" : boss.weapon  // spitter 用 SMG 簡化
+    });
+
+    if (boss.hitFlash > 0) ctx.restore();
+
+    // BOSS 大血條 (貼頭頂上方)
+    var barW = 60 * boss.scale;
+    var barH = 8;
+    var barY = boss.y - boss.scale * 38 - 10;
+    ctx.fillStyle = "rgba(0,0,0,0.6)";
+    ctx.fillRect(boss.x - barW / 2, barY, barW, barH);
+    // 血條本體 (綠→黃→紅漸層)
+    var hpRatio = boss.hp / boss.maxHp;
+    var hpGrad = ctx.createLinearGradient(boss.x - barW / 2, 0, boss.x + barW / 2, 0);
+    if (hpRatio > 0.5) {
+      hpGrad.addColorStop(0, "#ff5050");
+      hpGrad.addColorStop(1, "#ffaa30");
+    } else if (hpRatio > 0.25) {
+      hpGrad.addColorStop(0, "#ff8030");
+      hpGrad.addColorStop(1, "#ffaa30");
+    } else {
+      hpGrad.addColorStop(0, "#ff5050");
+      hpGrad.addColorStop(1, "#ff2020");
+    }
+    ctx.fillStyle = hpGrad;
+    ctx.fillRect(boss.x - barW / 2, barY, barW * hpRatio, barH);
+    // 血條框
+    ctx.strokeStyle = "rgba(0,0,0,0.6)";
+    ctx.lineWidth = 1;
+    ctx.strokeRect(boss.x - barW / 2, barY, barW, barH);
+    // 類型標籤
+    ctx.fillStyle = "#ffd34d";
+    ctx.font = "bold 11px sans-serif";
+    ctx.textAlign = "center";
+    var typeLabel = boss.type === "tank" ? "TANK"
+                  : boss.type === "heavy" ? "HEAVY"
+                  : "SPITTER";
+    ctx.fillText(typeLabel + " " + Math.ceil(hpRatio * 100) + "%", boss.x, barY - 4);
+    ctx.textAlign = "start";
+  }
+
+  // ===== 機槍班 AI 臥姿繪製 =====
+  function drawTeammate(t) {
+    // 鎖定方向 (朝目標)
+    var ang = 0;
+    if (t.target) ang = Math.atan2(t.target.y - t.y, t.target.x - t.x);
+
+    ctx.save();
+
+    // 1) 地面陰影 (橢圓, 較深 — 因為身體平躺)
+    ctx.save();
+    ctx.translate(t.x, t.y - 2);
+    ctx.scale(1, ISO_Y_SCALE * 0.7);
+    ctx.fillStyle = "rgba(0,0,0,0.5)";
+    ctx.beginPath();
+    ctx.ellipse(0, 0, 32, 12, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+
+    // 2) 沙包 (3 個堆疊, 在身體前方)
+    ctx.save();
+    ctx.translate(t.x, t.y + 4);
+    ctx.rotate(ang);
+    // 後沙包 (陰影)
+    ctx.fillStyle = "#6a583a";
+    ctx.fillRect(-22, -10, 18, 14);
+    // 中沙包
+    ctx.fillStyle = "#8a7548";
+    ctx.fillRect(-12, -12, 18, 14);
+    // 前沙包 (亮)
+    ctx.fillStyle = "#a48c5c";
+    ctx.fillRect(-2, -14, 18, 14);
+    // 沙袋紋
+    ctx.fillStyle = "rgba(0,0,0,0.3)";
+    for (var sx = 0; sx < 3; sx++) {
+      ctx.fillRect(-22 + sx * 18, -12, 1, 16);
+    }
+    ctx.restore();
+
+    // 3) 槍 (從沙包上方伸出)
+    ctx.save();
+    ctx.translate(t.x, t.y + 4);
+    ctx.rotate(ang);
+    // 槍托 (藏身體後)
+    ctx.fillStyle = "#2a2a2a";
+    ctx.fillRect(-8, -3, 6, 6);
+    // 機匣
+    ctx.fillStyle = "#1a1a1a";
+    ctx.fillRect(-2, -2.5, 18, 5);
+    // 槍管 (圓柱)
+    fillCylinder(16, 0, 22, 4, "#6a6a6a", "#2a2a2a", "#0a0a0a");
+    // 準星
+    ctx.fillStyle = "#0a0a0a";
+    ctx.fillRect(26, -3, 1.5, 2);
+    // 彈鏈
+    ctx.fillStyle = "#1a1a1a";
+    for (var bc = 0; bc < 4; bc++) {
+      ctx.fillRect(-2 + bc * 4, 3, 3, 2);
+    }
+    ctx.restore();
+
+    // 4) 人物身體 (臥姿 — 平躺 + 胸口微抬 + 雙臂前伸)
+    ctx.save();
+    ctx.translate(t.x, t.y);
+    ctx.rotate(ang);
+
+    // 腿 (平躺, 微分開)
+    // 左腿
+    ctx.fillStyle = "#1f261a";
+    ctx.fillRect(-22, -3, 24, 5);
+    // 右腿
+    ctx.fillStyle = "#2a3624";
+    ctx.fillRect(-22, 2, 24, 5);
+    // 靴子 (前)
+    ctx.fillStyle = "#0a0a08";
+    ctx.fillRect(0, -4, 6, 4);
+    ctx.fillRect(0, 4, 6, 4);
+
+    // 軀幹 (戰術背心)
+    ctx.fillStyle = "#2a3818";
+    ctx.fillRect(-12, -6, 18, 12);
+    // 背心高光
+    ctx.fillStyle = "#3d4f2a";
+    ctx.fillRect(-12, -6, 18, 4);
+    // 中央拉鍊
+    ctx.fillStyle = "rgba(0,0,0,0.4)";
+    ctx.fillRect(-3, -5, 1, 10);
+
+    // 雙臂 (前伸持槍, 從肩到槍托位置)
+    // 上臂
+    ctx.fillStyle = "#2a3818";
+    ctx.fillRect(0, -5, 8, 3);
+    ctx.fillRect(0, 2, 8, 3);
+    // 前臂 (握槍, 顏色較淺)
+    ctx.fillStyle = "#c89878";
+    ctx.fillRect(6, -4, 6, 2);
+    ctx.fillRect(6, 2, 6, 2);
+    // 手套 (在槍托位置)
+    ctx.fillStyle = "#0a0a08";
+    ctx.fillRect(12, -3, 2, 2);
+    ctx.fillRect(12, 1, 2, 2);
+
+    // 頭 (枕在地面, 朝前看, 微抬)
+    fillSphere(14, -8, 5,
+      "#c89878", "#c89878", "#a87858",
+      -1, -1, 1.5);
+    // 頭盔
+    fillSphere(14, -8, 6,
+      "#2a3a1a", "#2a3a1a", "#1a2810",
+      -1.5, -1.5, 2);
+    // 護目鏡 (橫條)
+    ctx.fillStyle = "rgba(0,0,0,0.85)";
+    ctx.fillRect(10, -10, 8, 2);
+    // 護目反光
+    ctx.fillStyle = "rgba(180,220,255,0.7)";
+    ctx.fillRect(11, -10, 2, 1);
+
+    ctx.restore();
+
+    // 5) HP 血條 (貼頭頂上方)
+    if (t.hp < t.maxHp) {
+      var bw = 36;
+      var by = t.y - 18;
+      // 陰影
+      ctx.fillStyle = "rgba(0,0,0,0.5)";
+      ctx.fillRect(t.x - bw / 2, by, bw, 5);
+      // 血條 (綠→黃漸層)
+      var hpRatio = t.hp / t.maxHp;
+      var hpGrad = ctx.createLinearGradient(t.x - bw / 2, 0, t.x + bw / 2, 0);
+      if (hpRatio > 0.5) {
+        hpGrad.addColorStop(0, "#4a9a5a");
+        hpGrad.addColorStop(1, "#aaffbf");
+      } else {
+        hpGrad.addColorStop(0, "#9a4a4a");
+        hpGrad.addColorStop(1, "#ffaa4a");
+      }
+      ctx.fillStyle = hpGrad;
+      ctx.fillRect(t.x - bw / 2, by, bw * hpRatio, 5);
+    }
+
+    // 6) 鎖定線 (如果有目標)
+    if (t.target) {
+      ctx.strokeStyle = "rgba(255, 80, 80, 0.5)";
+      ctx.lineWidth = 1;
+      ctx.setLineDash([2, 3]);
+      ctx.beginPath();
+      ctx.moveTo(t.x, t.y - 6);
+      ctx.lineTo(t.target.x - t.x, t.target.y - t.y);
+      ctx.stroke();
+      ctx.setLineDash([]);
+    }
+
+    ctx.restore();
+  }
+
+  // ===== 隊友玩家繪製 (站立人型, 5 種類型) =====
+  function drawTeammatePlayer(t) {
+    var pal = t.def.palette;
+    var ang = t.target ? Math.atan2(t.target.y - t.y, t.target.x - t.x) : 0;
+
+    ctx.save();
+    ctx.translate(t.x, t.y);
+
+    // 1) 陰影
+    ctx.save();
+    ctx.scale(1, ISO_Y_SCALE);
+    ctx.fillStyle = "rgba(0,0,0,0.4)";
+    ctx.beginPath();
+    ctx.ellipse(0, 0, 14, 5, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+
+    // 2) 全身站立人 (用 drawCharacter2_5D 但傳入對應 palette)
+    var palette = {
+      helmet: pal.helmet, helmetHL: pal.helmet, helmetRim: pal.helmet,
+      skin: pal.skin, skinShadow: pal.skin, skinHL: pal.skin,
+      vest: pal.vest, vestShadow: pal.vest, vestHighlight: pal.vest, vestZip: "#9aa888",
+      pants: pal.pants, pantsShadow: pal.pants, pantsHL: pal.pants,
+      boots: pal.boots, bootsHL: pal.boots,
+      gun: pal.gun, gunHighlight: "#888", gunShadow: "#0a0a0a", gunStock: pal.gun,
+      pack: pal.pack, packShadow: pal.pack,
+      arm: pal.arm, armShadow: pal.arm, armHL: pal.arm,
+      glove: "#0a0a08", gloveHL: "#2a2a28"
+    };
+    var weapon = t.def.weapon === "katana" ? "smg"
+               : t.def.weapon === "pistol" ? "pistol"
+               : t.def.weapon === "rocket" ? "shotgun"
+               : t.def.weapon === "laser" ? "rifle"
+               : "mg";
+    // 站立 (scale 1.0)
+    drawCharacter2_5D(0, 0, palette, {
+      facing: t.facing, scale: 0.95, isMoving: false, phase: 0,
+      weapon: weapon
+    });
+
+    // 3) 武器視覺 (依類型在頭頂加 icon)
+    ctx.fillStyle = t.def.labelColor;
+    ctx.font = "bold 10px sans-serif";
+    ctx.textAlign = "center";
+    ctx.fillText(t.def.label, 0, -42);
+    ctx.textAlign = "start";
+
+    // 4) 鎖定線 (若有目標)
+    if (t.target) {
+      ctx.strokeStyle = "rgba(255, 255, 100, 0.5)";
+      ctx.lineWidth = 1;
+      ctx.setLineDash([2, 3]);
+      ctx.beginPath();
+      ctx.moveTo(0, -8);
+      ctx.lineTo(t.target.x - t.x, t.target.y - t.y);
+      ctx.stroke();
+      ctx.setLineDash([]);
+    }
+
+    ctx.restore();
+  }
+
+  // ===== 防護罩 (能量場) =====
+  function drawShield() {
+    if (!player.shield.active) return;
+    var t = player.shield.time / player.shield.max;  // 剩餘比例 (1 → 0)
+    var fade = t < 0.3 ? t / 0.3 : 1;  // 最後 3 秒淡出
+    ctx.save();
+    var x = player.x, y = player.y;
+    // 外環 (青色)
+    ctx.strokeStyle = "rgba(107, 212, 255, " + (0.4 * fade) + ")";
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.arc(x, y, 30, 0, Math.PI * 2);
+    ctx.stroke();
+    // 內環 (亮白)
+    ctx.strokeStyle = "rgba(180, 240, 255, " + (0.6 * fade) + ")";
+    ctx.lineWidth = 1;
+    ctx.beginPath();
+    ctx.arc(x, y, 27, 0, Math.PI * 2);
+    ctx.stroke();
+    // 6 邊形繞圈粒子 (旋轉)
+    for (var i = 0; i < 6; i++) {
+      var a = gameTime * 1.5 + i * (Math.PI * 2 / 6);
+      var px = x + Math.cos(a) * 30;
+      var py = y + Math.sin(a) * 30 * 0.55;  // 橢圓 (2.5D)
+      var particleR = 2 + Math.sin(gameTime * 4 + i) * 0.5;
+      fillSphere(px, py, particleR,
+        "rgba(220, 245, 255, " + (0.9 * fade) + ")",
+        "rgba(107, 212, 255, " + (0.7 * fade) + ")",
+        "rgba(40, 100, 180, " + (0.5 * fade) + ")",
+        -1, -1, 0.8);
+    }
+    // 反向旋轉的內圈粒子
+    for (var j = 0; j < 4; j++) {
+      var a2 = -gameTime * 2 + j * (Math.PI * 2 / 4);
+      var px2 = x + Math.cos(a2) * 22;
+      var py2 = y + Math.sin(a2) * 22 * 0.55;
+      fillSphere(px2, py2, 1.5,
+        "rgba(255, 255, 255, " + (0.8 * fade) + ")",
+        "rgba(180, 230, 255, " + (0.6 * fade) + ")",
+        "rgba(60, 140, 200, " + (0.4 * fade) + ")",
+        -0.5, -0.5, 0.5);
+    }
+    // 中心脈動
+    var pulse = 0.3 + Math.sin(gameTime * 3) * 0.15;
+    ctx.fillStyle = "rgba(107, 212, 255, " + (pulse * fade * 0.3) + ")";
+    ctx.beginPath();
+    ctx.arc(x, y, 20, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+  }
+
+  // ===== 繪製 =====
+  function drawGrid() {
+    ctx.strokeStyle = "rgba(255,255,255,0.045)";
+    ctx.lineWidth = 1;
+    var gw = 64, gh = gw * ISO_Y_SCALE;
+    ctx.beginPath();
+    for (var x = 0; x <= W; x += gw) { ctx.moveTo(x, 0); ctx.lineTo(x, H); }
+    for (var y = 0; y <= H; y += gh) { ctx.moveTo(0, y); ctx.lineTo(W, y); }
+    ctx.stroke();
+  }
+
+  function render() {
+    ctx.clearRect(0, 0, W, H);
+    ctx.fillStyle = "#0b0e14";
+    ctx.fillRect(0, 0, W, H);
+
+    ctx.save();
+    if (shake > 0) {
+      ctx.translate((Math.random() - 0.5) * shake, (Math.random() - 0.5) * shake);
+    }
+
+    drawGrid();
+
+    // 場景物件 (在地面 + 角色下層)
+    drawScenery();
+
+    // 拾取物
+    for (var p = 0; p < pickups.length; p++) {
+      var pk = pickups[p];
+      var pulse = 1 + Math.sin(pk.pulse * 6) * 0.15;
+      ctx.fillStyle = "rgba(0,0,0,0.4)";
+      ctx.beginPath(); ctx.ellipse(pk.x, pk.y + 1, pk.r * 1.1 * pulse, pk.r * 0.5 * pulse, 0, 0, Math.PI * 2); ctx.fill();
+      if (pk.type === "shield") {
+        // 防護罩道具 (藍色+閃光)
+        fillSphere(pk.x, pk.y, pk.r * pulse,
+          "#aae8ff", "#6bd4ff", "#1a4866",
+          -pk.r * 0.3, -pk.r * 0.3, pk.r * 0.35);
+        // 護盾十字
+        ctx.strokeStyle = "#fff";
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.arc(pk.x, pk.y, pk.r * 0.7, 0, Math.PI * 2);
+        ctx.stroke();
+        ctx.beginPath();
+        ctx.moveTo(pk.x - pk.r * 0.5, pk.y);
+        ctx.lineTo(pk.x + pk.r * 0.5, pk.y);
+        ctx.moveTo(pk.x, pk.y - pk.r * 0.5);
+        ctx.lineTo(pk.x, pk.y + pk.r * 0.5);
+        ctx.stroke();
+      } else if (pk.type === "gold_weapon") {
+        // 金色武器道具 (神裝) — 旋轉光暈 + 武器圖示
+        var goldSpin = Math.sin(pk.pulse * 2) * 0.3;
+        ctx.save();
+        ctx.translate(pk.x, pk.y);
+        // 金色光暈 (旋轉)
+        ctx.fillStyle = "rgba(255, 220, 100, 0.4)";
+        ctx.beginPath();
+        ctx.arc(0, 0, pk.r * 2 + Math.sin(pk.pulse * 4) * 2, 0, Math.PI * 2);
+        ctx.fill();
+        // 球體
+        fillSphere(0, 0, pk.r * pulse,
+          "#ffffff", "#ffd34d", "#aa8030",
+          -pk.r * 0.3, -pk.r * 0.3, pk.r * 0.35);
+        // 武器 icon (依類型顯示)
+        ctx.rotate(goldSpin);
+        ctx.fillStyle = "#5a3818";
+        ctx.fillRect(-2, -8, 4, 16);
+        ctx.fillStyle = "#1a1a1a";
+        ctx.fillRect(-1, -10, 2, 20);
+        // 武器標籤
+        ctx.rotate(-goldSpin);
+        var wName = pk.weapon === "crimson_rifle" ? "CRIMSON"
+                   : pk.weapon === "platinum_pistol" ? "PLATINUM"
+                   : "GOLDEN";
+        ctx.fillStyle = "#fff";
+        ctx.font = "bold 9px sans-serif";
+        ctx.textAlign = "center";
+        ctx.fillText(wName, 0, pk.r + 14);
+        ctx.textAlign = "start";
+        ctx.restore();
+      } else {
+        // 補血包
+        fillSphere(pk.x, pk.y, pk.r * pulse,
+          "#aaffbf", "#6bff8f", "#1a3a26",
+          -pk.r * 0.3, -pk.r * 0.3, pk.r * 0.35);
+        ctx.fillStyle = "#1d3a26";
+        ctx.fillRect(pk.x - 2, pk.y - 5, 4, 10);
+        ctx.fillRect(pk.x - 5, pk.y - 2, 10, 4);
+      }
+    }
+
+    // 敵人 (y 排序)
+    enemies.sort(function (a, b) {
+      return ((a.y - (a.z || 0)) || a.y) - ((b.y - (b.z || 0)) || b.y);
+    });
+
+    for (var j = 0; j < enemies.length; j++) {
+      var e = enemies[j];
+      var moved = Math.hypot(e.x - e._lastX, e.y - e._lastY);
+      var isMoving = moved > 0.5;
+      var palette = e.type === "heavy" ? COLOR.heavy
+                  : e.type === "fast"  ? COLOR.fast
+                  : COLOR.normal;
+      if (e.hitFlash > 0) {
+        ctx.save();
+        ctx.globalAlpha = 0.5 + Math.random() * 0.5;
+      }
+      drawCharacter2_5D(e.x, e.y, palette, {
+        facing: e.facing, scale: e.scale,
+        isMoving: isMoving, phase: e._animPhase,
+        weapon: e.weapon
+      });
+      if (e.hitFlash > 0) ctx.restore();
+      if (e.hp < e.maxHp) {
+        var bw2 = (e.scale || 1) * 38;
+        var by = e.y - (e.scale || 1) * 38 - 8;
+        ctx.fillStyle = "rgba(0,0,0,0.5)";
+        ctx.fillRect(e.x - bw2 / 2, by, bw2, 4);
+        var hpGrad = ctx.createLinearGradient(e.x - bw2 / 2, 0, e.x + bw2 / 2, 0);
+        hpGrad.addColorStop(0, "#4a9a5a");
+        hpGrad.addColorStop(1, "#aaffbf");
+        ctx.fillStyle = hpGrad;
+        ctx.fillRect(e.x - bw2 / 2, by, bw2 * (e.hp / e.maxHp), 4);
+      }
+    }
+
+    // 子彈 (玩家)
+    for (var i = 0; i < bullets.length; i++) drawBullet(bullets[i]);
+
+    // 飛彈 (無人機)
+    for (var mi = 0; mi < missiles.length; mi++) drawMissile(missiles[mi]);
+
+    // 爆炸擴散
+    for (var ex = 0; ex < explosions.length; ex++) drawExplosion(explosions[ex]);
+
+    // 玩家
+    if (state === STATE.PLAY) {
+      var blink = player.inv > 0 && Math.floor(player.inv * 12) % 2 === 0;
+      if (!blink) {
+        var pmoved = Math.hypot(player.x - _prevPx, player.y - _prevPy);
+        var pMoving = pmoved > 0.5;
+        var pPhase = gameTime * 8;
+        drawCharacter2_5D(player.x, player.y, COLOR.player, {
+          facing: player.facing, scale: 1.0,
+          isMoving: pMoving, phase: pPhase,
+          isPlayer: true,
+          weapon: player.dual ? "smg" : "rifle",
+          dual: player.dual
+        });
+      }
+    }
+
+    // 無人機 (在玩家上方層)
+    for (var di = 0; di < drones.length; di++) drawDrone(drones[di]);
+
+    // 機槍班 AI (臥姿 + 沙包)
+    for (var ti = 0; ti < aiTeammates.length; ti++) drawTeammate(aiTeammates[ti]);
+
+    // 隊友 (5 種類型)
+    for (var tmi = 0; tmi < teammates.length; tmi++) drawTeammatePlayer(teammates[tmi]);
+
+    // BOSS (大尺寸 3D 人物)
+    for (var bi = 0; bi < bosses.length; bi++) drawBoss(bosses[bi]);
+
+    // 防護罩 (最上層,環繞玩家)
+    drawShield();
+
+    // 粒子
+    for (var q = 0; q < particles.length; q++) {
+      var pt = particles[q];
+      ctx.globalAlpha = Math.max(0, pt.life / pt.maxLife);
+      ctx.fillStyle = pt.color;
+      ctx.beginPath(); ctx.arc(pt.x, pt.y, pt.r, 0, Math.PI * 2); ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+
+    if (touchMove) {
+      ctx.strokeStyle = "rgba(255,255,255,0.25)";
+      ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.arc(touchMove.sx, touchMove.sy, 48, 0, Math.PI * 2); ctx.stroke();
+      ctx.fillStyle = "rgba(255,255,255,0.35)";
+      ctx.beginPath();
+      ctx.arc(touchMove.sx + touchMove.dx * 40, touchMove.sy + touchMove.dy * 40, 20, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    ctx.restore();
+
+    if (flash > 0) {
+      ctx.fillStyle = "rgba(255, 40, 40, " + (flash * 0.6) + ")";
+      ctx.fillRect(0, 0, W, H);
+    }
+  }
+
+  function loop(t) {
+    var dt = Math.min((t - lastTime) / 1000, 0.05);
+    lastTime = t;
+    if (state === STATE.PLAY) update(dt);
+    render();
+    requestAnimationFrame(loop);
+  }
+
+  function startGame() {
+    resetGame();
+    state = STATE.PLAY;
+    menuEl.classList.add("hidden");
+    overEl.classList.add("hidden");
+    hudEl.classList.remove("hidden");
+    // 繪製頭像
+    drawCharAvatar();
+    drawEvoAvatar();
+    updateHud();
+  }
+
+  function gameOver() {
+    state = STATE.OVER;
+    finalScoreEl.textContent = "得分 " + score;
+    hudEl.classList.add("hidden");
+    overEl.classList.remove("hidden");
+    mouse.down = false;
+  }
+
+  document.getElementById("startBtn").addEventListener("click", startGame);
+  document.getElementById("retryBtn").addEventListener("click", startGame);
+  document.getElementById("audioBtn").addEventListener("click", function (e) {
+    e.stopPropagation();
+    toggleAudio();
+  });
+
+  // 首次互動時初始化 audio (瀏覽器 autoplay policy 要求)
+  var _audioInitialized = false;
+  function initAudioOnce() {
+    if (_audioInitialized) return;
+    _audioInitialized = true;
+    initAudio();
+    if (audioEnabled) startBGM();
+  }
+  document.addEventListener("click", initAudioOnce, { once: false });
+  document.addEventListener("keydown", initAudioOnce, { once: false });
+
+  resetGame();
+  generateScenery();
+  // 雪花初始填滿
+  for (var si = 0; si < 80; si++) {
+    snowParticles.push({
+      x: Math.random() * W,
+      y: Math.random() * H,
+      vx: -10 + Math.random() * 20,
+      vy: 20 + Math.random() * 30,
+      r: 1 + Math.random() * 2,
+      drift: Math.random() * Math.PI * 2
+    });
+  }
+  // 錯誤捕獲: 任何 JS 錯誤顯示在畫面上, 方便調試
+  window.addEventListener("error", function (e) {
+    try {
+      var menu = document.getElementById("menu");
+      if (menu && !menu.classList.contains("hidden")) return; // 選單還在,正常
+      var body = document.body;
+      var err = document.createElement("div");
+      err.style.cssText = "position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(120,0,0,0.92);color:#fff;padding:24px;border-radius:12px;z-index:9999;max-width:80%;font-family:monospace;font-size:13px;line-height:1.5;";
+      err.innerHTML = "<b>⚠️ 遊戲載入失敗</b><br>" + (e.message || e.error || "未知錯誤").replace(/</g, "&lt;") + "<br><br><small>請按 Ctrl+Shift+R 強制重整瀏覽器</small>";
+      body.appendChild(err);
+    } catch (_) {}
+  });
+
+  requestAnimationFrame(function (t) { lastTime = t; loop(t); });
+})();
+</script>
+</body>
+</html>

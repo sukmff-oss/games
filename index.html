@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>🎮 國研 AI 遊戲作品集</title>
+<meta name="description" content="國研 AI 科技股份有限公司 — 遊戲作品集：小雞快跑觀戰／實戰、拯救台北101、叢林槍戰突圍、銀河街戰士、氣球小丑 FPS、CS 經典設計。">
+<style>
+:root{
+  --bg:#0b0e13; --panel:#131822; --panel2:#1a212e; --line:#232c3b;
+  --fg:#eef2f7; --muted:#93a1b5; --blue:#3b82f6; --green:#4ade80;
+  --amber:#fbbf24; --pink:#f472b6; --cyan:#22d3ee;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%}
+body{
+  background:var(--bg); color:var(--fg);
+  font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,-apple-system,sans-serif;
+  line-height:1.6; overflow-x:hidden;
+}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:28px 18px 64px}
+
+/* ── header ── */
+.hero{position:relative;padding:34px 26px 30px;border-radius:20px;overflow:hidden;
+  background:linear-gradient(135deg,#16202f 0%,#1d1430 55%,#2a1430 100%);
+  border:1px solid var(--line)}
+.hero::after{content:"";position:absolute;inset:0;
+  background:radial-gradient(700px 220px at 12% 0%,rgba(59,130,246,.22),transparent 60%),
+             radial-gradient(560px 200px at 88% 100%,rgba(244,114,182,.18),transparent 60%);
+  pointer-events:none}
+.hero>*{position:relative;z-index:1}
+.badge{display:inline-flex;align-items:center;gap:7px;font-size:12px;letter-spacing:.14em;
+  color:#cbd5e1;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);
+  padding:5px 12px;border-radius:999px}
+h1{margin:14px 0 8px;font-size:clamp(26px,5.4vw,42px);font-weight:900;letter-spacing:-.5px;
+  background:linear-gradient(92deg,#fff 10%,#9ec5ff 55%,#f9a8d4 95%);
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{margin:0;color:var(--muted);font-size:clamp(13px,2.6vw,15px);max-width:62ch}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.stat{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);
+  border-radius:12px;padding:9px 15px}
+.stat b{display:block;font-size:20px;font-weight:900;color:var(--cyan);line-height:1.25}
+.stat span{font-size:11.5px;color:var(--muted)}
+
+/* ── section ── */
+.sec{margin-top:38px}
+.sec-h{display:flex;align-items:baseline;gap:12px;margin-bottom:16px;
+  padding-bottom:10px;border-bottom:1px solid var(--line)}
+.sec-h h2{margin:0;font-size:19px;font-weight:900;letter-spacing:.3px}
+.sec-h .note{font-size:12.5px;color:var(--muted)}
+
+/* ── featured ── */
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fcard{position:relative;display:block;border-radius:16px;overflow:hidden;
+  border:1px solid var(--line);background:var(--panel);
+  transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+.fcard:hover{transform:translateY(-4px);border-color:#3b4c66;
+  box-shadow:0 16px 40px -14px rgba(0,0,0,.8)}
+.fcard img{display:block;width:100%;aspect-ratio:520/300;object-fit:cover;background:#0f1420}
+.fbody{padding:14px 16px 16px}
+.fbody h3{margin:0 0 6px;font-size:18px;font-weight:900;display:flex;align-items:center;gap:8px}
+.fbody p{margin:0;color:var(--muted);font-size:13px}
+.fmeta{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:13px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:11px;padding:3px 9px;border-radius:999px;background:rgba(255,255,255,.06);
+  color:#b9c6d8;border:1px solid rgba(255,255,255,.1)}
+.date{font-size:11.5px;color:#64748b;font-variant-numeric:tabular-nums;white-space:nowrap}
+.play{display:inline-flex;align-items:center;gap:6px;margin-top:13px;font-size:13px;font-weight:700;
+  color:#0b0e13;background:linear-gradient(135deg,#7dd3fc,#4ade80);padding:8px 16px;border-radius:999px}
+
+/* ── grid ── */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(272px,1fr));gap:16px}
+.card{display:flex;flex-direction:column;border-radius:15px;overflow:hidden;
+  border:1px solid var(--line);background:var(--panel);
+  transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+.card:hover{transform:translateY(-4px);border-color:#3b4c66;
+  box-shadow:0 14px 34px -14px rgba(0,0,0,.75)}
+.card img{display:block;width:100%;aspect-ratio:520/300;object-fit:cover;background:#0f1420}
+.cbody{padding:13px 15px 15px;display:flex;flex-direction:column;flex:1}
+.cbody h3{margin:0 0 5px;font-size:16px;font-weight:900;display:flex;align-items:center;gap:7px}
+.cbody p{margin:0 0 4px;color:var(--muted);font-size:12.5px;flex:1}
+.ext{display:inline-block;font-size:10.5px;color:#7dd3fc;border:1px solid rgba(125,211,252,.28);
+  background:rgba(125,211,252,.08);padding:2px 7px;border-radius:6px;margin-left:auto}
+
+/* ── footer ── */
+.foot{margin-top:44px;padding-top:20px;border-top:1px solid var(--line);
+  display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.foot p{margin:0;color:var(--muted);font-size:12.5px}
+.link{color:var(--cyan);font-weight:700}
+
+@media (max-width:760px){
+  .feat{grid-template-columns:1fr}
+  .wrap{padding:16px 13px 48px}
+  .hero{padding:26px 18px 22px;border-radius:16px}
+  .grid{grid-template-columns:1fr}
+  .stat b{font-size:17px}
+}
+@media (min-width:761px) and (max-width:1000px){ .feat{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <span class="badge">國研 AI 科技股份有限公司</span>
+    <h1>🎮 遊戲作品集</h1>
+    <p class="lede">全部以單一 HTML 檔製作、可離線自足執行 —— Three.js 與貼圖皆內嵌，開啟即玩，不需安裝、不需連線伺服器。</p>
+    <div class="stats">
+      <div class="stat"><b>7</b><span>線上作品</span></div>
+      <div class="stat"><b>3D</b><span>Three.js / WebGL</span></div>
+      <div class="stat"><b>4</b><span>可切換地圖</span></div>
+      <div class="stat"><b>中文</b><span>語音播報</span></div>
+    </div>
+  </header>
+
+  <section class="sec">
+    <div class="sec-h"><h2>⭐ 精選作品</h2><span class="note">本 repo 內直接可玩</span></div>
+    <div class="feat">
+      <a class="fcard" href="chick-run.html">
+        <img src="shots/chick-run.jpg" alt="小雞快跑-觀戰 畫面" loading="lazy">
+        <div class="fbody">
+          <h3>🐔 小雞快跑-觀戰</h3>
+          <p>3D 對戰觀戰秀：10 名 Bot 全自動對戰，警察護送小雞回 A 點、歹徒搶 B 點。4 張地圖輪替，中文語音播報擊殺稱號。</p>
+          <div class="fmeta">
+            <div class="tags"><span class="tag">Three.js</span><span class="tag">WebGL</span><span class="tag">Web Audio</span><span class="tag">4 張地圖</span></div>
+            <span class="date">2026/12/21</span>
+          </div>
+          <span class="play">🐔 開始觀戰</span>
+        </div>
+      </a>
+      <a class="fcard" href="cs2-5v5.html">
+        <img src="shots/cs2-5v5.jpg" alt="小雞快跑-實戰 畫面" loading="lazy">
+        <div class="fbody">
+          <h3>🎯 小雞快跑-實戰</h3>
+          <p>第一人稱實戰：加入 CT / T 隊，與 10 名 Bot 同場護送小雞回 A 點。準心、開鏡 ADS、跳躍、牆上彈孔、中文擊殺稱號。</p>
+          <div class="fmeta">
+            <div class="tags"><span class="tag">Three.js</span><span class="tag">FPS</span><span class="tag">離線自足</span></div>
+            <span class="date">2026/12/21</span>
+          </div>
+          <span class="play">🎯 開始對戰</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-h"><h2>🎮 全部作品</h2><span class="note">含其他專案 repo 的線上版本</span></div>
+    <div class="grid">
+
+      <a class="card" href="blockade-strike/index.html">
+        <img src="shots/blockade.jpg" alt="拯救台北101 畫面" loading="lazy">
+        <div class="cbody">
+          <h3>🏙️ 拯救台北101 <span class="ext">本 repo</span></h3>
+          <p>3D 第一人稱射擊：營救人質、守住台北 101 大樓。含 GLB 槍械模型團隊。</p>
+          <div class="fmeta"><div class="tags"><span class="tag">Three.js</span><span class="tag">GLB</span></div><span class="date">2026/09/24</span></div>
+        </div>
+      </a>
+
+      <a class="card" href="shooter-game.html">
+        <img src="shots/shooter.jpg" alt="叢林槍戰突圍 畫面" loading="lazy">
+        <div class="cbody">
+          <h3>🌴 叢林槍戰突圍 <span class="ext">本 repo</span></h3>
+          <p>2.5D 等距視角射擊：叢林戰場生存，一波波敵人壓境。</p>
+          <div class="fmeta"><div class="tags"><span class="tag">Canvas 2.5D</span><span class="tag">Isometric</span></div><span class="date">2026/07/17</span></div>
+        </div>
+      </a>
+
+      <a class="card" href="https://sukmff-oss.github.io/galaxy-game/">
+        <img src="shots/galaxy.jpg" alt="銀河街戰士 畫面" loading="lazy">
+        <div class="cbody">
+          <h3>🚀 銀河街戰士 <span class="ext">galaxy-game</span></h3>
+          <p>銀河系的街機式射擊：穿梭星際戰線，回歸街機手感。</p>
+          <div class="fmeta"><div class="tags"><span class="tag">Three.js</span><span class="tag">街機</span></div><span class="date">2026/05/27</span></div>
+        </div>
+      </a>
+
+      <a class="card" href="https://sukmff-oss.github.io/galaxy-game/metro-runner.html">
+        <img src="shots/balloon-clown.jpg" alt="氣球小丑 FPS 畫面" loading="lazy">
+        <div class="cbody">
+          <h3>🎈 氣球小丑 FPS <span class="ext">galaxy-game</span></h3>
+          <p>地鐵月台跑酷射擊：氣球小丑主題的第一人稱射擊挑戰。</p>
+          <div class="fmeta"><div class="tags"><span class="tag">Three.js</span><span class="tag">FPS</span></div><span class="date">2026/06/20</span></div>
+        </div>
+      </a>
+
+      <a class="card" href="https://github.com/sukmff-oss/dust2-game">
+        <img src="shots/street-fight.jpg" alt="CS 經典設計 畫面" loading="lazy">
+        <div class="cbody">
+          <h3>🗺️ CS 經典設計 <span class="ext">dust2-game</span></h3>
+          <p>反傳奇 Dust2 的完整設計文件（GDD）＋原始碼，含地圖、武器、平衡數值。</p>
+          <div class="fmeta"><div class="tags"><span class="tag">GDD</span><span class="tag">Node.js</span></div><span class="date">2026/05/27</span></div>
+        </div>
+      </a>
+
+      <a class="card" href="https://sukmff-oss.github.io/GYC-warehouse/">
+        <img src="shots/chick-run.jpg" alt="國研化工 早報 畫面" loading="lazy">
+        <div class="cbody">
+          <h3>📦 國研化工 AI 早報 <span class="ext">GYC-warehouse</span></h3>
+          <p>每日自動生成：台股行情、天氣、加密貨幣、AI 研究與研發中心作品集。</p>
+          <div class="fmeta"><div class="tags"><span class="tag">Python</span><span class="tag">自動排程</span></div><span class="date">2026/05/12</span></div>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <footer class="foot">
+    <p>© 2026 國研 AI 科技股份有限公司 ・ 桃園市大園區 ・ 蘇錦全</p>
+    <p><a class="link" href="https://sukmff-oss.github.io/GYC-warehouse/">回國研化工 AI 早報 →</a></p>
+  </footer>
+
+</div>
+</body>
+</html>
