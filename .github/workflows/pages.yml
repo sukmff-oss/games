@@ -27,6 +27,9 @@ jobs:
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
+        with:
+          # Pages 尚未啟用時自動開啟（否則這個 step 會直接失敗）
+          enablement: true
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
