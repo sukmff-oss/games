@@ -13,7 +13,7 @@
 
 | 作品 | 類型 | 說明 |
 |---|---|---|
-| 🎯 DE_DUST2 STRIKE | 最早的第一人稱射擊版本（雙回合攻防，繁中 HUD） | 單檔離線 | `dust2-strike-early.html` | 2026/12/01 |
+| 🎯 DE_DUST2 STRIKE | 最早的第一人稱射擊版本（雙回合攻防、繁中 HUD、可擊碎玻璃窗與油桶連鎖引爆） | 單檔離線 | `dust2-strike-early.html` | 2026/12/01 |
 | 🪽 Pelican on Wheels | 程序化 3D 動畫短片（鵜鶘騎自行車） | 單檔離線 | `pelican-on-wheels.html` | 2026/12/23 |
 | 🎖️ DE_DUST2 THREE STRIKE | 回合制戰術射擊（人質救援 / 炸彈攻防） | 單檔離線 | `dust2-three-strike.html` | 2026/12/04 |
 | 🏭 鋼鐵工廠 · 警匪雙回合 | 警匪攻守互換 FPS | 單檔離線 | `steel-factory.html` | 2026/12/13 |
