@@ -23,6 +23,7 @@
 | 🌴 **叢林槍戰突圍** | 2.5D 等距射擊 | 叢林戰場生存，一波波敵人壓境。 |
 | 🚀 **銀河街戰士** | 街機射擊 | 銀河系的街機式射擊。→ [galaxy-game](https://github.com/sukmff-oss/galaxy-game) |
 | 🎈 **氣球小丑 FPS** | 第一人稱射擊 | 地鐵月台跑酷射擊。→ [galaxy-game](https://github.com/sukmff-oss/galaxy-game) |
+| 🧍 **GLB 3D 模型工坊** | 3D 模型生成與著色工具 | 人物／怪物／BOSS／座騎／裝備／武器六大類隨機生成並匯出 .glb；上傳圖片即可去背取輪廓、逐格取色，生成顏色對應原圖的立體模型。 | `glb-studio.html` | 2026/12/25 |
 | 🗺️ **CS 經典設計** | 設計文件＋原始碼 | 反傳奇 Dust2 的完整 GDD 與原始碼。→ [dust2-game](https://github.com/sukmff-oss/dust2-game) |
 
 ## 技術
