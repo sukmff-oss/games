@@ -575,7 +575,7 @@ const ACTIONS = {
   inviteParty(args) {
     const r = roomOf(args.clientKey); const ch = charOf(args.clientKey);
     if (!r || !ch) return {};
-    r.invites.push({ from: ch.nickname, to: args.target || args.nickname || '', at: Date.now() });
+    r.invites.push({ nickname: ch.nickname, to: args.target || args.nickname || '', at: Date.now() });
     return {};
   },
   acceptParty(args) {
