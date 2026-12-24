@@ -22,7 +22,7 @@
    3) 右上角的 ⚙️ 可以隨時切換伺服器網址。
    ============================================================ */
 (function () {
-  var DEFAULT_SERVER = '';
+  var DEFAULT_SERVER = 'https://onlineserver-ycfa.onrender.com';
   var LS = 'online_server';
   var params = new URLSearchParams(location.search);
   if (params.get('server')) localStorage.setItem(LS, params.get('server'));
