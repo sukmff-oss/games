@@ -336,7 +336,7 @@ const ACTIONS = {
     r.players.set(key, p);
     touch(ch);
     saveChar(key, ch);
-    r.chat.push({ id: 'm' + Date.now(), from: ch.nickname, cls: ch.classId, text: '加入了遊戲！', at: Date.now(), system: true });
+    r.chat.push({ id: 'm' + Date.now(), nickname: ch.nickname, classId: ch.classId, text: '加入了遊戲！', at: Date.now(), system: true });
     return roomState(r, key);
   },
 
@@ -347,7 +347,7 @@ const ACTIONS = {
     if (ch) { touch(ch); saveChar(key, ch); }
     if (r) {
       r.players.delete(key);
-      if (ch) r.chat.push({ id: 'm' + Date.now(), from: ch.nickname, cls: ch.classId, text: '離開了遊戲', at: Date.now(), system: true });
+      if (ch) r.chat.push({ id: 'm' + Date.now(), nickname: ch.nickname, classId: ch.classId, text: '離開了遊戲', at: Date.now(), system: true });
     }
     clientRoom.delete(key);
     return {};
@@ -565,7 +565,7 @@ const ACTIONS = {
     if (!r || !ch) return {};
     const msg = {
       id: 'm' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
-      from: ch.nickname, cls: ch.classId, text: String(args.text || args.message || '').slice(0, 200),
+      nickname: ch.nickname, classId: ch.classId, text: String(args.text || args.message || '').slice(0, 200),
       at: Date.now(), system: false,
     };
     r.chat.push(msg);
