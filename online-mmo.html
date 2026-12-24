@@ -61,7 +61,18 @@
   }
 
   function isLocalAction(url) {
-    return url.indexOf('http') !== 0 && /\/actions(\?|$)/.test(url);
+    /* 前端會把 "./actions" 解析成絕對 URL（https://.../actions），
+       所以不能只看字串開頭是不是 http —— 一律用 pathname 判斷。 */
+    try {
+      var p = new URL(url, location.href);
+      if (!/\/actions\/?$/.test(p.pathname)) return false;
+      if (SERVER) {
+        try { if (p.origin === new URL(SERVER).origin) return false; } catch (e) {}
+      }
+      return true;
+    } catch (e) {
+      return /\/actions(\?|$)/.test(url);
+    }
   }
 
   window.fetch = function (input, init) {
