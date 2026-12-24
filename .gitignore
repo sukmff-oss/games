@@ -1,0 +1,5 @@
+onlineserver/data/
+onlineserver/testdata/
+onlineserver/t2/
+node_modules/
+*.log

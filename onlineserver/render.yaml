@@ -10,8 +10,11 @@ services:
     autoDeploy: true
     envVars:
       - key: DATA_DIR
-        value: /opt/renderpersistent/data
-    disk:
-      name: onlinedata
-      mountPath: /opt/renderpersistent
-      sizeGB: 1
+        value: /tmp/data
+      # 角色存檔：Render 免費方案沒有 Persistent Disk，必須用外部儲存，
+      # 否則服務重建時玩家資料會遺失。
+      # 取得：https://jsonbin.io -> Create new bin -> 給你 bin URL 與 Master Key
+      - key: SAVE_URL
+        sync: false
+      - key: SAVE_TOKEN
+        sync: false
