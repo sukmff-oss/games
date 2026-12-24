@@ -23,7 +23,9 @@
 | 🌴 **叢林槍戰突圍** | 2.5D 等距射擊 | 叢林戰場生存，一波波敵人壓境。 |
 | 🚀 **銀河街戰士** | 街機射擊 | 銀河系的街機式射擊。→ [galaxy-game](https://github.com/sukmff-oss/galaxy-game) |
 | 🎈 **氣球小丑 FPS** | 第一人稱射擊 | 地鐵月台跑酷射擊。→ [galaxy-game](https://github.com/sukmff-oss/galaxy-game) |
-| 🧍 **GLB 3D 模型工坊** | 3D 模型生成與著色工具 | 人物／怪物／BOSS／座騎／裝備／武器六大類隨機生成並匯出 .glb；上傳圖片即可去背取輪廓、逐格取色，生成顏色對應原圖的立體模型。 | `glb-studio.html` | 2026/12/25 |
+| 🧍 **GLB 3D 模型工坊 v2** | 真實 3D 模型素材庫（網路版） | 24 款 three.js／Khronos 官方 GLB，人物／怪物／BOSS／座騎／裝備五大類，全部帶真實骨骼與動畫；自動正規化尺度、可顯示骨架、逐材質上色、匯出保留動畫的 .glb。 | `glb-studio-v2.html` | 2026/12/25 |
+| 📦 **GLB 3D 模型工坊 v2 · 離線版** | 真實 3D 模型素材庫（完全離線） | 9 款精選模型內嵌本檔，沒網路也能載入與播動畫，其餘標示「需連線」。 | `glb-studio-v2-offline.html` | 2026/12/25 |
+| 🧍 **GLB 3D 模型工坊**（v1 舊版） | 3D 模型生成與著色工具 | 人物／怪物／BOSS／座騎／裝備／武器六大類隨機生成並匯出 .glb；上傳圖片即可去背取輪廓、逐格取色，生成顏色對應原圖的立體模型。 | `glb-studio.html` | 2026/12/25 |
 | 🗺️ **CS 經典設計** | 設計文件＋原始碼 | 反傳奇 Dust2 的完整 GDD 與原始碼。→ [dust2-game](https://github.com/sukmff-oss/dust2-game) |
 
 ## 技術
