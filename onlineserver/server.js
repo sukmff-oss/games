@@ -20,19 +20,108 @@ const PORT = process.env.PORT || 3000;
 const SAVE_DIR = process.env.DATA_DIR || path.join(__dirname, 'data');
 const PUBLIC_DIR = process.env.PUBLIC_DIR || path.join(__dirname, 'public');
 
-/* ---------------- 帳號 / 存檔 ---------------- */
+/* ---------------- 帳號 / 存檔 ----------------
+   存檔位置優先序：
+     1) SAVE_URL + SAVE_TOKEN  -> 外部 HTTP 儲存（例如 jsonbin.io）
+        （Render 免費方案沒有 Persistent Disk，必須用外部儲存，
+          否則服務一重啟/重新部署就會遺失角色資料）
+     2) 本機檔案系統（開發用）                                        */
+const SAVE_URL = process.env.SAVE_URL || '';
+const SAVE_TOKEN = process.env.SAVE_TOKEN || '';
+const CACHE = new Map();          // clientKey -> char
+const DIRTY = new Set();
+let flushTimer = null;
+
 function key2file(k) {
   return path.join(SAVE_DIR, String(k).replace(/[^A-Za-z0-9_-]/g, '') + '.json');
 }
 function loadChar(key) {
-  try { return JSON.parse(fs.readFileSync(key2file(key), 'utf8')); }
-  catch (e) { return null; }
+  if (CACHE.has(key)) return CACHE.get(key);
+  try {
+    const raw = fs.readFileSync(key2file(key), 'utf8');
+    const ch = JSON.parse(raw);
+    CACHE.set(key, ch);
+    return ch;
+  } catch (e) { return null; }
 }
 function saveChar(key, ch) {
+  CACHE.set(key, ch);
+  DIRTY.add(key);
+  if (!flushTimer) {
+    flushTimer = setTimeout(flush, 1500);
+    if (flushTimer.unref) flushTimer.unref();
+  }
+}
+function writeLocal(key, ch) {
   try {
     fs.mkdirSync(SAVE_DIR, { recursive: true });
     fs.writeFileSync(key2file(key), JSON.stringify(ch));
   } catch (e) { console.error('[save] ' + e.message); }
+}
+
+/* 外部儲存（jsonbin.io 風格：GET /latest 取、PUT 整包） */
+async function remoteAll() {
+  if (!SAVE_URL) return null;
+  const sep = SAVE_URL.includes('?') ? '&' : '?';
+  const url = SAVE_URL + sep + 'ts=' + Date.now();
+  const r = await fetch(url, { headers: { 'X-Master-Key': SAVE_TOKEN } });
+  if (!r.ok) throw new Error('remote GET ' + r.status);
+  const j = await r.json();
+  return (j && typeof j === 'object') ? j : {};
+}
+async function remotePut(all) {
+  if (!SAVE_URL) return;
+  const r = await fetch(SAVE_URL, {
+    method: 'PUT',
+    headers: { 'Content-Type': 'application/json', 'X-Master-Key': SAVE_TOKEN },
+    body: JSON.stringify(all),
+  });
+  if (!r.ok) throw new Error('remote PUT ' + r.status);
+}
+let remoteCache = null;
+async function loadRemote(key) {
+  if (!SAVE_URL) return null;
+  try {
+    if (!remoteCache) remoteCache = await remoteAll();
+    const ch = remoteCache[key];
+    if (ch) CACHE.set(key, ch);
+    return ch || null;
+  } catch (e) {
+    console.error('[load-remote] ' + e.message);
+    return null;
+  }
+}
+async function loadCharAsync(key) {
+  if (CACHE.has(key)) return CACHE.get(key);
+  const r = await loadRemote(key);
+  if (r) return r;
+  try {
+    const raw = fs.readFileSync(key2file(key), 'utf8');
+    const ch = JSON.parse(raw);
+    CACHE.set(key, ch);
+    return ch;
+  } catch (e) { return null; }
+}
+async function flush() {
+  flushTimer = null;
+  if (!DIRTY.size) return;
+  const keys = [...DIRTY];
+  DIRTY.clear();
+  if (SAVE_URL) {
+    try {
+      if (!remoteCache) remoteCache = await remoteAll();
+      for (const k of keys) remoteCache[k] = CACHE.get(k);
+      await remotePut(remoteCache);
+      console.log('[flush] ' + keys.length + ' 個角色已寫入外部儲存');
+    } catch (e) {
+      // 寫入失敗就把 dirty 標記放回去，下次再試
+      keys.forEach(k => DIRTY.add(k));
+      console.error('[flush] ' + e.message);
+      setTimeout(flush, 5000);
+    }
+  } else {
+    keys.forEach(k => writeLocal(k, CACHE.get(k)));
+  }
 }
 function expNeed(lv) { return Math.round(80 * Math.pow(1.18, lv - 1)); }
 
@@ -202,9 +291,9 @@ function touch(ch) { ch.updatedAt = Date.now(); }
 
 const ACTIONS = {
   /* --- 大廳 --- */
-  getLobby(args) {
+  async getLobby(args) {
     const key = args.clientKey;
-    const saved = loadChar(key);
+    const saved = await loadCharAsync(key);
     const roomsOut = CHANNELS.map(c => {
       const r = rooms.get(c.code);
       return { code: c.code, name: c.name, online: r ? r.players.size : 0 };
@@ -221,11 +310,11 @@ const ACTIONS = {
     };
   },
 
-  joinRoom(args) {
+  async joinRoom(args) {
     const key = args.clientKey;
     const code = args.roomCode || 'ch1';
     const r = getRoom(code, args.roomName);
-    let ch = loadChar(key);
+    let ch = await loadCharAsync(key);
     if (!ch) ch = newChar(key, args.nickname, args.classId);
     else {
       // 重新登入：保留等級金幣等，只更新暱稱與職業外觀
@@ -526,14 +615,18 @@ const server = http.createServer((req, res) => {
       const act = String(parsed.action || '');
       const fn = ACTIONS[act];
       let out = { data: {} };
-      try {
-        out = fn ? { data: fn(parsed.args || {}, act) } : { data: {} };
-      } catch (e) {
+      const run = async () => {
+        if (!fn) return { data: {} };
+        return { data: await fn(parsed.args || {}, act) };
+      };
+      run().then(o => {
+        res.writeHead(200, Object.assign({ 'content-type': 'application/json' }, CORS));
+        res.end(JSON.stringify(o));
+      }).catch(e => {
         console.error('[action ' + act + '] ' + e.stack);
-        out = { error: { message: String(e.message) } };
-      }
-      res.writeHead(200, Object.assign({ 'content-type': 'application/json' }, CORS));
-      res.end(JSON.stringify(out));
+        res.writeHead(200, Object.assign({ 'content-type': 'application/json' }, CORS));
+        res.end(JSON.stringify({ error: { message: String(e.message) } }));
+      });
     });
     return;
   }
