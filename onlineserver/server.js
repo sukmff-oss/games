@@ -15,6 +15,7 @@ const path = require('path');
 
 const DATA = require('./gameData.json');
 const MONSTER_SEED = require('./monstersSeed.json');
+const LOOKS = require('./looks.json');
 
 const PORT = process.env.PORT || 3000;
 const SAVE_DIR = process.env.DATA_DIR || path.join(__dirname, 'data');
@@ -161,7 +162,10 @@ function getRoom(code, name) {
     r = {
       code, name: name || code,
       players: new Map(),
-      monsters: MONSTER_SEED.map(m => Object.assign({}, m)),
+      monsters: MONSTER_SEED.map(m => Object.assign({}, m, {
+        color: (LOOKS.monsterLooks[m.kind] || {}).body || '#8a7fa8',
+        color2: (LOOKS.monsterLooks[m.kind] || {}).belly || '#c9b6e8',
+      })),
       boss: { hp: 50000, maxHp: 50000, respawnAt: 0, debuffUntil: 0, dotUntil: 0, dotDamage: 0 },
       chat: [], drops: [], invites: [],
       quest: { idx: 0, progress: 0, round: 1, shared: false },
@@ -190,6 +194,7 @@ function playerView(p) {
     castTx: p.castTx === undefined ? null : p.castTx,
     castTy: p.castTy === undefined ? null : p.castTy,
     weaponRarity: c.weaponRarity, castTarget: p.castTarget || null,
+    castSkill: p.castSkill || null,
     petKind: p.petKind || null, petName: p.petName || null,
     petGolden: !!p.petGolden, petBoss: !!p.petBoss, jobTier: c.jobTier,
     costumeEquipped: c.costumeEquipped, mountId: c.mountId,
@@ -255,13 +260,16 @@ function resolveAttack(r, ch, args) {
       grantExp(ch, expGain);
     }
     return {
-      damage: h.damage, hits: [h.damage], crit: h.crit, killed,
+      damage: h.damage,
+      /* hits 留空 -> 前端會用 ol(xe.damage, skill.hits) 自己生成 hit 物件，
+         形狀才一定正確（伺服器給數字會讓前端讀不到 .color 而崩潰） */
+      hits: [], crit: h.crit, killed,
       bossKilled: killed, expGain, grand: false, dotDamage: 0, dotTicks: 0,
-      aoeHits: [],
+      aoeHits: [], loot: null,
     };
   }
   const mon = r.monsters.find(m => String(m.id) === String(args.monsterId));
-  if (!mon) return { damage: 0, hits: [], crit: false, killed: false, aoeHits: [] };
+  if (!mon) return { damage: 0, hits: [], crit: false, killed: false, aoeHits: [], loot: null };
   const h = hitDamage(args.skillId, ch, 2);
   mon.hp = Math.max(0, mon.hp - h.damage);
   const killed = mon.hp <= 0;
@@ -281,8 +289,8 @@ function resolveAttack(r, ch, args) {
     r.quest.progress++;
   }
   return {
-    damage: h.damage, hits: [h.damage], crit: h.crit, killed,
-    expGain, drop, grand: false, dotDamage: 0, dotTicks: 0, aoeHits: [],
+    damage: h.damage, hits: [], crit: h.crit, killed,
+    expGain, drop, grand: false, dotDamage: 0, dotTicks: 0, aoeHits: [], loot: null,
   };
 }
 
@@ -385,7 +393,17 @@ const ACTIONS = {
     const r = roomOf(args.clientKey);
     if (r) {
       const p = r.players.get(args.clientKey);
-      if (p) { p.castTx = args.tx === undefined ? null : args.tx; p.castTy = args.ty === undefined ? null : args.ty; p.castTarget = args.targetId === undefined ? null : args.targetId; p.lastSkill = args.skillId; p.lastSkillAt = Date.now(); }
+      if (p) {
+        p.castTx = args.tx === undefined ? null : args.tx;
+        p.castTy = args.ty === undefined ? null : args.ty;
+        p.castTarget = args.targetId === undefined ? null : args.targetId;
+        p.lastSkill = args.skillId; p.lastSkillAt = Date.now();
+        const sk = DATA.skills[args.skillId];
+        const el = DATA.classes[p.char.classId] || 'light';
+        p.castSkill = sk ? { id: sk.id, name: sk.name, color: sk.color,
+          color2: sk.color2, deep: sk.color2, glyph: (LOOKS.elements[el] || {}).glyph || '*',
+          el: el, hits: sk.hits, ult: !!sk.ult, self: !!sk.self } : null;
+      }
     }
     return {};
   },

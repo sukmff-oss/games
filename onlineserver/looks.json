@@ -1,0 +1,1112 @@
+{
+ "monsterLooks": {
+  "spider": {
+   "body": "#6b4fa1",
+   "belly": "#9a7fd0",
+   "ear": "legs"
+  },
+  "goblin": {
+   "body": "#7ab648",
+   "belly": "#cde6a5",
+   "ear": "pointy"
+  },
+  "dragon": {
+   "body": "#e2603d",
+   "belly": "#ffd9a0",
+   "ear": "horns"
+  },
+  "skeleton": {
+   "body": "#e8e4d8",
+   "belly": "#ffffff",
+   "ear": "none"
+  },
+  "pumpkin": {
+   "body": "#f59e0b",
+   "belly": "#fbbf24",
+   "ear": "none"
+  },
+  "werewolf": {
+   "body": "#8a5a3b",
+   "belly": "#d9b48f",
+   "ear": "pointy"
+  },
+  "hydra": {
+   "body": "#2aa7b8",
+   "belly": "#f2e3b3",
+   "ear": "horn"
+  },
+  "icewolf": {
+   "body": "#dbeafe",
+   "belly": "#ffffff",
+   "ear": "pointy"
+  },
+  "yeti": {
+   "body": "#e2e8f0",
+   "belly": "#ffffff",
+   "ear": "horn"
+  },
+  "eagle": {
+   "body": "#92600f",
+   "belly": "#fef3c7",
+   "ear": "none"
+  },
+  "mushroom": {
+   "body": "#d94f6a",
+   "belly": "#ffe3d9",
+   "ear": "cap"
+  },
+  "wolf": {
+   "body": "#8a93a6",
+   "belly": "#dfe5ef",
+   "ear": "pointy"
+  },
+  "golem": {
+   "body": "#5d8a4a",
+   "belly": "#a8c68f",
+   "ear": "leaves"
+  },
+  "snowman": {
+   "body": "#ffffff",
+   "belly": "#eaf6ff",
+   "ear": "hat"
+  },
+  "icegolem": {
+   "body": "#8fd0e8",
+   "belly": "#e6f7ff",
+   "ear": "crystal"
+  },
+  "icequeen": {
+   "body": "#b8a6e8",
+   "belly": "#efeaff",
+   "ear": "crown"
+  },
+  "ghost": {
+   "body": "#cfd8ff",
+   "belly": "#ffffff",
+   "ear": "none"
+  },
+  "darkknight": {
+   "body": "#3a3a52",
+   "belly": "#6a6a8a",
+   "ear": "horns"
+  },
+  "lava": {
+   "body": "#e85d2a",
+   "belly": "#ffc93c",
+   "ear": "flame"
+  },
+  "fireimp": {
+   "body": "#c23b4e",
+   "belly": "#ffb84d",
+   "ear": "horns"
+  },
+  "magmagolem": {
+   "body": "#7a3b2e",
+   "belly": "#ff8a3c",
+   "ear": "crystal"
+  },
+  "mummy": {
+   "body": "#f0e2c4",
+   "belly": "#fff6e0",
+   "ear": "bandage"
+  },
+  "shadowwolf": {
+   "body": "#3a3a52",
+   "belly": "#6a6a8a",
+   "ear": "pointy"
+  },
+  "cursedknight": {
+   "body": "#4a2a5a",
+   "belly": "#8a5aa8",
+   "ear": "horns"
+  },
+  "bloodmummy": {
+   "body": "#c9a0a0",
+   "belly": "#f0d9d9",
+   "ear": "bandage"
+  },
+  "deathghost": {
+   "body": "#9aa8d8",
+   "belly": "#e8ecff",
+   "ear": "none"
+  },
+  "towerskeleton": {
+   "body": "#d8d0b8",
+   "belly": "#f5f0e0",
+   "ear": "crown"
+  },
+  "towerlord": {
+   "body": "#5a3d99",
+   "belly": "#c9a6ff",
+   "ear": "crown"
+  },
+  "tidewolf": {
+   "body": "#4a8ab8",
+   "belly": "#d9ecf7",
+   "ear": "pointy"
+  },
+  "seaserpent": {
+   "body": "#1f7a8a",
+   "belly": "#a8e8e0",
+   "ear": "horn"
+  },
+  "coralgolem": {
+   "body": "#e88aa8",
+   "belly": "#ffd9e3",
+   "ear": "crystal"
+  },
+  "siren": {
+   "body": "#7fd0e8",
+   "belly": "#e8f7ff",
+   "ear": "crown"
+  },
+  "abysshydra": {
+   "body": "#14506a",
+   "belly": "#7fd0c9",
+   "ear": "horn"
+  },
+  "atlantisking": {
+   "body": "#1a6a9a",
+   "belly": "#a8e0ff",
+   "ear": "crown"
+  },
+  "stormeagle": {
+   "body": "#5a7ab8",
+   "belly": "#e8f0ff",
+   "ear": "none"
+  },
+  "thunderwolf": {
+   "body": "#e8c93c",
+   "belly": "#fff3c4",
+   "ear": "pointy"
+  },
+  "cloudgolem": {
+   "body": "#eef4fb",
+   "belly": "#ffffff",
+   "ear": "crystal"
+  },
+  "skydragon": {
+   "body": "#7ab8e8",
+   "belly": "#e8f7ff",
+   "ear": "horns"
+  },
+  "auroraqueen": {
+   "body": "#8ae8c9",
+   "belly": "#eafff5",
+   "ear": "crown"
+  },
+  "skyemperor": {
+   "body": "#f0c93c",
+   "belly": "#fff3c4",
+   "ear": "crown"
+  },
+  "hellhound": {
+   "body": "#6a2430",
+   "belly": "#ff8a7a",
+   "ear": "pointy"
+  },
+  "soulghost": {
+   "body": "#b8a6e8",
+   "belly": "#efeaff",
+   "ear": "none"
+  },
+  "demonknight": {
+   "body": "#8a2438",
+   "belly": "#ff9aa8",
+   "ear": "horns"
+  },
+  "lavadragon": {
+   "body": "#c94a2a",
+   "belly": "#ffc93c",
+   "ear": "horns"
+  },
+  "magmalord": {
+   "body": "#5a2a1e",
+   "belly": "#ff8a3c",
+   "ear": "crystal"
+  },
+  "abysslord": {
+   "body": "#3a1450",
+   "belly": "#c06bff",
+   "ear": "crown"
+  },
+  "chaosknight": {
+   "body": "#2a2a4a",
+   "belly": "#8a8ad0",
+   "ear": "horns"
+  },
+  "voidghost": {
+   "body": "#6a5aa8",
+   "belly": "#d9d0ff",
+   "ear": "none"
+  },
+  "doomskeleton": {
+   "body": "#b8b0a0",
+   "belly": "#e8e4d8",
+   "ear": "crown"
+  },
+  "chaosdragon": {
+   "body": "#5a2a8a",
+   "belly": "#d9a8ff",
+   "ear": "horns"
+  },
+  "starqueen": {
+   "body": "#f0d98a",
+   "belly": "#fff8e0",
+   "ear": "crown"
+  },
+  "chaosgod": {
+   "body": "#1e1438",
+   "belly": "#ff7eb6",
+   "ear": "crown"
+  },
+  "treesprite": {
+   "body": "#7a5230",
+   "belly": "#c9a876",
+   "ear": "leaves"
+  },
+  "bee": {
+   "body": "#ffc93c",
+   "belly": "#fff3c4",
+   "ear": "wings"
+  },
+  "frog": {
+   "body": "#58b368",
+   "belly": "#eaffd9",
+   "ear": "frogeyes"
+  },
+  "oxdemon": {
+   "body": "#8a4a3a",
+   "belly": "#e8c9a8",
+   "ear": "horns"
+  },
+  "oxking": {
+   "body": "#6a2430",
+   "belly": "#ffb84d",
+   "ear": "horns"
+  },
+  "slime": {
+   "body": "#4fd8a8",
+   "belly": "#d9fff0",
+   "ear": "none"
+  },
+  "leafsprite": {
+   "body": "#58b368",
+   "belly": "#eaffd9",
+   "ear": "leaves"
+  },
+  "fieldmouse": {
+   "body": "#a89880",
+   "belly": "#fff3e0",
+   "ear": "mouse"
+  },
+  "boar": {
+   "body": "#8a5a3b",
+   "belly": "#e8c9a8",
+   "ear": "pointy"
+  },
+  "boarking": {
+   "body": "#5f3a26",
+   "belly": "#ffb84d",
+   "ear": "pointy"
+  },
+  "turtle": {
+   "body": "#58b368",
+   "belly": "#eaffd9",
+   "ear": "none"
+  },
+  "orc": {
+   "body": "#6aa84f",
+   "belly": "#d9e8b3",
+   "ear": "pointy"
+  },
+  "catknight": {
+   "body": "#f2c14e",
+   "belly": "#fff3d9",
+   "ear": "pointy"
+  },
+  "manplant": {
+   "body": "#3e8e4f",
+   "belly": "#cde6a5",
+   "ear": "leaves"
+  },
+  "beequeen": {
+   "body": "#ffc93c",
+   "belly": "#fff3c4",
+   "ear": "crown"
+  },
+  "bat": {
+   "body": "#5a4a8a",
+   "belly": "#c9bce8",
+   "ear": "pointy"
+  },
+  "pandabear": {
+   "body": "#f5f0e8",
+   "belly": "#ffffff",
+   "ear": "mouse"
+  },
+  "treant": {
+   "body": "#6e4a28",
+   "belly": "#c9a876",
+   "ear": "leaves"
+  },
+  "snowspider": {
+   "body": "#eef4fb",
+   "belly": "#ffffff",
+   "ear": "legs"
+  },
+  "icedragon": {
+   "body": "#7ab8e8",
+   "belly": "#e8f7ff",
+   "ear": "horns"
+  },
+  "beholder": {
+   "body": "#8a5aa8",
+   "belly": "#e3ccff",
+   "ear": "none"
+  },
+  "mimic": {
+   "body": "#a9743f",
+   "belly": "#e8c9a8",
+   "ear": "none"
+  },
+  "darkelf": {
+   "body": "#7a6ab8",
+   "belly": "#d9d0ff",
+   "ear": "pointy"
+  },
+  "ramdemon": {
+   "body": "#8a7a6a",
+   "belly": "#e8dcc8",
+   "ear": "horns"
+  },
+  "firemage": {
+   "body": "#e85d2a",
+   "belly": "#ffd9a0",
+   "ear": "flame"
+  },
+  "reddragon": {
+   "body": "#c22e24",
+   "belly": "#ffd9a0",
+   "ear": "horns"
+  },
+  "minotaur": {
+   "body": "#7a4a2e",
+   "belly": "#e8c9a8",
+   "ear": "horns"
+  },
+  "mech": {
+   "body": "#b83a3a",
+   "belly": "#e8eef8",
+   "ear": "none"
+  },
+  "octopus": {
+   "body": "#c95a8a",
+   "belly": "#ffd9e8",
+   "ear": "none"
+  },
+  "crab": {
+   "body": "#e2603d",
+   "belly": "#ffd9a0",
+   "ear": "none"
+  },
+  "pirateghost": {
+   "body": "#cfd8ff",
+   "belly": "#ffffff",
+   "ear": "none"
+  },
+  "thunderbird": {
+   "body": "#e8c93c",
+   "belly": "#fff8e0",
+   "ear": "none"
+  },
+  "lightknight": {
+   "body": "#f0e6d2",
+   "belly": "#fff8e0",
+   "ear": "crystal"
+  },
+  "whitemage": {
+   "body": "#e8e4f5",
+   "belly": "#ffffff",
+   "ear": "none"
+  },
+  "hound": {
+   "body": "#a8763e",
+   "belly": "#e8c9a8",
+   "ear": "pointy"
+  },
+  "bull": {
+   "body": "#8a5a3b",
+   "belly": "#e8c9a8",
+   "ear": "horns"
+  },
+  "barbarian": {
+   "body": "#7a4a2e",
+   "belly": "#ffb84d",
+   "ear": "horns"
+  },
+  "darkwizard": {
+   "body": "#3a2a5a",
+   "belly": "#c9a6ff",
+   "ear": "none"
+  },
+  "giant": {
+   "body": "#6a7a8a",
+   "belly": "#d9e2ec",
+   "ear": "none"
+  },
+  "scorpion": {
+   "body": "#c98a3c",
+   "belly": "#ffe0b3",
+   "ear": "legs"
+  },
+  "ladybug": {
+   "body": "#d94f4f",
+   "belly": "#ffe3d9",
+   "ear": "none"
+  },
+  "snowworm": {
+   "body": "#eaf6ff",
+   "belly": "#ffffff",
+   "ear": "none"
+  },
+  "icemage": {
+   "body": "#4f8ac9",
+   "belly": "#a8e0ff",
+   "ear": "crystal"
+  },
+  "poisonworm": {
+   "body": "#58b368",
+   "belly": "#d9ffd9",
+   "ear": "none"
+  },
+  "cyclops": {
+   "body": "#8a7a5a",
+   "belly": "#e8dcc8",
+   "ear": "horn"
+  },
+  "mermaid": {
+   "body": "#7fd0c9",
+   "belly": "#e8fff5",
+   "ear": "crown"
+  },
+  "seamonster": {
+   "body": "#1f6a7a",
+   "belly": "#a8e8e0",
+   "ear": "horns"
+  },
+  "bahamut": {
+   "body": "#2a4a8a",
+   "belly": "#a8c8ff",
+   "ear": "horns"
+  },
+  "reaper": {
+   "body": "#2a2a3a",
+   "belly": "#8a8aa8",
+   "ear": "none"
+  },
+  "balrog": {
+   "body": "#8a2438",
+   "belly": "#ff9aa8",
+   "ear": "horns"
+  },
+  "ironspine": {
+   "body": "#8a93a6",
+   "belly": "#e8eef8",
+   "ear": "crystal"
+  },
+  "megatooth": {
+   "body": "#b8934f",
+   "belly": "#fff3d9",
+   "ear": "pointy"
+  },
+  "zakan": {
+   "body": "#a9743f",
+   "belly": "#ffd9a0",
+   "ear": "horns"
+  },
+  "witch": {
+   "body": "#5a3d99",
+   "belly": "#d9c9ff",
+   "ear": "hat"
+  },
+  "bloodqueen": {
+   "body": "#c22e4a",
+   "belly": "#ffd9e3",
+   "ear": "crown"
+  },
+  "akamos": {
+   "body": "#e8c93c",
+   "belly": "#fff3c4",
+   "ear": "crown"
+  },
+  "wraith": {
+   "body": "#9aa8d8",
+   "belly": "#e8ecff",
+   "ear": "none"
+  },
+  "windqueen": {
+   "body": "#8ae8d8",
+   "belly": "#eafff5",
+   "ear": "crown"
+  },
+  "phoenix": {
+   "body": "#ff7a3c",
+   "belly": "#ffc93c",
+   "ear": "flame"
+  },
+  "poacher": {
+   "body": "#a8763e",
+   "belly": "#e8b93c",
+   "ear": "none"
+  },
+  "yakun": {
+   "body": "#5a4a3a",
+   "belly": "#e8c93c",
+   "ear": "none"
+  },
+  "weirdrabbit": {
+   "body": "#a8763e",
+   "belly": "#e8dcc8",
+   "ear": "pointy"
+  },
+  "pollutedbutterfly": {
+   "body": "#4fa8ff",
+   "belly": "#a8e0ff",
+   "ear": "wings"
+  },
+  "madrabbit": {
+   "body": "#8a5a3b",
+   "belly": "#d94f4f",
+   "ear": "pointy"
+  },
+  "cursedwizard": {
+   "body": "#8a2a5a",
+   "belly": "#e8b93c",
+   "ear": "hat"
+  },
+  "totemtreant": {
+   "body": "#5a8a4a",
+   "belly": "#a8763e",
+   "ear": "leaves"
+  },
+  "grizzly": {
+   "body": "#c97a3a",
+   "belly": "#e8c9a8",
+   "ear": "mouse"
+  },
+  "brutalgrizzly": {
+   "body": "#a85a2a",
+   "belly": "#3a3a3a",
+   "ear": "mouse"
+  },
+  "icemonster": {
+   "body": "#a8e0ff",
+   "belly": "#e6f7ff",
+   "ear": "crystal"
+  },
+  "assassin": {
+   "body": "#2a2438",
+   "belly": "#d94f4f",
+   "ear": "none"
+  },
+  "snowking": {
+   "body": "#5a6a8a",
+   "belly": "#dbeafe",
+   "ear": "horns"
+  },
+  "skeletonarcher": {
+   "body": "#d8d0b8",
+   "belly": "#3e8e4f",
+   "ear": "none"
+  },
+  "hellspider": {
+   "body": "#2a2438",
+   "belly": "#e8b93c",
+   "ear": "legs"
+  },
+  "skeletonwarrior": {
+   "body": "#e8e4d8",
+   "belly": "#c9b48f",
+   "ear": "none"
+  },
+  "necromancer": {
+   "body": "#2a2438",
+   "belly": "#ff5a3c",
+   "ear": "hat"
+  },
+  "poisonbull": {
+   "body": "#58b368",
+   "belly": "#ff5a5a",
+   "ear": "horns"
+  },
+  "gorgon": {
+   "body": "#3a2a3a",
+   "belly": "#ff8a3c",
+   "ear": "horns"
+  },
+  "poisonwraith": {
+   "body": "#7be382",
+   "belly": "#2c8a3a",
+   "ear": "none"
+  },
+  "demon": {
+   "body": "#4f6fd0",
+   "belly": "#a8c8ff",
+   "ear": "horns"
+  },
+  "deathknight": {
+   "body": "#8a6a4a",
+   "belly": "#e8dcc8",
+   "ear": "horns"
+  },
+  "deathgorgon": {
+   "body": "#e85d2a",
+   "belly": "#ffc93c",
+   "ear": "horns"
+  },
+  "bluewingseamonster": {
+   "body": "#2a4a6a",
+   "belly": "#7fd0ff",
+   "ear": "wings"
+  },
+  "silverbowseamonster": {
+   "body": "#e8ecf5",
+   "belly": "#7fd0ff",
+   "ear": "wings"
+  },
+  "wizardking": {
+   "body": "#2a3a4a",
+   "belly": "#3fd0c9",
+   "ear": "hat"
+  },
+  "ironwheel": {
+   "body": "#8a93a6",
+   "belly": "#e8b93c",
+   "ear": "none"
+  },
+  "destroyerknight": {
+   "body": "#2a2438",
+   "belly": "#e8b93c",
+   "ear": "horns"
+  },
+  "blackflame": {
+   "body": "#2a1a2e",
+   "belly": "#ff7a3c",
+   "ear": "flame"
+  },
+  "blazingflame": {
+   "body": "#ff7a3c",
+   "belly": "#ffc93c",
+   "ear": "flame"
+  },
+  "lorenguard": {
+   "body": "#8a93a6",
+   "belly": "#e8b93c",
+   "ear": "none"
+  },
+  "siegeguard": {
+   "body": "#6a7a8a",
+   "belly": "#ffd9a0",
+   "ear": "horns"
+  },
+  "gatekeeper": {
+   "body": "#5a6a7a",
+   "belly": "#e8ecf5",
+   "ear": "none"
+  },
+  "canyonarcher": {
+   "body": "#7a8a5a",
+   "belly": "#e8dcc8",
+   "ear": "pointy"
+  },
+  "canyonknight": {
+   "body": "#4a5a8a",
+   "belly": "#ffd700",
+   "ear": "horns"
+  },
+  "elderguard": {
+   "body": "#8a6a3a",
+   "belly": "#fff3c4",
+   "ear": "crown"
+  },
+  "macescout": {
+   "body": "#a8763e",
+   "belly": "#3fd0c9",
+   "ear": "none"
+  },
+  "spearscout": {
+   "body": "#8a6a4a",
+   "belly": "#3fd0c9",
+   "ear": "horns"
+  },
+  "bowscout": {
+   "body": "#e8b93c",
+   "belly": "#fff3c4",
+   "ear": "pointy"
+  },
+  "bloodwolf": {
+   "body": "#3a2a3a",
+   "belly": "#ff4d6d",
+   "ear": "pointy"
+  },
+  "darkdefender": {
+   "body": "#c0c8d8",
+   "belly": "#8a5aa8",
+   "ear": "none"
+  },
+  "darkraider": {
+   "body": "#4f6fd0",
+   "belly": "#a8c8ff",
+   "ear": "pointy"
+  },
+  "heroscout": {
+   "body": "#c0b8a8",
+   "belly": "#e8b93c",
+   "ear": "none"
+  },
+  "herobloodwolf": {
+   "body": "#6a4a3a",
+   "belly": "#e8e4d8",
+   "ear": "horns"
+  },
+  "ballista": {
+   "body": "#4a4038",
+   "belly": "#8a93a6",
+   "ear": "none"
+  },
+  "darkdefenderf": {
+   "body": "#8a6ae8",
+   "belly": "#e8ecf5",
+   "ear": "crown"
+  },
+  "darkraiderf": {
+   "body": "#8a93a6",
+   "belly": "#e8b93c",
+   "ear": "none"
+  },
+  "darkhexer": {
+   "body": "#3a2a1e",
+   "belly": "#e8b93c",
+   "ear": "hat"
+  },
+  "darkcommander": {
+   "body": "#c0c8d8",
+   "belly": "#ff4d6d",
+   "ear": "horns"
+  },
+  "balgas": {
+   "body": "#e8b93c",
+   "belly": "#ffffff",
+   "ear": "crown"
+  },
+  "jungletreesprite": {
+   "body": "#58b368",
+   "belly": "#eaffd9",
+   "ear": "leaves"
+  },
+  "junglebrutal": {
+   "body": "#3e8e4f",
+   "belly": "#a8763e",
+   "ear": "leaves"
+  },
+  "jungleassassin": {
+   "body": "#2a3a3a",
+   "belly": "#3fd0c9",
+   "ear": "pointy"
+  },
+  "junglelife": {
+   "body": "#3fd0c9",
+   "belly": "#e8b93c",
+   "ear": "crystal"
+  },
+  "junglewitch": {
+   "body": "#5a3d99",
+   "belly": "#2a2438",
+   "ear": "hat"
+  },
+  "junglesummoner": {
+   "body": "#c22e4a",
+   "belly": "#ff9aa8",
+   "ear": "wings"
+  },
+  "bluedragon": {
+   "body": "#2a4a8a",
+   "belly": "#7fd8ff",
+   "ear": "horns"
+  },
+  "wraithking": {
+   "body": "#3fd0a8",
+   "belly": "#ff7eb6",
+   "ear": "crown"
+  },
+  "phantomknight": {
+   "body": "#2a2438",
+   "belly": "#8a8ad0",
+   "ear": "horns"
+  },
+  "greataxe": {
+   "body": "#4a4038",
+   "belly": "#8a93a6",
+   "ear": "horns"
+  },
+  "coldmutant": {
+   "body": "#3a4a5a",
+   "belly": "#ff4d4d",
+   "ear": "none"
+  },
+  "poisontroll": {
+   "body": "#58b368",
+   "belly": "#7be382",
+   "ear": "pointy"
+  },
+  "bloodbeequeen": {
+   "body": "#8a1a2e",
+   "belly": "#c06bff",
+   "ear": "wings"
+  },
+  "lavatroll": {
+   "body": "#7a3b2e",
+   "belly": "#ff8a3c",
+   "ear": "crystal"
+  },
+  "helllord": {
+   "body": "#2a2438",
+   "belly": "#ff4d6d",
+   "ear": "horns"
+  },
+  "madfiend": {
+   "body": "#a8763e",
+   "belly": "#3fd0c9",
+   "ear": "none"
+  },
+  "crackedwolf": {
+   "body": "#8a6a4a",
+   "belly": "#3fd0c9",
+   "ear": "horns"
+  },
+  "goldenbeast": {
+   "body": "#e8b93c",
+   "belly": "#fff3c4",
+   "ear": "pointy"
+  },
+  "halforc": {
+   "body": "#6aa84f",
+   "belly": "#ff4d6d",
+   "ear": "pointy"
+  },
+  "bladehunter": {
+   "body": "#c0c8d8",
+   "belly": "#8a5aa8",
+   "ear": "none"
+  },
+  "frostassassin": {
+   "body": "#7fd8ff",
+   "belly": "#ffffff",
+   "ear": "pointy"
+  },
+  "madgiant": {
+   "body": "#a8763e",
+   "belly": "#e8b93c",
+   "ear": "horns"
+  },
+  "slaughterer": {
+   "body": "#6a4a3a",
+   "belly": "#e8e4d8",
+   "ear": "horns"
+  },
+  "frostdog": {
+   "body": "#4f8ac9",
+   "belly": "#3fd0c9",
+   "ear": "pointy"
+  },
+  "frostelephant": {
+   "body": "#a8d8f0",
+   "belly": "#ffffff",
+   "ear": "horns"
+  },
+  "frosttroll": {
+   "body": "#5a8ac9",
+   "belly": "#dbeafe",
+   "ear": "crystal"
+  },
+  "frostspider": {
+   "body": "#d94f4f",
+   "belly": "#7fd8ff",
+   "ear": "legs"
+  },
+  "frostswordsoul": {
+   "body": "#7ab8e8",
+   "belly": "#ffffff",
+   "ear": "none"
+  },
+  "frostgiantspider": {
+   "body": "#8a6ae8",
+   "belly": "#a8e0ff",
+   "ear": "legs"
+  },
+  "venomscorpion": {
+   "body": "#e8b93c",
+   "belly": "#ff4d4d",
+   "ear": "legs"
+  },
+  "bonescorpion": {
+   "body": "#e8e4d8",
+   "belly": "#ffffff",
+   "ear": "legs"
+  },
+  "darkape": {
+   "body": "#8a5a3b",
+   "belly": "#e8c9a8",
+   "ear": "horn"
+  },
+  "fourarmape": {
+   "body": "#c98a3c",
+   "belly": "#e8b93c",
+   "ear": "horns"
+  },
+  "goldenwarrior": {
+   "body": "#3a3a3a",
+   "belly": "#7be382",
+   "ear": "horns"
+  },
+  "waspqueen": {
+   "body": "#ff9e2c",
+   "belly": "#ffe08a",
+   "ear": "wings"
+  },
+  "ghoststonegiant": {
+   "body": "#2a4a7a",
+   "belly": "#a8c8ff",
+   "ear": "crystal"
+  },
+  "evilstonegiant": {
+   "body": "#6a3a8a",
+   "belly": "#d9a8ff",
+   "ear": "crystal"
+  },
+  "akas": {
+   "body": "#3a3a5a",
+   "belly": "#c06bff",
+   "ear": "horns"
+  },
+  "samurai": {
+   "body": "#2a4a8a",
+   "belly": "#e8b93c",
+   "ear": "horns"
+  },
+  "lobsterguard": {
+   "body": "#c22e24",
+   "belly": "#ff9a7a",
+   "ear": "none"
+  },
+  "deathangel": {
+   "body": "#e8ecf5",
+   "belly": "#2a2438",
+   "ear": "wings"
+  },
+  "darkmage": {
+   "body": "#1e3a2e",
+   "belly": "#7fd8ff",
+   "ear": "hat"
+  },
+  "madsamurai": {
+   "body": "#3a5a9a",
+   "belly": "#7fd8ff",
+   "ear": "horns"
+  },
+  "darkpuppet": {
+   "body": "#2a2438",
+   "belly": "#ff7a3c",
+   "ear": "horns"
+  },
+  "kundun": {
+   "body": "#2a2438",
+   "belly": "#3fd0c9",
+   "ear": "crown"
+  },
+  "demonkundun": {
+   "body": "#1a1428",
+   "belly": "#e8b93c",
+   "ear": "crown"
+  },
+  "poisonwalker": {
+   "body": "#3a4a3a",
+   "belly": "#7be382",
+   "ear": "pointy"
+  },
+  "maskedwitch": {
+   "body": "#4a2a5a",
+   "belly": "#e8e4d8",
+   "ear": "hat"
+  },
+  "fearangel": {
+   "body": "#3a2a4a",
+   "belly": "#8a5aa8",
+   "ear": "horns"
+  },
+  "mayahand": {
+   "body": "#e8dcc8",
+   "belly": "#ffc93c",
+   "ear": "none"
+  },
+  "curseking": {
+   "body": "#2a2438",
+   "belly": "#ff4d6d",
+   "ear": "crown"
+  },
+  "dryad": {
+   "body": "#58b368",
+   "belly": "#ff7eb6",
+   "ear": "leaves"
+  },
+  "poisondryad": {
+   "body": "#c9d8c9",
+   "belly": "#7be382",
+   "ear": "leaves"
+  },
+  "crueldryad": {
+   "body": "#8a5aa8",
+   "belly": "#ff7eb6",
+   "ear": "leaves"
+  },
+  "shadowclaw": {
+   "body": "#2a2438",
+   "belly": "#ff4d6d",
+   "ear": "horns"
+  },
+  "shadowknight": {
+   "body": "#3fd0c9",
+   "belly": "#ff4d4d",
+   "ear": "horns"
+  },
+  "shadowsamurai": {
+   "body": "#2e5a3a",
+   "belly": "#e8b93c",
+   "ear": "horns"
+  },
+  "lightninggiant": {
+   "body": "#a8763e",
+   "belly": "#ffe08a",
+   "ear": "crystal"
+  },
+  "ghostgiant": {
+   "body": "#58b368",
+   "belly": "#eaffd9",
+   "ear": "horns"
+  },
+  "frostgiant": {
+   "body": "#5a4a3a",
+   "belly": "#a8e0ff",
+   "ear": "horns"
+  }
+ },
+ "elements": {
+  "id": "fire",
+  "label": "火",
+  "glyph": "🔥",
+  "color": "#ff7a2a",
+  "color2": "#ffd23c",
+  "deep": "#8a2408"
+ }
+}
