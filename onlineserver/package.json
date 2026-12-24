@@ -1,0 +1,13 @@
+{
+  "name": "onlineserver",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OnLine \u591a\u4eba\u9023\u7dda RPG \u4f3a\u670d\u5668\uff08\u76f8\u5bb9 ./actions \u5354\u8b70 + \u89d2\u8272\u5b58\u6a94\uff09",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

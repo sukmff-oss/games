@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: onlineserver
+    runtime: node
+    plan: free
+    rootDir: onlineserver
+    buildCommand: npm install --omit=dev
+    startCommand: node server.js
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: DATA_DIR
+        value: /opt/renderpersistent/data
+    disk:
+      name: onlinedata
+      mountPath: /opt/renderpersistent
+      sizeGB: 1
