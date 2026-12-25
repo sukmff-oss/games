@@ -16,7 +16,7 @@ html,body{margin:0;height:100%}
 body{
   background:var(--bg); color:var(--fg);
   font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,-apple-system,sans-serif;
-  line-height:1.6; overflow-x:hidden;
+  line-height:1.6; overflow-x:clip;
 }
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1180px;margin:0 auto;padding:28px 18px 64px}
@@ -118,7 +118,7 @@ h1{margin:14px 0 8px;font-size:clamp(26px,5.4vw,42px);font-weight:900;letter-spa
     <div class="sec-h"><h2>⭐ 精選作品</h2><span class="note">本 repo 內直接可玩</span></div>
     <div class="feat">
       <a class="fcard" href="chick-run.html">
-        <img src="shots/chick-run.jpg" alt="小雞快跑-觀戰 畫面" loading="lazy">
+        <img src="shots/chick-run.jpg" alt="小雞快跑-觀戰 畫面" loading="eager" decoding="async">
         <div class="fbody">
           <h3>🐔 小雞快跑-觀戰</h3>
           <p>3D 對戰觀戰秀：10 名 Bot 全自動對戰，警察護送小雞回 A 點、歹徒搶 B 點。5 張地圖輪替（新增北京城），中文語音播報擊殺稱號。</p>
@@ -130,7 +130,7 @@ h1{margin:14px 0 8px;font-size:clamp(26px,5.4vw,42px);font-weight:900;letter-spa
         </div>
       </a>
       <a class="fcard" href="cs2-5v5.html">
-        <img src="shots/cs2-5v5.jpg" alt="小雞快跑-實戰 畫面" loading="lazy">
+        <img src="shots/cs2-5v5.jpg" alt="小雞快跑-實戰 畫面" loading="eager" decoding="async">
         <div class="fbody">
           <h3>🎯 小雞快跑-實戰</h3>
           <p>第一人稱實戰：加入 CT / T 隊，與 10 名 Bot 同場護送小雞回 A 點。準心、開鏡 ADS、跳躍、牆上彈孔、中文擊殺稱號。</p>
@@ -149,7 +149,7 @@ h1{margin:14px 0 8px;font-size:clamp(26px,5.4vw,42px);font-weight:900;letter-spa
     <div class="grid">
 
       <a class="card" href="dust2-strike-early.html">
-        <img src="shots/dust2-strike-early.jpg" alt="DE_DUST2 STRIKE 沙漠反恐先鋒 畫面" loading="lazy">
+        <img src="shots/dust2-strike-early.jpg" alt="DE_DUST2 STRIKE 沙漠反恐先鋒 畫面" loading="eager" decoding="async">
         <div class="cbody">
           <h3>🎯 DE_DUST2 STRIKE <span class="ext">本 repo</span></h3>
           <p>最早的第一人稱射擊版本：繁體中文 HUD、命中標記與受傷泛紅。雙回合攻防 —— 第一回合扮演恐怖份子 T 鎮守沙漠遺跡拱廳、保護人質，第二回合扮演反恐特警 CT 從巷道推進。含可擊碎玻璃窗、可破壞木箱、油桶連鎖引爆與自動開合的雙扇木門。</p>
@@ -158,7 +158,7 @@ h1{margin:14px 0 8px;font-size:clamp(26px,5.4vw,42px);font-weight:900;letter-spa
       </a>
 
       <a class="card" href="pelican-on-wheels.html">
-        <img src="shots/pelican-on-wheels.jpg" alt="Pelican on Wheels 畫面" loading="lazy">
+        <img src="shots/pelican-on-wheels.jpg" alt="Pelican on Wheels 畫面" loading="eager" decoding="async">
         <div class="cbody">
           <h3>🪽 Pelican on Wheels <span class="ext">本 repo</span></h3>
           <p>程序化 3D 動畫短片：一隻鵜鶘騎上自行車奔向海岸。模型與紋理由程式碼生成，含景深、Bloom、電影級調色與粒子特效。</p>
@@ -167,7 +167,7 @@ h1{margin:14px 0 8px;font-size:clamp(26px,5.4vw,42px);font-weight:900;letter-spa
       </a>
 
       <a class="card" href="dust2-three-strike.html">
-        <img src="shots/dust2-three-strike.jpg" alt="DE_DUST2 THREE STRIKE 畫面" loading="lazy">
+        <img src="shots/dust2-three-strike.jpg" alt="DE_DUST2 THREE STRIKE 畫面" loading="eager" decoding="async">
         <div class="cbody">
           <h3>🎖️ DE_DUST2 THREE STRIKE <span class="ext">本 repo</span></h3>
           <p>向 CS 1.6 致敬的回合制戰術射擊：CT 押解人質撤退、T 隊放置炸彈進攻。含購買裝備、AI 難度、曳光彈與頭部爆擊。</p>
@@ -176,7 +176,7 @@ h1{margin:14px 0 8px;font-size:clamp(26px,5.4vw,42px);font-weight:900;letter-spa
       </a>
 
       <a class="card" href="steel-factory.html">
-        <img src="shots/steel-factory.jpg" alt="鋼鐵工廠 畫面" loading="lazy">
+        <img src="shots/steel-factory.jpg" alt="鋼鐵工廠 畫面" loading="eager" decoding="async">
         <div class="cbody">
           <h3>🏭 鋼鐵工廠 · 警匪雙回合 <span class="ext">本 repo</span></h3>
           <p>警匪攻守互換：第一回合當綁匪守據點，第二回合當警察突入救人。AK-47 半自動射擊、護甲與戰術裝備狀態。</p>
@@ -185,7 +185,7 @@ h1{margin:14px 0 8px;font-size:clamp(26px,5.4vw,42px);font-weight:900;letter-spa
       </a>
 
       <a class="card" href="blockade-strike/index.html">
-        <img src="shots/blockade.jpg" alt="拯救台北101 畫面" loading="lazy">
+        <img src="shots/blockade.jpg" alt="拯救台北101 畫面" loading="eager" decoding="async">
         <div class="cbody">
           <h3>🏙️ 拯救台北101 <span class="ext">本 repo</span></h3>
           <p>3D 第一人稱射擊：營救人質、守住台北 101 大樓。含 GLB 槍械模型團隊。</p>
@@ -194,7 +194,7 @@ h1{margin:14px 0 8px;font-size:clamp(26px,5.4vw,42px);font-weight:900;letter-spa
       </a>
 
       <a class="card" href="online-mmo.html">
-        <img src="shots/online-mmo.jpg" alt="OnLine 多人連線 RPG 畫面" loading="lazy">
+        <img src="shots/online-mmo.jpg" alt="OnLine 多人連線 RPG 畫面" loading="eager" decoding="async">
         <div class="cbody">
           <h3>🎲 OnLine <span class="ext">本 repo</span></h3>
           <p>多人連線 MMO 風格 RPG：8 職業輪盤、元素技能、實時頻道大廳與邀請碼，房主可開全螢幕 16:9 開戰。</p>
@@ -202,7 +202,7 @@ h1{margin:14px 0 8px;font-size:clamp(26px,5.4vw,42px);font-weight:900;letter-spa
         </div>
       </a>
       <a class="card" href="https://abyss-loot-game.abyss-loot.workers.dev/">
-        <img src="shots/abyss-loot-game.jpg" alt="深淵獵寶者 線上刷寶 RPG 畫面" loading="lazy">
+        <img src="shots/abyss-loot-game.jpg" alt="深淵獵寶者 線上刷寶 RPG 畫面" loading="eager" decoding="async">
         <div class="cbody">
           <h3>🐴 深淵獵寶者 <span class="ext">線上服務</span></h3>
           <p>線上多人刷寶 RPG：四名角色（精靈弓手・銀髮騎士・星辰法師・紫髮劍姬），四關依序 35／40／45／50 波。自動攻擊、雙技能、轉生技解鎖、鍛造／背包／神侍四條養成線，雲端存檔並有戰力排行榜。</p>
@@ -211,7 +211,7 @@ h1{margin:14px 0 8px;font-size:clamp(26px,5.4vw,42px);font-weight:900;letter-spa
       </a>
 
       <a class="card" href="abandoned-industrial-park.html">
-        <img src="shots/industrial-park.jpg" alt="廢棄工業園區 3D 畫面" loading="lazy">
+        <img src="shots/industrial-park.jpg" alt="廢棄工業園區 3D 畫面" loading="eager" decoding="async">
         <div class="cbody">
           <h3>🏭 廢棄工業園區 3D <span class="ext">本 repo</span></h3>
           <p>波次制第一人稱射擊：進入黃昏封鎖區的主廠房，利用集裝箱與水泥掩體清除一波波武裝敵人。生命／護甲／三種武器，紅白油桶可引爆；手機搖桿與鍵鼠雙操作。</p>
@@ -220,7 +220,7 @@ h1{margin:14px 0 8px;font-size:clamp(26px,5.4vw,42px);font-weight:900;letter-spa
       </a>
 
       <a class="card" href="kangkang-luwei-order.html">
-        <img src="shots/kangkang-luwei.jpg" alt="康康滷肉飯 點餐畫面" loading="lazy">
+        <img src="shots/kangkang-luwei.jpg" alt="康康滷肉飯 點餐畫面" loading="eager" decoding="async">
         <div class="cbody">
           <h3>🍚 康康滷肉飯 · 掃碼點餐 <span class="ext">本 repo</span></h3>
           <p>手機掃碼點餐系統：超值套餐／主食類／煎點小點／湯品類四大分類，套餐 A–D 與單品價目、購物車與廚房接單。測試版訂單只存在本機瀏覽器。</p>
@@ -229,7 +229,7 @@ h1{margin:14px 0 8px;font-size:clamp(26px,5.4vw,42px);font-weight:900;letter-spa
       </a>
 
       <a class="card" href="glb-studio-v2.html">
-        <img src="shots/glb-studio-v2.jpg" alt="3D模型工坊 v2 網路版 畫面" loading="lazy">
+        <img src="shots/glb-studio-v2.jpg" alt="3D模型工坊 v2 網路版 畫面" loading="eager" decoding="async">
         <div class="cbody">
           <h3>🧍 3D模型工坊 v2 <span class="ext">本 repo</span></h3>
           <p>真實 3D 模型素材庫：<b>5,050 個真實 GLB<b>（Kenney CC0 遊戲資產庫／mint.gg／3dassets.dev／Khronos 官方／Babylon.js Mixamo／three.js 官方／Quaternius 角色動畫包／kayquer 巴西野生動物庫），<b>八類分類</b>——人物 775、怪物 1,163、BOSS 388、座騎 623、武器 377、裝備 708、環境 900、特效 116，每類皆達 100 個以上。岩石、樹木、植物、圍籬已獨立歸入「環境」，不再混進怪物欄；「武器」與「特效」兩類為刀劍槍械與火焰、閃電、衝擊波等技能視覺。「🦴 有骨架」795 個（人物 155、怪物 543、BOSS 67、座騎 2、武器 27、特效 1）——逐一掃描 6,891 個候選 GLB 的 skin、joint 與 animation clip 篩出，暴龍 29 根骨骼 6 組動畫、狼 51 根骨骼 12 組動畫、海豚游泳、Quaternius 恐龍／魚類／動物包與巴西野生動物库的呼吸形變動畫；「📦 3D 素材」4,255 個為純靜態網格。每個素材都有真實 3D 預覽縮圖，支援跨分類搜尋與分頁瀏覽、自動正規化尺度、可顯示骨架、逐材質上色、匯出保留動畫的 .glb。另含 600 個 CC0 音效選單與圖片複刻取消按鈕。 </p>
@@ -238,7 +238,7 @@ h1{margin:14px 0 8px;font-size:clamp(26px,5.4vw,42px);font-weight:900;letter-spa
       </a>
 
       <a class="card" href="glb-studio-v2-offline.html">
-        <img src="shots/glb-studio-v2-offline.jpg" alt="3D模型工坊 v2 離線版 畫面" loading="lazy">
+        <img src="shots/glb-studio-v2-offline.jpg" alt="3D模型工坊 v2 離線版 畫面" loading="eager" decoding="async">
         <div class="cbody">
           <h3>📦 3D模型工坊 v2 · 離線版 <span class="ext">本 repo</span></h3>
           <p>零連線版本：23 款精選模型內嵌本檔（人形骨架、方塊騎士、方塊法師、HVGirl Mixamo 角色、暴龍 29 根骨骼、狼 51 根骨骼、海豚游泳、狐狸、火烈鳥、馬、冷藏車、岩石、樹幹、圍籬等），完全沒有網路也能直接載入與播放動畫；其餘 5,027 筆素材標示「需連線」。同樣支援八類分類、跨分類搜尋、骨架顯示、逐材質上色與 .glb 匯出。 </p>
@@ -247,7 +247,7 @@ h1{margin:14px 0 8px;font-size:clamp(26px,5.4vw,42px);font-weight:900;letter-spa
       </a>
 
       <a class="card" href="glb-studio.html">
-        <img src="shots/glb-studio.jpg" alt="3D模型工坊 畫面" loading="lazy">
+        <img src="shots/glb-studio.jpg" alt="3D模型工坊 畫面" loading="eager" decoding="async">
         <div class="cbody">
           <h3>🧍 3D模型工坊 <span class="ext">v1 舊版</span></h3>
           <p>3D 模型生成與著色工具：人物／怪物／BOSS／座騎／裝備／武器六大類隨機生成，尺寸與胖瘦自由調整並匯出 .glb；上傳一張圖片即可去背取輪廓、量測比例並逐格取色，生成正面輪廓與顏色對應原圖的立體模型。</p>
@@ -256,7 +256,7 @@ h1{margin:14px 0 8px;font-size:clamp(26px,5.4vw,42px);font-weight:900;letter-spa
       </a>
 
       <a class="card" href="shooter-game.html">
-        <img src="shots/shooter.jpg" alt="叢林槍戰突圍 畫面" loading="lazy">
+        <img src="shots/shooter.jpg" alt="叢林槍戰突圍 畫面" loading="eager" decoding="async">
         <div class="cbody">
           <h3>🌴 叢林槍戰突圍 <span class="ext">本 repo</span></h3>
           <p>2.5D 等距視角射擊：叢林戰場生存，一波波敵人壓境。</p>
@@ -265,7 +265,7 @@ h1{margin:14px 0 8px;font-size:clamp(26px,5.4vw,42px);font-weight:900;letter-spa
       </a>
 
       <a class="card" href="https://sukmff-oss.github.io/galaxy-game/">
-        <img src="shots/galaxy.jpg" alt="銀河街戰士 畫面" loading="lazy">
+        <img src="shots/galaxy.jpg" alt="銀河街戰士 畫面" loading="eager" decoding="async">
         <div class="cbody">
           <h3>🚀 銀河街戰士 <span class="ext">galaxy-game</span></h3>
           <p>銀河系的街機式射擊：穿梭星際戰線，回歸街機手感。</p>
@@ -274,7 +274,7 @@ h1{margin:14px 0 8px;font-size:clamp(26px,5.4vw,42px);font-weight:900;letter-spa
       </a>
 
       <a class="card" href="https://sukmff-oss.github.io/galaxy-game/metro-runner.html">
-        <img src="shots/balloon-clown.jpg" alt="氣球小丑 FPS 畫面" loading="lazy">
+        <img src="shots/balloon-clown.jpg" alt="氣球小丑 FPS 畫面" loading="eager" decoding="async">
         <div class="cbody">
           <h3>🎈 氣球小丑 FPS <span class="ext">galaxy-game</span></h3>
           <p>地鐵月台跑酷射擊：氣球小丑主題的第一人稱射擊挑戰。</p>
@@ -283,7 +283,7 @@ h1{margin:14px 0 8px;font-size:clamp(26px,5.4vw,42px);font-weight:900;letter-spa
       </a>
 
       <a class="card" href="https://github.com/sukmff-oss/dust2-game">
-        <img src="shots/street-fight.jpg" alt="CS 經典設計 畫面" loading="lazy">
+        <img src="shots/street-fight.jpg" alt="CS 經典設計 畫面" loading="eager" decoding="async">
         <div class="cbody">
           <h3>🗺️ CS 經典設計 <span class="ext">dust2-game</span></h3>
           <p>反傳奇 Dust2 的完整設計文件（GDD）＋原始碼，含地圖、武器、平衡數值。</p>
@@ -292,7 +292,7 @@ h1{margin:14px 0 8px;font-size:clamp(26px,5.4vw,42px);font-weight:900;letter-spa
       </a>
 
       <a class="card" href="https://sukmff-oss.github.io/GYC-warehouse/">
-        <img src="shots/chick-run.jpg" alt="國研化工 早報 畫面" loading="lazy">
+        <img src="shots/chick-run.jpg" alt="國研化工 早報 畫面" loading="eager" decoding="async">
         <div class="cbody">
           <h3>📦 國研化工 AI 早報 <span class="ext">GYC-warehouse</span></h3>
           <p>每日自動生成：台股行情、天氣、加密貨幣、AI 研究與研發中心作品集。</p>
