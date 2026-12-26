@@ -177,10 +177,13 @@
 
   /* ══ 攻擊演出：隨機技能音效 / 隨機華麗特效（畫面底部 HUD，1×1 垂直排列） ══ */
   .fx-row {
-    position: absolute; left: 0; right: 0; bottom: 0; z-index: 8;
+    /* 一般流（不是 absolute）—— absolute 會蓋住底部的資訊列，
+       讓「模型大小／動畫播放／材質數／清單位置」整列看不到 */
+    position: static; margin: 0 12px 10px; z-index: 8;
     display: grid; grid-template-columns: 1fr; grid-auto-rows: 1fr; gap: 8px;
     padding: 10px 12px 11px;
-    background: linear-gradient(to top, rgba(4,6,14,.92) 55%, rgba(4,6,14,0));
+    background: rgba(4,6,14,.5);
+    border: 1px solid var(--line); border-radius: 12px;
     pointer-events: none;
   }
   .fx-box {
@@ -627,7 +630,7 @@
 
   /* ══ 一條龍服務：隨機配套生成 + 單獨修改 + 一鍵打包 ══ */
   .bundle-row {
-    position: absolute; left: 12px; right: 12px; bottom: 176px;
+    position: static; margin: 0 12px 12px;
     display: flex; flex-direction: column; gap: 7px;
     padding: 9px 10px 10px; border-radius: 14px;
     background: linear-gradient(135deg, rgba(30,22,58,.94), rgba(16,20,44,.94));
@@ -671,15 +674,15 @@
   @media (max-width: 900px) and (orientation: landscape) {
     /* 手機橫向只有 390px 高 → 一條龍欄必須壓成一列 4 欄，否則會溢出視窗 */
     .bundle-row {
-      position: static; margin: 0 8px 6px; padding: 5px 6px 6px; gap: 5px;
-      border-radius: 11px;
+      position: static; margin: 0 8px 6px; padding: 4px 6px 5px; gap: 4px;
+      border-radius: 10px;
     }
-    .bundle-head { gap: 5px; flex-wrap: nowrap; }
-    .bundle-btn { padding: 4px 8px; font-size: 10px; gap: 4px; }
+    .bundle-head { gap: 4px; flex-wrap: nowrap; }
+    .bundle-btn { padding: 3px 7px; font-size: 9.5px; gap: 3px; }
     .bundle-note { display: none; }
     .bundle-items { grid-template-columns: repeat(4, 1fr); gap: 4px; }
-    .bi { padding: 3px 4px; gap: 2px; border-radius: 8px; }
-    .bi-nav { width: 17px; height: 24px; font-size: 13px; border-radius: 6px; }
+    .bi { padding: 2px 4px; gap: 2px; border-radius: 7px; }
+    .bi-nav { width: 16px; height: 22px; font-size: 12px; border-radius: 6px; }
     .bi-txt b { font-size: 8px; }
     .bi-txt i { font-size: 9px; }
   }
@@ -701,9 +704,12 @@
     .info-cell b { font-size: 11px; }
     /* 來源說明在手機上不重要 → 隱藏，把空間留給 3D 畫面 */
     .model-note { display: none; }
-    /* 3D 視窗的左右箭頭：釘在 canvas 中央（canvas 固定 96px 高），
-       否則 stage 變高後箭頭會被算到中段 → 疊到一條龍欄上 */
-    .stage > .nav-arrow { top: 48px; transform: translateY(-50%); }
+    /* 3D 視窗的左右箭頭：釘在 canvas 下緣（canvas 固定 96px 高）。
+       放正中央會壓住左上角的模型名稱標籤 → 往下挪到下緣。 */
+    .stage > .nav-arrow {
+      top: 54px; transform: none; width: 28px; height: 40px; font-size: 22px;
+      border-radius: 10px;
+    }
     /* 底部兩個攻擊框改回左右並排 → 省下垂直空間；底色更透、不擋住模型 */
     .fx-row {
       grid-template-columns: 1fr 1fr; gap: 6px; padding: 5px 7px 6px;
@@ -765,6 +771,39 @@
       <button type="button" class="nav-arrow nav-next" id="btnNextModel"
               aria-label="下一個模型" title="下一個模型（→ 鍵）">›</button>
 
+      <div class="stage-top">
+        <div class="model-id">
+          <div class="mi-kind" id="modelKind">—</div>
+          <div class="mi-name" id="modelName">載入中…</div>
+        </div>
+        <div class="stage-btns">
+          <button type="button" class="chip" id="btnSkeleton" aria-label="顯示骨骼">🦴 骨架</button>
+          <button type="button" class="chip on" id="btnRotate" aria-label="自動旋轉">🔄 旋轉</button>
+        </div>
+      </div>
+
+      <div id="actionTag">拖曳旋轉 · 滾輪縮放 · 空白鍵切換旋轉</div>
+
+      <div class="empty-state" id="emptyState">
+        <div>
+          <div class="es-icon">📦</div>
+          從右側素材庫挑選一個真實模型
+        </div>
+      </div>
+
+      <div class="busy-ov" id="busy">
+        <div class="spinner"></div>
+        <div class="lbl" id="loadLabel">處理中…</div>
+        <div class="load-track"><i id="loadBar"></i></div>
+      </div>
+
+      <div class="info-row">
+        <div class="info-cell"><span>模型大小</span><b id="modelSize">—</b></div>
+        <div class="info-cell"><span>動畫播放</span><b id="playState">—</b></div>
+        <div class="info-cell"><span>材質數</span><b id="matCount">0</b></div>
+        <div class="nav-count" id="navCount" title="目前模型在清單中的位置"></div>
+      </div>
+      <div class="model-note" id="modelNote">—</div>
       <!-- 攻擊演出：隨機技能音效 + 隨機華麗特效（1×1 垂直排列，各自左右箭頭切換） -->
       <div class="fx-row">
         <div class="fx-box fx-sfx">
@@ -824,39 +863,6 @@
         </div>
       </div>
 
-      <div class="stage-top">
-        <div class="model-id">
-          <div class="mi-kind" id="modelKind">—</div>
-          <div class="mi-name" id="modelName">載入中…</div>
-        </div>
-        <div class="stage-btns">
-          <button type="button" class="chip" id="btnSkeleton" aria-label="顯示骨骼">🦴 骨架</button>
-          <button type="button" class="chip on" id="btnRotate" aria-label="自動旋轉">🔄 旋轉</button>
-        </div>
-      </div>
-
-      <div id="actionTag">拖曳旋轉 · 滾輪縮放 · 空白鍵切換旋轉</div>
-
-      <div class="empty-state" id="emptyState">
-        <div>
-          <div class="es-icon">📦</div>
-          從右側素材庫挑選一個真實模型
-        </div>
-      </div>
-
-      <div class="busy-ov" id="busy">
-        <div class="spinner"></div>
-        <div class="lbl" id="loadLabel">處理中…</div>
-        <div class="load-track"><i id="loadBar"></i></div>
-      </div>
-
-      <div class="info-row">
-        <div class="info-cell"><span>模型大小</span><b id="modelSize">—</b></div>
-        <div class="info-cell"><span>動畫播放</span><b id="playState">—</b></div>
-        <div class="info-cell"><span>材質數</span><b id="matCount">0</b></div>
-        <div class="nav-count" id="navCount" title="目前模型在清單中的位置"></div>
-      </div>
-      <div class="model-note" id="modelNote">—</div>
     </section>
 
     <!-- ══ 右欄控制台 ══ -->
