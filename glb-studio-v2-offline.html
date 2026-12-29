@@ -456,7 +456,7 @@
   .stage-side {
     position: sticky; top: 12px; max-height: calc(100vh - 24px); overflow-y: auto;
     align-self: start;
-    display: flex; flex-direction: column; gap: 8px;
+    display: flex; flex-direction: column; gap: 6px;
     padding: 12px;
     border-radius: 18px;
     border: 1px solid var(--line);
@@ -470,7 +470,7 @@
   }
   /* 導覽列整欄免內部捲動 → 標題與子分類晶片採緊湊間距 */
   .stage-side .side-title { margin-top: 0; }
-  .stage-side .sub-tabs { margin: -2px 0 3px; padding: 3px 4px; gap: 3px; }
+  .stage-side .sub-tabs { margin: -2px 0 2px; padding: 2px 4px; gap: 3px; }
   .stage-side .sub-tab { padding: 3px 7px; font-size: 10.5px; gap: 4px; }
   .stage-side .sub-tab .st-icon { font-size: 12px; }
   .stage-side .sub-tab .kcount { font-size: 9.5px; }
@@ -478,14 +478,14 @@
   /* 導覽列（最右欄，約 300–340px）：維持 5 欄 → 15 個各 3 列，整欄免捲動；字級放大提升可讀 */
   .stage-side .wh-tabs { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; margin: 0 0 8px; }
   .stage-side .kind-tabs { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; margin: 0 0 6px; }
-  .stage-side .wh-tab { padding: 6px 3px 6px; gap: 2px; }
-  .stage-side .wh-tab .wt-icon { font-size: 14px; }
+  .stage-side .wh-tab { padding: 5px 3px 5px; gap: 1px; }
+  .stage-side .wh-tab .wt-icon { font-size: 13.5px; }
   .stage-side .wh-tab .wt-label { font-size: 9.5px; }
   .stage-side .wh-tab .wt-n { font-size: 8.5px; }
-  .stage-side .wh-tab .wt-thumb { width: 22px; height: 22px; margin-top: 1px; }
+  .stage-side .wh-tab .wt-thumb { width: 19px; height: 19px; margin-top: 1px; }
   .stage-side .wh-tab .wt-n { position: absolute; top: 3px; right: 3px; font-size: 8px; }
-  .stage-side .kind-tab { padding: 6px 3px 6px; gap: 2px; }
-  .stage-side .kind-tab .kt-icon { font-size: 16px; }
+  .stage-side .kind-tab { padding: 5px 3px 5px; gap: 1px; }
+  .stage-side .kind-tab .kt-icon { font-size: 15px; }
   .stage-side .kind-tab .kt-label { font-size: 11px; }
   .stage-side .kind-tab .kcount { font-size: 9.5px; }
 
