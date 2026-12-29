@@ -66,14 +66,34 @@
   .pill b { color: var(--gold2); font-variant-numeric: tabular-nums; }
   .pill.live b { color: var(--ok); }
 
-  .layout { display: grid; grid-template-columns: minmax(0, 1fr) 400px; gap: var(--gap); align-items: start; }
-  @media (max-width: 1100px) { .layout { grid-template-columns: minmax(0, 1fr); } }
+  /* 寬螢幕：預覽｜素材庫清單｜導覽列（三欄）—— 清單直接落在預覽圖右邊 */
+  .layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(340px, min(30vw, 460px)) minmax(280px, min(22vw, 340px));
+    grid-template-areas: "stage lib nav";
+    gap: var(--gap); align-items: start;
+  }
+  .layout > .stage { grid-area: stage; }
+  .layout > .lib-rail { grid-area: lib; }
+  .layout > .stage-side { grid-area: nav; }
+  /* 窄視窗：單欄堆疊（預覽 → 素材庫清單 → 導覽列） */
+  @media (max-width: 1100px) {
+    .layout { grid-template-columns: minmax(0, 1fr); grid-template-areas: "stage" "lib" "nav"; }
+  }
+  /* 手機橫向（≤900px 橫向）：兩欄 預覽｜素材庫清單，導覽列整列置下 */
+  @media (max-width: 900px) and (orientation: landscape) {
+    .layout {
+      grid-template-columns: minmax(0, 1fr) minmax(300px, 42vw);
+      grid-template-areas: "stage lib" "nav nav";
+    }
+    .layout > .stage-side { position: relative; top: 0; max-height: none; overflow: visible; }
+  }
 
   /* 手機橫向（例如 iPhone 844×390）：寬度夠但高度很矮，
      維持左右並排 —— 上下堆疊會讓 3D 視窗吃掉整個畫面高度，
      控制台要捲動才能用。改為 52% / 48% 兩欄。 */
   @media (max-width: 900px) and (orientation: landscape) {
-    .layout { grid-template-columns: 52fr 48fr; gap: 10px; }
+    .layout { grid-template-columns: 52fr 48fr; grid-template-areas: "stage lib" "nav nav"; gap: 10px; }
     .stage { position: relative; top: 0; border-radius: 16px; height: auto; max-height: none; }
     .stage-side { position: relative; top: 0; }
     /* 手機橫向視窗很矮 → 4:3 會超出 → 改由 max-height 壓住，寬度自動縮 */
@@ -301,7 +321,6 @@
     background: var(--panel); border: 1px solid var(--line);
     border-radius: var(--r); padding: 13px;
   }
-  .card.gold { border-color: rgba(255,201,60,.34); background: rgba(255,201,60,.045); }
   .card.pink { border-color: rgba(255,126,182,.32); background: rgba(255,126,182,.04); }
   .card h3 {
     margin: 0 0 9px; font-size: 14px; font-weight: 900; color: var(--gold2);
@@ -463,19 +482,47 @@
   .stage-side .kind-tab .kt-icon { font-size: 15px; }
   .stage-side .kind-tab .kt-label { font-size: 10px; }
   .stage-side .kind-tab .kcount { font-size: 9px; }
-  .stage-side .side-hint {
+
+  /* ══ 素材庫清單欄（預覽圖右邊）════════ */
+  .lib-rail {
+    position: sticky; top: 12px; max-height: calc(100vh - 24px); overflow-y: auto;
+    align-self: start; display: flex; flex-direction: column; gap: 8px;
+    padding: 12px; border-radius: 18px; border: 1px solid var(--line);
+    background:
+      radial-gradient(ellipse 70% 52% at 50% 0%, rgba(255,201,60,.10), transparent 68%),
+      linear-gradient(180deg, #1a1338 0%, #0b0817 100%);
+    box-shadow: 0 16px 44px rgba(0,0,0,.40);
+  }
+  .lib-rail .lib-panel { display: flex; flex-direction: column; gap: 7px; }
+  .lib-rail .lib-head { display: flex; flex-direction: column; gap: 2px; }
+  .lib-rail .lib-head-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  /* 計數徽章移到標題列 → 不再壓住卡片名稱 */
+  .lib-rail .nav-count-inline { position: static; transform: none; left: auto; right: auto; top: auto; bottom: auto; }
+  .lib-rail .lib-sub { font-size: 10.5px; line-height: 1.45; color: var(--dim2); }
+  .lib-rail .lib-panel .fav-bar { margin: 0; }
+  .lib-rail .side-hint {
     font-size: 10.5px; line-height: 1.5; color: var(--dim2);
     border-top: 1px dashed var(--line); padding-top: 9px;
   }
+  /* 左右翻頁箭頭壓在清單兩側 → 讓出留白，避免蓋住卡片縮圖 */
+  .lib-rail .cat-wrap .catalog { padding-left: 34px; padding-right: 34px; }
+  /* 清單內卡片縮圖略縮小 → 窄欄也能看完整名稱 */
+  .lib-rail .mc-thumb { width: 78px; height: 78px; }
+  .lib-rail .mc-fallback { font-size: 28px; }
+  .lib-rail .model-card { gap: 9px; padding: 8px; }
+  .lib-rail .mc-name { font-size: 13px; white-space: normal; overflow: visible; text-overflow: clip; line-height: 1.3; }
+  .lib-rail .mc-meta { font-size: 10.5px; }
 
   /* 單欄版面（≤1100px 且非 900px 橫向）：右欄落到 3D 舞台下方 →
      取消高度上限，改成自然高度跟著頁面捲動（避免右欄自己再捲一次）。
      這條必須寫在 .stage-side 基準規則之後，否則會被蓋掉。 */
   @media (max-width: 1100px) and (orientation: portrait) {
     .stage-side { position: relative; top: 0; max-height: none; overflow: visible; }
+    .lib-rail { position: relative; top: 0; max-height: none; overflow: visible; }
   }
   @media (min-width: 901px) and (max-width: 1100px) {
     .stage-side { position: relative; top: 0; max-height: none; overflow: visible; }
+    .lib-rail { position: relative; top: 0; max-height: none; overflow: visible; }
   }
   /* 該區域內沒素材的分類 → 淡化 */
   .kind-tab.empty { opacity: .32; cursor: default; }
@@ -1295,7 +1342,46 @@
       <div class="model-note" id="modelNote">—</div>
     </section>
 
-    <!-- ══ 右欄：骨架類型切換（真實骨架 / 程序化骨架）════════ -->
+    <!-- ══ 右欄：素材庫模型清單（預覽圖右邊）════════ -->
+    <aside class="lib-rail" id="libRail">
+      <!-- ══ 素材庫模型清單：預覽圖右邊，獨立一欄 ══ -->
+      <div class="lib-panel">
+        <div class="lib-head">
+          <div class="lib-head-row">
+            <div class="side-title">📚 真實模型素材庫</div>
+            <div class="nav-count-inline" id="catNavCount"></div>
+          </div>
+          <div class="lib-sub" id="catTotal">Kenney / Khronos / mint.gg / 3dassets</div>
+        </div>
+        <div class="fav-bar" id="favBar" hidden>
+          <span class="fav-bar-txt">⭐ 我的最愛 <b id="favCount">0</b> 個模組</span>
+          <button type="button" class="big grad" id="btnFavZip">⬇️ 打包下載全部（ZIP）</button>
+          <button type="button" class="big ghost" id="btnFavClear">🗑️ 清空最愛</button>
+          <span class="fav-bar-txt" style="font-weight:400;color:var(--dim)">收藏的模型會一直留在這裡，隨時載入或下載</span>
+        </div>
+        <div class="cat-search">
+          <input type="search" id="catSearch" placeholder="🔍 搜尋模型名稱、材質、動畫…" aria-label="搜尋素材庫">
+          <button type="button" class="chip" id="btnClearSearch" hidden>清除</button>
+        </div>
+        <div class="cat-wrap">
+          <div class="catalog" id="catalog"></div>
+          <button type="button" class="nav-arrow nav-prev" id="btnCatPrev"
+                  aria-label="清單上一個模型" title="清單上一個模型">‹</button>
+          <button type="button" class="nav-arrow nav-next" id="btnCatNext"
+                  aria-label="清單下一個模型" title="清單下一個模型">›</button>
+        </div>
+        <div class="cat-more" id="catMore" hidden></div>
+        <div class="row" style="margin-top:9px">
+          <button type="button" class="big grad" id="btnRandom">🎲 隨機（此類）</button>
+          <button type="button" class="big ghost" id="btnRandomAll">🌐 全部隨機</button>
+        </div>
+        <p class="hint" id="catalogHint">拖曳 .glb 檔到左側 3D 視窗即可載入本機模型。素材從 GitHub 原始檔即時下載，首次載入需數秒。</p>
+      </div>
+
+      <div class="side-hint">💡 模型清單在預覽圖右邊；點卡片即可載入左側 3D 預覽</div>
+    </aside><!-- /libRail -->
+
+    <!-- ══ 導覽列：骨架類型切換（真實骨架 / 程序化骨架）════════ -->
     <aside class="stage-side" id="stageSide">
       <div class="side-title">🦴 骨架區域</div>
       <div class="zone-tabs" id="zoneTabs"></div>
@@ -1307,7 +1393,6 @@
       <div class="kind-tabs" id="kindTabs"></div>
       <div class="sub-tabs" id="subTabs" hidden></div>
 
-      <div class="side-hint">💡 模型清單在下方「真實模型素材庫」</div>
     </aside>
   </div>
 
@@ -1465,35 +1550,6 @@
 
   <!-- ══ 控制台：素材庫 / 音效 / 特效 ══ -->
   <aside id="controls">
-
-    <!-- 素材庫 -->
-    <div class="card gold">
-      <h3>📚 真實模型素材庫 <span class="sub" id="catTotal">Kenney / Khronos / mint.gg / 3dassets</span></h3>
-      <div class="fav-bar" id="favBar" hidden>
-        <span class="fav-bar-txt">⭐ 我的最愛 <b id="favCount">0</b> 個模組</span>
-        <button type="button" class="big grad" id="btnFavZip">⬇️ 打包下載全部（ZIP）</button>
-        <button type="button" class="big ghost" id="btnFavClear">🗑️ 清空最愛</button>
-        <span class="fav-bar-txt" style="font-weight:400;color:var(--dim)">收藏的模型會一直留在這裡，隨時載入或下載</span>
-      </div>
-      <div class="cat-search">
-        <input type="search" id="catSearch" placeholder="🔍 搜尋模型名稱、材質、動畫…" aria-label="搜尋素材庫">
-        <button type="button" class="chip" id="btnClearSearch" hidden>清除</button>
-      </div>
-      <div class="cat-wrap">
-        <div class="catalog" id="catalog"></div>
-        <button type="button" class="nav-arrow nav-prev" id="btnCatPrev"
-                aria-label="清單上一個模型" title="清單上一個模型">‹</button>
-        <button type="button" class="nav-arrow nav-next" id="btnCatNext"
-                aria-label="清單下一個模型" title="清單下一個模型">›</button>
-        <div class="nav-count-inline" id="catNavCount"></div>
-      </div>
-      <div class="cat-more" id="catMore" hidden></div>
-      <div class="row" style="margin-top:9px">
-        <button type="button" class="big grad" id="btnRandom">🎲 隨機（此類）</button>
-        <button type="button" class="big ghost" id="btnRandomAll">🌐 全部隨機</button>
-      </div>
-      <p class="hint" id="catalogHint">拖曳 .glb 檔到左側 3D 視窗即可載入本機模型。素材從 GitHub 原始檔即時下載，首次載入需數秒。</p>
-    </div>
 
     <!-- 音效選單 -->
     <div class="card">
