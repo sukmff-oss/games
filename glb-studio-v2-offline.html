@@ -75,6 +75,7 @@
   @media (max-width: 900px) and (orientation: landscape) {
     .layout { grid-template-columns: 52fr 48fr; gap: 10px; }
     .stage { position: relative; top: 0; border-radius: 16px; height: auto; max-height: none; }
+    .stage-side { position: relative; top: 0; }
     /* 手機橫向視窗很矮 → 4:3 會超出 → 改由 max-height 壓住，寬度自動縮 */
     .gl-wrap { aspect-ratio: 4 / 3; width: 100%; }
 
@@ -431,6 +432,24 @@
     font-variant-numeric: tabular-nums; opacity: .85;
   }
   .zone-tab.on .kcount { opacity: 1; color: var(--gold2); }
+
+  /* ══ 右欄：骨架區域切換（放在預覽圖右邊的空白欄）════════ */
+  .stage-side {
+    position: sticky; top: 12px;
+    align-self: start;
+    display: flex; flex-direction: column; gap: 8px;
+    padding: 12px;
+    border-radius: 18px;
+    border: 1px solid var(--line);
+    background:
+      radial-gradient(ellipse 70% 52% at 50% 0%, rgba(255,201,60,.10), transparent 68%),
+      linear-gradient(180deg, #1a1338 0%, #0b0817 100%);
+    box-shadow: 0 16px 44px rgba(0,0,0,.40);
+  }
+  .stage-side .side-title {
+    font-size: 12px; font-weight: 800; letter-spacing: .04em; color: var(--gold2);
+  }
+  .stage-side .zone-tabs { grid-template-columns: 1fr; margin-bottom: 0; }
   /* 該區域內沒素材的分類 → 淡化 */
   .kind-tab.empty { opacity: .32; cursor: default; }
   .kind-tab.empty:hover { transform: none; }
@@ -1247,291 +1266,295 @@
         </div>
       </div>
       <div class="model-note" id="modelNote">—</div>
-      <!-- 攻擊演出：隨機技能音效 + 隨機華麗特效（1×1 垂直排列，各自左右箭頭切換） -->
-            </div>
-
-      <!-- 一條龍服務：隨機生成配套（人物＋骨骼＋動作＋特效＋音效）＋ 一鍵打包下載 -->
-      <div class="bundle-row" id="bundleRow">
-        <div class="bundle-head">
-          <button type="button" class="bundle-btn" id="btnBundleGen">🎲 一條龍生成配套</button>
-          <button type="button" class="bundle-btn preview" id="btnBundlePreview" disabled>▶ 預覽整套</button>
-          <button type="button" class="bundle-btn pack" id="btnBundlePack" disabled>📦 一鍵打包下載</button>
-          <span class="bundle-note" id="bundleNote">尚未生成 — 按「一條龍生成」隨機配好人物＋骨骼＋攻擊動作＋技能特效＋攻擊音效</span>
-        </div>
-        <div class="bundle-items">
-          <div class="bi">
-            <button type="button" class="bi-nav" id="btnBmModelPrev" aria-label="上一個人物">‹</button>
-            <span class="bi-txt"><b>🧍 人物</b><i id="bundleModelLabel">—</i></span>
-            <button type="button" class="bi-nav" id="btnBmModelNext" aria-label="下一個人物">›</button>
-          </div>
-          <div class="bi">
-            <button type="button" class="bi-nav" id="btnBmClipPrev" aria-label="上一個動作">‹</button>
-            <span class="bi-txt"><b>🎬 骨骼動作</b><i id="bundleClipLabel">—</i></span>
-            <button type="button" class="bi-nav" id="btnBmClipNext" aria-label="下一個動作">›</button>
-          </div>
-          <div class="bi">
-            <button type="button" class="bi-nav" id="btnBmFxPrev" aria-label="上一個特效">‹</button>
-            <span class="bi-txt"><b>✨ 技能特效</b><i id="bundleFxLabel">—</i></span>
-            <button type="button" class="bi-nav" id="btnBmFxNext" aria-label="下一個特效">›</button>
-          </div>
-          <div class="bi">
-            <button type="button" class="bi-nav" id="btnBmSfxPrev" aria-label="上一個音效">‹</button>
-            <span class="bi-txt"><b>🎵 攻擊音效</b><i id="bundleSfxLabel">—</i></span>
-            <button type="button" class="bi-nav" id="btnBmSfxNext" aria-label="下一個音效">›</button>
-          </div>
-        </div>
-      </div>
-
-      <!-- 🗺️ 提示詞建模地圖 -->
-      <div class="card" id="mapCard">
-        <h3>🗺️ 提示詞建模地圖 <span class="sub">3D 立體 / 2.5D 俯視</span></h3>
-        <textarea id="mapPrompt" placeholder="輸入提示詞，例如：黑暗地牢、有火把的走廊、城堡大廳、巨大森林迷宮…（留空＝隨機）"></textarea>
-        <div class="map-quick" id="mapQuick">
-          <button type="button" data-mp="黑暗地牢 有火把">黑暗地牢</button>
-          <button type="button" data-mp="城堡大廳 明亮">城堡大廳</button>
-          <button type="button" data-mp="巨大森林迷宮 密集">森林迷宮</button>
-          <button type="button" data-mp="洞窟礦坑 水晶">洞窟礦坑</button>
-          <button type="button" data-mp="太空站 科幻">太空站</button>
-          <button type="button" data-mp="神殿廢墟 古老">神殿廢墟</button>
-          <button type="button" data-mp="工廠 機械">工廠</button>
-          <button type="button" data-mp="沙漠綠洲 小">沙漠綠洲</button>
-          <button type="button" data-mp="雪原 極地">雪原</button>
-          <button type="button" data-mp="火山熔岩">火山熔岩</button>
-        </div>
-        <div class="map-ref-box" id="mapRefBox">
-          <div class="map-ref-row">
-            <div class="map-ref-thumb" id="mapRefThumb">🖼️</div>
-            <div class="map-ref-info">
-              <b>視覺參考圖（可拖曳上傳）</b>
-              <p id="mapRefInfo">上傳一張俯視地圖／場景參考圖 → 依它的灰階與配色重建 3D 立體地形或 2.5D 俯視地圖。</p>
-              <div class="map-ref-sw" id="mapRefSw"></div>
-            </div>
-          </div>
-          <div class="map-ref-btns">
-            <button type="button" class="map-ref-btn" id="btnMapRefPick">📸 上傳參考圖</button>
-            <button type="button" class="map-ref-btn p25" id="btnMapRef25d" disabled>🗺️ 參考圖 → 2.5D</button>
-            <button type="button" class="map-ref-btn" id="btnMapRef3d" disabled>🧊 參考圖 → 3D</button>
-            <button type="button" class="map-ref-btn ghost" id="btnMapRefClear" disabled>✕</button>
-          </div>
-          <input type="file" id="mapRefFile" class="hidden-file" accept="image/*" aria-label="上傳視覺參考圖">
-        </div>
-        <div class="map-mode-row">
-          <button type="button" class="map-mode-btn" id="btnMap3d">🧊 生成 3D 地圖</button>
-          <button type="button" class="map-mode-btn p25" id="btnMap25d">🗺️ 生成 2.5D 地圖</button>
-        </div>
-        <div class="map-mode-row">
-          <button type="button" class="map-mode-btn rnd" id="btnMapRandom">🎲 隨機建模地圖</button>
-          <button type="button" class="map-mode-btn" id="btnMapExport">⬇️ 匯出地圖 .glb</button>
-        </div>
-        <p class="hint" id="mapHint">輸入提示詞後按「3D」或「2.5D」生成；留空則隨機。每次生成的地圖房間佈局、道具位置都不一樣，可無限產出。</p>
-        <p class="hint">💡 提示詞會比對關鍵字選模板（森林／地牢／城堡／洞窟／沼澤／火山／太空／神殿／城鎮／島嶼／沙漠／雪原／工廠／草原），並依「大／小」「密集／稀疏」「黑暗／明亮」調整規模與氛圍。</p>
-      </div>
-
-<!-- 🏰 職業：專屬華麗特效 + 專屬音效 -->
-      <div class="prof-row" id="profRow">
-        <div class="prof-head">
-          <span class="prof-class">
-            <button type="button" class="nav-arrow nav-prev" id="btnProfPrev" aria-label="上一個職業" title="上一個職業">‹</button>
-            <b id="profClassLabel">—</b>
-            <button type="button" class="nav-arrow nav-next" id="btnProfNext" aria-label="下一個職業" title="下一個職業">›</button>
-          </span>
-          <button type="button" class="prof-btn" id="btnProfPlay">▶ 播放專屬演出</button>
-          <button type="button" class="prof-btn alt" id="btnProfRandomSfx">🎲 換專屬音效</button>
-          <span class="prof-note" id="profNote">選一個職業 → 自動套用專屬華麗特效與專屬音效</span>
-        </div>
-        <div class="prof-items">
-          <div class="wi">
-            <button type="button" class="wi-nav" id="btnProfFxPrev" aria-label="上一個專屬特效">‹</button>
-            <span class="wi-txt"><b>✨ 專屬華麗特效</b><i id="profFxLabel">—</i></span>
-            <button type="button" class="wi-nav" id="btnProfFxNext" aria-label="下一個專屬特效">›</button>
-          </div>
-          <div class="wi">
-            <span class="wi-txt"><b>🎵 專屬音效</b><i id="profSfxLabel">—</i></span>
-          </div>
-        </div>
-      </div>
-
-      <!-- 🐉 怪物／生物：專屬華麗外觀特效 + 專屬音效（素材目錄驅動） -->
-      <div class="prof-row" id="creatureRow">
-        <div class="prof-head">
-          <span class="prof-class">
-            <button type="button" class="nav-arrow nav-prev" id="btnCreaturePrev" aria-label="上一隻怪物／生物" title="上一隻怪物／生物">‹</button>
-            <b id="creatureNameLabel">—</b>
-            <button type="button" class="nav-arrow nav-next" id="btnCreatureNext" aria-label="下一隻怪物／生物" title="下一隻怪物／生物">›</button>
-          </span>
-          <button type="button" class="prof-btn" id="btnCreaturePlay">▶ 播放專屬演出</button>
-          <button type="button" class="prof-btn alt" id="btnCreatureRandomSfx">🎲 換專屬音效</button>
-          <button type="button" class="prof-btn alt" id="btnCreatureLoad">🧩 載入這隻怪物</button>
-          <span class="prof-note" id="creatureNote">選一隻怪物／生物 → 自動套用專屬華麗特效與專屬音效（走路／死亡／攻擊動作由素材自帶骨骼提供）</span>
-        </div>
-        <div class="prof-items">
-          <div class="wi">
-            <button type="button" class="wi-nav" id="btnCreatureFxPrev" aria-label="上一個專屬特效">‹</button>
-            <span class="wi-txt"><b>✨ 專屬華麗外觀</b><i id="creatureFxLabel">—</i></span>
-            <button type="button" class="wi-nav" id="btnCreatureFxNext" aria-label="下一個專屬特效">›</button>
-          </div>
-          <div class="wi">
-            <span class="wi-txt"><b>🎵 專屬音效</b><i id="creatureSfxLabel">—</i></span>
-          </div>
-        </div>
-      </div>
-
-      <!-- ⚔️ 武器流派：專屬外觀特效 + 專屬音效 -->
-      <div class="weapon-row" id="weaponRow">
-        <div class="weapon-head">
-          <span class="weapon-class">
-            <button type="button" class="nav-arrow nav-prev" id="btnWpnPrev" aria-label="上一個武器流派" title="上一個武器流派">‹</button>
-            <b id="weaponClassLabel">—</b>
-            <button type="button" class="nav-arrow nav-next" id="btnWpnNext" aria-label="下一個武器流派" title="下一個武器流派">›</button>
-          </span>
-          <button type="button" class="weapon-btn" id="btnWpnPlay">▶ 播放專屬演出</button>
-          <button type="button" class="weapon-btn alt" id="btnWpnRandomSfx">🎲 換專屬音效</button>
-          <span class="weapon-note" id="weaponNote">選一個武器流派 → 自動套用專屬外觀特效與專屬音效</span>
-        </div>
-        <div class="weapon-items">
-          <div class="wi">
-            <button type="button" class="wi-nav" id="btnWpnFxPrev" aria-label="上一個專屬特效">‹</button>
-            <span class="wi-txt"><b>⚔️ 專屬外觀特效</b><i id="weaponFxLabel">—</i></span>
-            <button type="button" class="wi-nav" id="btnWpnFxNext" aria-label="下一個專屬特效">›</button>
-          </div>
-          <div class="wi">
-            <span class="wi-txt"><b>🎵 專屬音效</b><i id="weaponSfxLabel">—</i></span>
-          </div>
-        </div>
-      </div>
-
     </section>
 
-    <!-- ══ 右欄控制台 ══ -->
-    <aside id="controls">
-
-      <!-- 素材庫 -->
-      <div class="card gold">
-        <h3>📚 真實模型素材庫 <span class="sub" id="catTotal">Kenney / Khronos / mint.gg / 3dassets</span></h3>
-        <div class="wh-tabs-head">🏠 <b>專屬倉庫</b><i>每個分類一個獨立倉庫 · 可互相搬移</i></div>
-        <div class="wh-tabs" id="whTabs"></div>
-        <div class="zone-tabs" id="zoneTabs"></div>
-        <div class="kind-tabs" id="kindTabs"></div>
-        <div class="sub-tabs" id="subTabs" hidden></div>
-        <div class="fav-bar" id="favBar" hidden>
-          <span class="fav-bar-txt">⭐ 我的最愛 <b id="favCount">0</b> 個模組</span>
-          <button type="button" class="big grad" id="btnFavZip">⬇️ 打包下載全部（ZIP）</button>
-          <button type="button" class="big ghost" id="btnFavClear">🗑️ 清空最愛</button>
-          <span class="fav-bar-txt" style="font-weight:400;color:var(--dim)">收藏的模型會一直留在這裡，隨時載入或下載</span>
-        </div>
-        <div class="cat-search">
-          <input type="search" id="catSearch" placeholder="🔍 搜尋模型名稱、材質、動畫…" aria-label="搜尋素材庫">
-          <button type="button" class="chip" id="btnClearSearch" hidden>清除</button>
-        </div>
-        <div class="cat-wrap">
-          <div class="catalog" id="catalog"></div>
-          <button type="button" class="nav-arrow nav-prev" id="btnCatPrev"
-                  aria-label="清單上一個模型" title="清單上一個模型">‹</button>
-          <button type="button" class="nav-arrow nav-next" id="btnCatNext"
-                  aria-label="清單下一個模型" title="清單下一個模型">›</button>
-          <div class="nav-count-inline" id="catNavCount"></div>
-        </div>
-        <div class="cat-more" id="catMore" hidden></div>
-        <div class="row" style="margin-top:9px">
-          <button type="button" class="big grad" id="btnRandom">🎲 隨機（此類）</button>
-          <button type="button" class="big ghost" id="btnRandomAll">🌐 全部隨機</button>
-        </div>
-        <p class="hint" id="catalogHint">拖曳 .glb 檔到左側 3D 視窗即可載入本機模型。素材從 GitHub 原始檔即時下載，首次載入需數秒。</p>
-      </div>
-
-      <!-- 音效選單 -->
-      <div class="card">
-        <h3>🔊 音效選單 <span class="sub" id="sfxTotal">CC0 音效庫</span></h3>
-        <div class="kind-tabs" id="sfxTabs"></div>
-        <div class="cat-search">
-          <input type="search" id="sfxSearch" placeholder="🔍 搜尋音效名稱…" aria-label="搜尋音效">
-          <button type="button" class="chip" id="btnSfxClear" hidden>清除</button>
-        </div>
-        <div class="sfx-wrap">
-          <div class="sfx-list" id="sfxList"></div>
-          <button type="button" class="nav-arrow nav-prev" id="btnSfxPrev"
-                  aria-label="上一個音效" title="上一個音效">‹</button>
-          <button type="button" class="nav-arrow nav-next" id="btnSfxNext"
-                  aria-label="下一個音效" title="下一個音效">›</button>
-          <div class="nav-count-inline" id="sfxNavCount"></div>
-        </div>
-        <div class="row" style="margin-top:9px">
-          <button type="button" class="big grad" id="btnSfxStop">⏹ 停止播放</button>
-          <button type="button" class="big ghost" id="btnSfxRandom">🎲 隨機（此類）</button>
-        </div>
-        <p class="hint">音效來自 freesound.org 與 CC0 開源素材庫，點擊即可試播。背景音樂可重複播放。</p>
-      </div>
-
-      <!-- 骨架 / 動畫 -->
-      <div class="card">
-        <h3>🎬 骨架與動作</h3>
-        <div class="field">
-          <label for="animSelect">動畫</label>
-          <select id="animSelect"><option>載入模型後顯示</option></select>
-        </div>
-        <div class="slider">
-          <span style="width:44px;flex-shrink:0;color:var(--dim)">速度</span>
-          <input type="range" id="speed" min="0.1" max="2.5" step="0.05" value="1" aria-label="播放速度">
-          <span class="sv" id="speedVal">×1.00</span>
-        </div>
-        <p class="hint">空白鍵切換自動旋轉，<b>S</b> 鍵切換骨架顯示。X Bot、Robot、Fox 等模型附帶真實骨骼動畫。</p>
-      </div>
-
-      <!-- 上色 -->
-      <div class="card pink">
-        <h3>🎨 上色與材質</h3>
-        <div class="field">
-          <label for="matSelect">材質</label>
-          <select id="matSelect"><option value="all">全部材質</option></select>
-        </div>
-        <div class="tint-row">
-          <input type="color" id="tintColor" value="#ffc93c" aria-label="材質顏色">
-          <span class="hex" id="tintHex">#FFC93C</span>
-          <button type="button" class="mini ghost" id="btnResetTint" style="margin-left:auto">還原</button>
-        </div>
-        <p class="hint">上色只改材質底色並保留原始貼圖，可逐一調整不同部件。</p>
-      </div>
-
-      <!-- 圖片複刻 -->
-      <div class="card" id="imgCard">
-        <h3>📷 圖片複刻 <span class="sub">去背 → 量測 → 取色</span></h3>
-        <input type="file" id="imgFile" class="hidden-file" accept="image/*" aria-label="上傳圖片進行複刻分析">
-        <button type="button" class="big ghost wide" id="btnPickImage">📸 上傳圖片 → 分析大小形狀</button>
-        <div class="rep-preview-wrap" id="repPreviewWrap">
-          <div class="rep-preview-bar">
-            <span class="rep-preview-label">📷 分析結果</span>
-            <button type="button" class="mini ghost" id="btnCancelLook" title="清除分析結果，回到未上傳狀態">✕ 取消</button>
-          </div>
-          <img id="repPreview" alt="上傳圖片主體裁切">
-          <div class="swatches" id="repSwatches"></div>
-          <p class="hint" id="repStats"></p>
-          <button type="button" class="big grad wide" id="btnApplyLook" style="margin-top:8px">🎨 套用到目前模型</button>
-        </div>
-        <p class="hint">主體完整入鏡、背景單純或透明底時複刻最準。分析出的配色會依材質名稱自動對應到模型部件。</p>
-        <p class="hint drop-hint">💡 也可以直接<b>把圖片拖進這個卡片</b>來分析。</p>
-      </div>
-
-      <!-- 儲存 / 匯出 -->
-      <div class="card">
-        <h3>💾 儲存與匯出</h3>
-        <div class="row">
-          <button type="button" class="big grad" id="btnSaveProject">💾 儲存</button>
-          <button type="button" class="big ghost" id="btnLoadProject">📂 讀取</button>
-        </div>
-        <div class="row" style="margin-top:8px">
-          <button type="button" class="big grad" id="btnExportGLB">⬇️ 匯出 .glb</button>
-          <button type="button" class="big ghost" id="btnExportJSON">📄 造型 JSON</button>
-        </div>
-        <p class="hint" id="saveHint">「儲存」會把目前的模型、配色、動畫與特效設定存在瀏覽器本機（localStorage），關掉網頁再回來仍可還原。</p>
-        <p class="hint">匯出的 .glb 包含骨架、動畫與目前的材質顏色，可直接匯入遊戲引擎使用。</p>
-      </div>
-
-      <div class="foot">
-        <b>素材授權</b>：Kenney 與 Quaternius 遊戲資產（CC0）、Khronos glTF Sample Assets（CC0 / 各模型原始授權）、mint.gg（CC0）、3dassets.dev（CC0）。<br>
-        <b>操作</b>：拖曳旋轉・滾輪縮放・空白鍵旋轉・S 鍵骨架・拖曳 .glb 匯入本機模型。
-      </div>
+    <!-- ══ 右欄：骨架類型切換（真實骨架 / 程序化骨架）════════ -->
+    <aside class="stage-side" id="stageSide">
+      <div class="side-title">🦴 骨架區域</div>
+      <div class="zone-tabs" id="zoneTabs"></div>
     </aside>
   </div>
+
+
+  <!-- 一條龍服務：隨機生成配套（人物＋骨骼＋動作＋特效＋音效）＋ 一鍵打包下載 -->
+  <div class="bundle-row" id="bundleRow">
+    <div class="bundle-head">
+      <button type="button" class="bundle-btn" id="btnBundleGen">🎲 一條龍生成配套</button>
+      <button type="button" class="bundle-btn preview" id="btnBundlePreview" disabled>▶ 預覽整套</button>
+      <button type="button" class="bundle-btn pack" id="btnBundlePack" disabled>📦 一鍵打包下載</button>
+      <span class="bundle-note" id="bundleNote">尚未生成 — 按「一條龍生成」隨機配好人物＋骨骼＋攻擊動作＋技能特效＋攻擊音效</span>
+    </div>
+    <div class="bundle-items">
+      <div class="bi">
+        <button type="button" class="bi-nav" id="btnBmModelPrev" aria-label="上一個人物">‹</button>
+        <span class="bi-txt"><b>🧍 人物</b><i id="bundleModelLabel">—</i></span>
+        <button type="button" class="bi-nav" id="btnBmModelNext" aria-label="下一個人物">›</button>
+      </div>
+      <div class="bi">
+        <button type="button" class="bi-nav" id="btnBmClipPrev" aria-label="上一個動作">‹</button>
+        <span class="bi-txt"><b>🎬 骨骼動作</b><i id="bundleClipLabel">—</i></span>
+        <button type="button" class="bi-nav" id="btnBmClipNext" aria-label="下一個動作">›</button>
+      </div>
+      <div class="bi">
+        <button type="button" class="bi-nav" id="btnBmFxPrev" aria-label="上一個特效">‹</button>
+        <span class="bi-txt"><b>✨ 技能特效</b><i id="bundleFxLabel">—</i></span>
+        <button type="button" class="bi-nav" id="btnBmFxNext" aria-label="下一個特效">›</button>
+      </div>
+      <div class="bi">
+        <button type="button" class="bi-nav" id="btnBmSfxPrev" aria-label="上一個音效">‹</button>
+        <span class="bi-txt"><b>🎵 攻擊音效</b><i id="bundleSfxLabel">—</i></span>
+        <button type="button" class="bi-nav" id="btnBmSfxNext" aria-label="下一個音效">›</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 🗺️ 提示詞建模地圖 -->
+  <div class="card" id="mapCard">
+    <h3>🗺️ 提示詞建模地圖 <span class="sub">3D 立體 / 2.5D 俯視</span></h3>
+    <textarea id="mapPrompt" placeholder="輸入提示詞，例如：黑暗地牢、有火把的走廊、城堡大廳、巨大森林迷宮…（留空＝隨機）"></textarea>
+    <div class="map-quick" id="mapQuick">
+      <button type="button" data-mp="黑暗地牢 有火把">黑暗地牢</button>
+      <button type="button" data-mp="城堡大廳 明亮">城堡大廳</button>
+      <button type="button" data-mp="巨大森林迷宮 密集">森林迷宮</button>
+      <button type="button" data-mp="洞窟礦坑 水晶">洞窟礦坑</button>
+      <button type="button" data-mp="太空站 科幻">太空站</button>
+      <button type="button" data-mp="神殿廢墟 古老">神殿廢墟</button>
+      <button type="button" data-mp="工廠 機械">工廠</button>
+      <button type="button" data-mp="沙漠綠洲 小">沙漠綠洲</button>
+      <button type="button" data-mp="雪原 極地">雪原</button>
+      <button type="button" data-mp="火山熔岩">火山熔岩</button>
+    </div>
+    <div class="map-ref-box" id="mapRefBox">
+      <div class="map-ref-row">
+        <div class="map-ref-thumb" id="mapRefThumb">🖼️</div>
+        <div class="map-ref-info">
+          <b>視覺參考圖（可拖曳上傳）</b>
+          <p id="mapRefInfo">上傳一張俯視地圖／場景參考圖 → 依它的灰階與配色重建 3D 立體地形或 2.5D 俯視地圖。</p>
+          <div class="map-ref-sw" id="mapRefSw"></div>
+        </div>
+      </div>
+      <div class="map-ref-btns">
+        <button type="button" class="map-ref-btn" id="btnMapRefPick">📸 上傳參考圖</button>
+        <button type="button" class="map-ref-btn p25" id="btnMapRef25d" disabled>🗺️ 參考圖 → 2.5D</button>
+        <button type="button" class="map-ref-btn" id="btnMapRef3d" disabled>🧊 參考圖 → 3D</button>
+        <button type="button" class="map-ref-btn ghost" id="btnMapRefClear" disabled>✕</button>
+      </div>
+      <input type="file" id="mapRefFile" class="hidden-file" accept="image/*" aria-label="上傳視覺參考圖">
+    </div>
+    <div class="map-mode-row">
+      <button type="button" class="map-mode-btn" id="btnMap3d">🧊 生成 3D 地圖</button>
+      <button type="button" class="map-mode-btn p25" id="btnMap25d">🗺️ 生成 2.5D 地圖</button>
+    </div>
+    <div class="map-mode-row">
+      <button type="button" class="map-mode-btn rnd" id="btnMapRandom">🎲 隨機建模地圖</button>
+      <button type="button" class="map-mode-btn" id="btnMapExport">⬇️ 匯出地圖 .glb</button>
+    </div>
+    <p class="hint" id="mapHint">輸入提示詞後按「3D」或「2.5D」生成；留空則隨機。每次生成的地圖房間佈局、道具位置都不一樣，可無限產出。</p>
+    <p class="hint">💡 提示詞會比對關鍵字選模板（森林／地牢／城堡／洞窟／沼澤／火山／太空／神殿／城鎮／島嶼／沙漠／雪原／工廠／草原），並依「大／小」「密集／稀疏」「黑暗／明亮」調整規模與氛圍。</p>
+  </div>
+
+  <!-- 🏰 職業：專屬華麗特效 + 專屬音效 -->
+  <div class="prof-row" id="profRow">
+    <div class="prof-head">
+      <span class="prof-class">
+        <button type="button" class="nav-arrow nav-prev" id="btnProfPrev" aria-label="上一個職業" title="上一個職業">‹</button>
+        <b id="profClassLabel">—</b>
+        <button type="button" class="nav-arrow nav-next" id="btnProfNext" aria-label="下一個職業" title="下一個職業">›</button>
+      </span>
+      <button type="button" class="prof-btn" id="btnProfPlay">▶ 播放專屬演出</button>
+      <button type="button" class="prof-btn alt" id="btnProfRandomSfx">🎲 換專屬音效</button>
+      <span class="prof-note" id="profNote">選一個職業 → 自動套用專屬華麗特效與專屬音效</span>
+    </div>
+    <div class="prof-items">
+      <div class="wi">
+        <button type="button" class="wi-nav" id="btnProfFxPrev" aria-label="上一個專屬特效">‹</button>
+        <span class="wi-txt"><b>✨ 專屬華麗特效</b><i id="profFxLabel">—</i></span>
+        <button type="button" class="wi-nav" id="btnProfFxNext" aria-label="下一個專屬特效">›</button>
+      </div>
+      <div class="wi">
+        <span class="wi-txt"><b>🎵 專屬音效</b><i id="profSfxLabel">—</i></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 🐉 怪物／生物：專屬華麗外觀特效 + 專屬音效（素材目錄驅動） -->
+  <div class="prof-row" id="creatureRow">
+    <div class="prof-head">
+      <span class="prof-class">
+        <button type="button" class="nav-arrow nav-prev" id="btnCreaturePrev" aria-label="上一隻怪物／生物" title="上一隻怪物／生物">‹</button>
+        <b id="creatureNameLabel">—</b>
+        <button type="button" class="nav-arrow nav-next" id="btnCreatureNext" aria-label="下一隻怪物／生物" title="下一隻怪物／生物">›</button>
+      </span>
+      <button type="button" class="prof-btn" id="btnCreaturePlay">▶ 播放專屬演出</button>
+      <button type="button" class="prof-btn alt" id="btnCreatureRandomSfx">🎲 換專屬音效</button>
+      <button type="button" class="prof-btn alt" id="btnCreatureLoad">🧩 載入這隻怪物</button>
+      <span class="prof-note" id="creatureNote">選一隻怪物／生物 → 自動套用專屬華麗特效與專屬音效（走路／死亡／攻擊動作由素材自帶骨骼提供）</span>
+    </div>
+    <div class="prof-items">
+      <div class="wi">
+        <button type="button" class="wi-nav" id="btnCreatureFxPrev" aria-label="上一個專屬特效">‹</button>
+        <span class="wi-txt"><b>✨ 專屬華麗外觀</b><i id="creatureFxLabel">—</i></span>
+        <button type="button" class="wi-nav" id="btnCreatureFxNext" aria-label="下一個專屬特效">›</button>
+      </div>
+      <div class="wi">
+        <span class="wi-txt"><b>🎵 專屬音效</b><i id="creatureSfxLabel">—</i></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ⚔️ 武器流派：專屬外觀特效 + 專屬音效 -->
+  <div class="weapon-row" id="weaponRow">
+    <div class="weapon-head">
+      <span class="weapon-class">
+        <button type="button" class="nav-arrow nav-prev" id="btnWpnPrev" aria-label="上一個武器流派" title="上一個武器流派">‹</button>
+        <b id="weaponClassLabel">—</b>
+        <button type="button" class="nav-arrow nav-next" id="btnWpnNext" aria-label="下一個武器流派" title="下一個武器流派">›</button>
+      </span>
+      <button type="button" class="weapon-btn" id="btnWpnPlay">▶ 播放專屬演出</button>
+      <button type="button" class="weapon-btn alt" id="btnWpnRandomSfx">🎲 換專屬音效</button>
+      <span class="weapon-note" id="weaponNote">選一個武器流派 → 自動套用專屬外觀特效與專屬音效</span>
+    </div>
+    <div class="weapon-items">
+      <div class="wi">
+        <button type="button" class="wi-nav" id="btnWpnFxPrev" aria-label="上一個專屬特效">‹</button>
+        <span class="wi-txt"><b>⚔️ 專屬外觀特效</b><i id="weaponFxLabel">—</i></span>
+        <button type="button" class="wi-nav" id="btnWpnFxNext" aria-label="下一個專屬特效">›</button>
+      </div>
+      <div class="wi">
+        <span class="wi-txt"><b>🎵 專屬音效</b><i id="weaponSfxLabel">—</i></span>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ══ 控制台：素材庫 / 音效 / 特效 ══ -->
+  <aside id="controls">
+
+    <!-- 素材庫 -->
+    <div class="card gold">
+      <h3>📚 真實模型素材庫 <span class="sub" id="catTotal">Kenney / Khronos / mint.gg / 3dassets</span></h3>
+      <div class="wh-tabs-head">🏠 <b>專屬倉庫</b><i>每個分類一個獨立倉庫 · 可互相搬移</i></div>
+      <div class="wh-tabs" id="whTabs"></div>
+      <div class="kind-tabs" id="kindTabs"></div>
+      <div class="sub-tabs" id="subTabs" hidden></div>
+      <div class="fav-bar" id="favBar" hidden>
+        <span class="fav-bar-txt">⭐ 我的最愛 <b id="favCount">0</b> 個模組</span>
+        <button type="button" class="big grad" id="btnFavZip">⬇️ 打包下載全部（ZIP）</button>
+        <button type="button" class="big ghost" id="btnFavClear">🗑️ 清空最愛</button>
+        <span class="fav-bar-txt" style="font-weight:400;color:var(--dim)">收藏的模型會一直留在這裡，隨時載入或下載</span>
+      </div>
+      <div class="cat-search">
+        <input type="search" id="catSearch" placeholder="🔍 搜尋模型名稱、材質、動畫…" aria-label="搜尋素材庫">
+        <button type="button" class="chip" id="btnClearSearch" hidden>清除</button>
+      </div>
+      <div class="cat-wrap">
+        <div class="catalog" id="catalog"></div>
+        <button type="button" class="nav-arrow nav-prev" id="btnCatPrev"
+                aria-label="清單上一個模型" title="清單上一個模型">‹</button>
+        <button type="button" class="nav-arrow nav-next" id="btnCatNext"
+                aria-label="清單下一個模型" title="清單下一個模型">›</button>
+        <div class="nav-count-inline" id="catNavCount"></div>
+      </div>
+      <div class="cat-more" id="catMore" hidden></div>
+      <div class="row" style="margin-top:9px">
+        <button type="button" class="big grad" id="btnRandom">🎲 隨機（此類）</button>
+        <button type="button" class="big ghost" id="btnRandomAll">🌐 全部隨機</button>
+      </div>
+      <p class="hint" id="catalogHint">拖曳 .glb 檔到左側 3D 視窗即可載入本機模型。素材從 GitHub 原始檔即時下載，首次載入需數秒。</p>
+    </div>
+
+    <!-- 音效選單 -->
+    <div class="card">
+      <h3>🔊 音效選單 <span class="sub" id="sfxTotal">CC0 音效庫</span></h3>
+      <div class="kind-tabs" id="sfxTabs"></div>
+      <div class="cat-search">
+        <input type="search" id="sfxSearch" placeholder="🔍 搜尋音效名稱…" aria-label="搜尋音效">
+        <button type="button" class="chip" id="btnSfxClear" hidden>清除</button>
+      </div>
+      <div class="sfx-wrap">
+        <div class="sfx-list" id="sfxList"></div>
+        <button type="button" class="nav-arrow nav-prev" id="btnSfxPrev"
+                aria-label="上一個音效" title="上一個音效">‹</button>
+        <button type="button" class="nav-arrow nav-next" id="btnSfxNext"
+                aria-label="下一個音效" title="下一個音效">›</button>
+        <div class="nav-count-inline" id="sfxNavCount"></div>
+      </div>
+      <div class="row" style="margin-top:9px">
+        <button type="button" class="big grad" id="btnSfxStop">⏹ 停止播放</button>
+        <button type="button" class="big ghost" id="btnSfxRandom">🎲 隨機（此類）</button>
+      </div>
+      <p class="hint">音效來自 freesound.org 與 CC0 開源素材庫，點擊即可試播。背景音樂可重複播放。</p>
+    </div>
+
+    <!-- 骨架 / 動畫 -->
+    <div class="card">
+      <h3>🎬 骨架與動作</h3>
+      <div class="field">
+        <label for="animSelect">動畫</label>
+        <select id="animSelect"><option>載入模型後顯示</option></select>
+      </div>
+      <div class="slider">
+        <span style="width:44px;flex-shrink:0;color:var(--dim)">速度</span>
+        <input type="range" id="speed" min="0.1" max="2.5" step="0.05" value="1" aria-label="播放速度">
+        <span class="sv" id="speedVal">×1.00</span>
+      </div>
+      <p class="hint">空白鍵切換自動旋轉，<b>S</b> 鍵切換骨架顯示。X Bot、Robot、Fox 等模型附帶真實骨骼動畫。</p>
+    </div>
+
+    <!-- 上色 -->
+    <div class="card pink">
+      <h3>🎨 上色與材質</h3>
+      <div class="field">
+        <label for="matSelect">材質</label>
+        <select id="matSelect"><option value="all">全部材質</option></select>
+      </div>
+      <div class="tint-row">
+        <input type="color" id="tintColor" value="#ffc93c" aria-label="材質顏色">
+        <span class="hex" id="tintHex">#FFC93C</span>
+        <button type="button" class="mini ghost" id="btnResetTint" style="margin-left:auto">還原</button>
+      </div>
+      <p class="hint">上色只改材質底色並保留原始貼圖，可逐一調整不同部件。</p>
+    </div>
+
+    <!-- 圖片複刻 -->
+    <div class="card" id="imgCard">
+      <h3>📷 圖片複刻 <span class="sub">去背 → 量測 → 取色</span></h3>
+      <input type="file" id="imgFile" class="hidden-file" accept="image/*" aria-label="上傳圖片進行複刻分析">
+      <button type="button" class="big ghost wide" id="btnPickImage">📸 上傳圖片 → 分析大小形狀</button>
+      <div class="rep-preview-wrap" id="repPreviewWrap">
+        <div class="rep-preview-bar">
+          <span class="rep-preview-label">📷 分析結果</span>
+          <button type="button" class="mini ghost" id="btnCancelLook" title="清除分析結果，回到未上傳狀態">✕ 取消</button>
+        </div>
+        <img id="repPreview" alt="上傳圖片主體裁切">
+        <div class="swatches" id="repSwatches"></div>
+        <p class="hint" id="repStats"></p>
+        <button type="button" class="big grad wide" id="btnApplyLook" style="margin-top:8px">🎨 套用到目前模型</button>
+      </div>
+      <p class="hint">主體完整入鏡、背景單純或透明底時複刻最準。分析出的配色會依材質名稱自動對應到模型部件。</p>
+      <p class="hint drop-hint">💡 也可以直接<b>把圖片拖進這個卡片</b>來分析。</p>
+    </div>
+
+    <!-- 儲存 / 匯出 -->
+    <div class="card">
+      <h3>💾 儲存與匯出</h3>
+      <div class="row">
+        <button type="button" class="big grad" id="btnSaveProject">💾 儲存</button>
+        <button type="button" class="big ghost" id="btnLoadProject">📂 讀取</button>
+      </div>
+      <div class="row" style="margin-top:8px">
+        <button type="button" class="big grad" id="btnExportGLB">⬇️ 匯出 .glb</button>
+        <button type="button" class="big ghost" id="btnExportJSON">📄 造型 JSON</button>
+      </div>
+      <p class="hint" id="saveHint">「儲存」會把目前的模型、配色、動畫與特效設定存在瀏覽器本機（localStorage），關掉網頁再回來仍可還原。</p>
+      <p class="hint">匯出的 .glb 包含骨架、動畫與目前的材質顏色，可直接匯入遊戲引擎使用。</p>
+    </div>
+
+    <div class="foot">
+      <b>素材授權</b>：Kenney 與 Quaternius 遊戲資產（CC0）、Khronos glTF Sample Assets（CC0 / 各模型原始授權）、mint.gg（CC0）、3dassets.dev（CC0）。<br>
+      <b>操作</b>：拖曳旋轉・滾輪縮放・空白鍵旋轉・S 鍵骨架・拖曳 .glb 匯入本機模型。
+    </div>
+  </aside>
 </div>
 
 <div id="toast" role="status"></div>
