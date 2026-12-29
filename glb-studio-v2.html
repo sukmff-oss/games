@@ -468,20 +468,26 @@
   .stage-side .side-title {
     font-size: 12px; font-weight: 800; letter-spacing: .04em; color: var(--gold2);
   }
+  /* 導覽列整欄免內部捲動 → 標題與子分類晶片採緊湊間距 */
+  .stage-side .side-title { margin-top: 0; }
+  .stage-side .sub-tabs { margin: -2px 0 3px; padding: 3px 4px; gap: 3px; }
+  .stage-side .sub-tab { padding: 3px 7px; font-size: 10.5px; gap: 4px; }
+  .stage-side .sub-tab .st-icon { font-size: 12px; }
+  .stage-side .sub-tab .kcount { font-size: 9.5px; }
   .stage-side .zone-tabs { grid-template-columns: 1fr; margin-bottom: 0; }
-  /* 右欄版：每列多塞一個 → 15 個倉庫 / 15 個分類各 3 列，總高不需內部捲動 */
-  .stage-side .wh-tabs { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; margin: 0 0 12px; }
-  .stage-side .kind-tabs { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; margin: 0 0 10px; }
-  .stage-side .wh-tab { padding: 5px 2px 5px; gap: 1px; }
-  .stage-side .wh-tab .wt-icon { font-size: 13px; }
-  .stage-side .wh-tab .wt-label { font-size: 8.5px; }
-  .stage-side .wh-tab .wt-n { font-size: 8px; }
-  .stage-side .wh-tab .wt-thumb { width: 20px; height: 20px; margin-top: 1px; }
-  .stage-side .wh-tab .wt-n { position: absolute; top: 3px; right: 3px; font-size: 7.5px; }
-  .stage-side .kind-tab { padding: 5px 2px 5px; gap: 2px; }
-  .stage-side .kind-tab .kt-icon { font-size: 15px; }
-  .stage-side .kind-tab .kt-label { font-size: 10px; }
-  .stage-side .kind-tab .kcount { font-size: 9px; }
+  /* 導覽列（最右欄，約 300–340px）：維持 5 欄 → 15 個各 3 列，整欄免捲動；字級放大提升可讀 */
+  .stage-side .wh-tabs { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; margin: 0 0 8px; }
+  .stage-side .kind-tabs { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; margin: 0 0 6px; }
+  .stage-side .wh-tab { padding: 6px 3px 6px; gap: 2px; }
+  .stage-side .wh-tab .wt-icon { font-size: 14px; }
+  .stage-side .wh-tab .wt-label { font-size: 9.5px; }
+  .stage-side .wh-tab .wt-n { font-size: 8.5px; }
+  .stage-side .wh-tab .wt-thumb { width: 22px; height: 22px; margin-top: 1px; }
+  .stage-side .wh-tab .wt-n { position: absolute; top: 3px; right: 3px; font-size: 8px; }
+  .stage-side .kind-tab { padding: 6px 3px 6px; gap: 2px; }
+  .stage-side .kind-tab .kt-icon { font-size: 16px; }
+  .stage-side .kind-tab .kt-label { font-size: 11px; }
+  .stage-side .kind-tab .kcount { font-size: 9.5px; }
 
   /* ══ 素材庫清單欄（預覽圖右邊）════════ */
   .lib-rail {
