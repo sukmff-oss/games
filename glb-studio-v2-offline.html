@@ -435,7 +435,7 @@
 
   /* ══ 右欄：骨架區域切換（放在預覽圖右邊的空白欄）════════ */
   .stage-side {
-    position: sticky; top: 12px;
+    position: sticky; top: 12px; max-height: calc(100vh - 24px); overflow-y: auto;
     align-self: start;
     display: flex; flex-direction: column; gap: 8px;
     padding: 12px;
@@ -450,6 +450,33 @@
     font-size: 12px; font-weight: 800; letter-spacing: .04em; color: var(--gold2);
   }
   .stage-side .zone-tabs { grid-template-columns: 1fr; margin-bottom: 0; }
+  /* 右欄版：每列多塞一個 → 15 個倉庫 / 15 個分類各 3 列，總高不需內部捲動 */
+  .stage-side .wh-tabs { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; margin: 0 0 12px; }
+  .stage-side .kind-tabs { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; margin: 0 0 10px; }
+  .stage-side .wh-tab { padding: 5px 2px 5px; gap: 1px; }
+  .stage-side .wh-tab .wt-icon { font-size: 13px; }
+  .stage-side .wh-tab .wt-label { font-size: 8.5px; }
+  .stage-side .wh-tab .wt-n { font-size: 8px; }
+  .stage-side .wh-tab .wt-thumb { width: 20px; height: 20px; margin-top: 1px; }
+  .stage-side .wh-tab .wt-n { position: absolute; top: 3px; right: 3px; font-size: 7.5px; }
+  .stage-side .kind-tab { padding: 5px 2px 5px; gap: 2px; }
+  .stage-side .kind-tab .kt-icon { font-size: 15px; }
+  .stage-side .kind-tab .kt-label { font-size: 10px; }
+  .stage-side .kind-tab .kcount { font-size: 9px; }
+  .stage-side .side-hint {
+    font-size: 10.5px; line-height: 1.5; color: var(--dim2);
+    border-top: 1px dashed var(--line); padding-top: 9px;
+  }
+
+  /* 單欄版面（≤1100px 且非 900px 橫向）：右欄落到 3D 舞台下方 →
+     取消高度上限，改成自然高度跟著頁面捲動（避免右欄自己再捲一次）。
+     這條必須寫在 .stage-side 基準規則之後，否則會被蓋掉。 */
+  @media (max-width: 1100px) and (orientation: portrait) {
+    .stage-side { position: relative; top: 0; max-height: none; overflow: visible; }
+  }
+  @media (min-width: 901px) and (max-width: 1100px) {
+    .stage-side { position: relative; top: 0; max-height: none; overflow: visible; }
+  }
   /* 該區域內沒素材的分類 → 淡化 */
   .kind-tab.empty { opacity: .32; cursor: default; }
   .kind-tab.empty:hover { transform: none; }
@@ -1272,6 +1299,15 @@
     <aside class="stage-side" id="stageSide">
       <div class="side-title">🦴 骨架區域</div>
       <div class="zone-tabs" id="zoneTabs"></div>
+
+      <div class="wh-tabs-head">🏠 <b>專屬倉庫</b><i>每個分類一個獨立倉庫 · 可互相搬移</i></div>
+      <div class="wh-tabs" id="whTabs"></div>
+
+      <div class="side-title">📦 分類</div>
+      <div class="kind-tabs" id="kindTabs"></div>
+      <div class="sub-tabs" id="subTabs" hidden></div>
+
+      <div class="side-hint">💡 模型清單在下方「真實模型素材庫」</div>
     </aside>
   </div>
 
@@ -1433,10 +1469,6 @@
     <!-- 素材庫 -->
     <div class="card gold">
       <h3>📚 真實模型素材庫 <span class="sub" id="catTotal">Kenney / Khronos / mint.gg / 3dassets</span></h3>
-      <div class="wh-tabs-head">🏠 <b>專屬倉庫</b><i>每個分類一個獨立倉庫 · 可互相搬移</i></div>
-      <div class="wh-tabs" id="whTabs"></div>
-      <div class="kind-tabs" id="kindTabs"></div>
-      <div class="sub-tabs" id="subTabs" hidden></div>
       <div class="fav-bar" id="favBar" hidden>
         <span class="fav-bar-txt">⭐ 我的最愛 <b id="favCount">0</b> 個模組</span>
         <button type="button" class="big grad" id="btnFavZip">⬇️ 打包下載全部（ZIP）</button>
