@@ -1,5 +1,5 @@
-const CATALOG_URL = '../assets/studio/catalog.json';
-const LOCAL_INDEX_URL = '../assets/studio/local-index.json';
+const CATALOG_URL = '../assets/studio/catalog.json?v=20260101';
+const LOCAL_INDEX_URL = '../assets/studio/local-index.json?v=20260101';
 const MAX_BYTES = 160 * 1024 * 1024;
 const DB_NAME = 'mu-studio-assets-v1';
 const DB_STORE = 'models';
@@ -155,7 +155,6 @@ function inspectBrowserGlb(buffer) {
       if (resource.uri && !String(resource.uri).startsWith('data:')) external.push(String(resource.uri));
     }
   }
-  if (external.length) throw new Error(`這個 GLB 還需要 ${external.length} 個外部資源，單檔保存無法完整預覽`);
   const skins = document.skins || [];
   return {
     bones: Math.max(0, ...skins.map((skin) => (skin.joints || []).length)),
@@ -163,10 +162,11 @@ function inspectBrowserGlb(buffer) {
     animations: (document.animations || []).length,
     meshes: (document.meshes || []).length,
     extensionsRequired: document.extensionsRequired || [],
+    external,   // 外部資源清單：預覽可保留（相對 URI 以來源目錄解析），但無法存成單一 GLB
   };
 }
 
-async function downloadInBrowser(item) {
+async function downloadInBrowser(item, options = {}) {
   const source = new URL(item.sourceUrl);
   if (source.protocol !== 'https:' || !ALLOWED_HOSTS.has(source.hostname)) throw new Error('下載主機不在允許清單');
   let response;
@@ -178,6 +178,9 @@ async function downloadInBrowser(item) {
   const buffer = await response.arrayBuffer();
   if (buffer.byteLength > MAX_BYTES) throw new Error('模型超過 160 MB 上限');
   const info = inspectBrowserGlb(buffer);
+  if (info.external.length && !options.allowExternal) {
+    throw new Error(`這個 GLB 還需要 ${info.external.length} 個外部資源，單檔保存無法完整預覽`);
+  }
   let sha256 = '';
   if (globalThis.crypto?.subtle) {
     const digest = await crypto.subtle.digest('SHA-256', buffer.slice(0));
@@ -188,6 +191,11 @@ async function downloadInBrowser(item) {
     source: item.source, license: item.license, sourceUrl: item.sourceUrl,
     bytes: buffer.byteLength, sha256, ...info, downloadedAt: new Date().toISOString(), finalUrl: response.url,
   };
+  if (info.external.length) {
+    // 外部資源（貼圖／bin）必須以來源目錄為基準解析；blob: URL 沒有目錄脈絡，
+    // 落地會變成缺資源的壞檔。預覽情境直接用來源 URL 載入，不落地保存。
+    return { ...metadata, url: source.href, storage: 'memory', previewOnly: true };
+  }
   let storage = 'browser';
   try { await writeBrowserAsset(metadata, buffer); }
   catch { storage = 'memory'; }
@@ -252,8 +260,9 @@ export function applyStudioSaved(item, saved) {
   return item;
 }
 
-export async function saveStudioAsset(item) {
-  if (downloads.has(item.sourceId)) return downloads.get(item.sourceId);
+export async function saveStudioAsset(item, options = {}) {
+  const cacheKey = options.allowExternal ? `${item.sourceId}:preview` : item.sourceId;
+  if (downloads.has(cacheKey)) return downloads.get(cacheKey);
   const task = (async () => {
     if (serviceAvailable) {
       try {
@@ -270,11 +279,11 @@ export async function saveStudioAsset(item) {
         }
       }
     }
-    return downloadInBrowser(item);
+    return downloadInBrowser(item, options);
   })();
-  downloads.set(item.sourceId, task);
+  downloads.set(cacheKey, task);
   try { return await task; }
-  finally { downloads.delete(item.sourceId); }
+  finally { downloads.delete(cacheKey); }
 }
 
 export function studioMeta(item) {

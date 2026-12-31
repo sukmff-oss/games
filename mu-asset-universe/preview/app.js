@@ -17,11 +17,11 @@
  *                   逐聲聽得出誰對誰，用來驗節拍表本身對不對
  */
 import * as THREE from 'three';
-import { OrbitControls } from './vendor/OrbitControls.js';
-import { GLTFLoader } from './vendor/GLTFLoader.js';
-import { WarehouseManager } from './warehouse.js';
-import { saveStudioAsset, applyStudioSaved } from './studio-catalog.js';
-import { HeroCombatFX } from './hero-effects.js';
+import { OrbitControls } from './vendor/OrbitControls.js?v=20260101';
+import { GLTFLoader } from './vendor/GLTFLoader.js?v=20260101';
+import { WarehouseManager } from './warehouse.js?v=20260101';
+import { saveStudioAsset, applyStudioSaved } from './studio-catalog.js?v=20260101';
+import { HeroCombatFX } from './hero-effects.js?v=20260101';
 
 const ROOT = '..';                                   // preview/ 的上一層就是專案根
 const CLASS_ORDER = ['swordsman', 'mage', 'archer', 'magicword', 'priest'];
@@ -288,7 +288,12 @@ function modelUrl(file, key) {
 async function loadThumbnailAsset(item) {
   if (item.studio) {
     if (!item.saved || !item.localUrl) {
-      applyStudioSaved(item, await saveStudioAsset(item));
+      const saved = await saveStudioAsset(item, { allowExternal: true });
+      if (saved.previewOnly) {
+        // 含外部資源的 GLB：以來源 URL 直接預覽（相對 URI 由來源目錄解析），不落地保存。
+        return { gltf: await loadGltf(saved.url), meta: item };
+      }
+      applyStudioSaved(item, saved);
       warehouse?.studioThumbnailSaved(item);
     }
     if (!item.saved || !item.localUrl) throw new Error('這個素材尚未保存 GLB');
@@ -366,7 +371,7 @@ async function loadClass(keyOrMeta) {
       if (OFF && OFF[key]) {                              // 離線版：meta 内嵌
         state.meta = JSON.parse(offText(OFF[key].meta));
       } else {
-        const r = await fetch(`${ROOT}/assets/${key}/meta.json`);
+        const r = await fetch(`${ROOT}/assets/${key}/meta.json?v=20260101`);
         if (!r.ok) throw new Error(`meta.json ${r.status}`);
         state.meta = await r.json();
       }
@@ -1103,14 +1108,14 @@ async function loadCustomList() {
 
 async function loadBuiltInMeta(key) {
   if (OFF && OFF[key]) return JSON.parse(offText(OFF[key].meta));
-  const r = await fetch(`${ROOT}/assets/${key}/meta.json`);
+  const r = await fetch(`${ROOT}/assets/${key}/meta.json?v=20260101`);
   if (!r.ok) throw new Error(`${key}/meta.json ${r.status}`);
   return await r.json();
 }
 
 /* 自訂模組的 meta：音效沿用原職業（sfx_key），音效檔沒複製一份，還是指向 assets/sfx */
 async function loadCustomMeta(key) {
-  const r = await fetch(`${ROOT}/assets/custom/${key}/meta.json`);
+  const r = await fetch(`${ROOT}/assets/custom/${key}/meta.json?v=20260101`);
   if (!r.ok) throw new Error(`custom/${key}/meta.json ${r.status}`);
   return await r.json();
 }
@@ -1427,7 +1432,7 @@ CFG.model.downloadAllClasses = downloadAllClasses;
     if (OFF_MANIFEST) {                                    // 離線版：manifest 也内嵌
       sfx.manifest = OFF_MANIFEST;
     } else {
-      const r = await fetch(`${ROOT}/assets/sfx/manifest.json`);
+      const r = await fetch(`${ROOT}/assets/sfx/manifest.json?v=20260101`);
       if (!r.ok) throw new Error(`manifest.json ${r.status}`);
       sfx.manifest = (await r.json()).sfx;
     }
@@ -1445,7 +1450,7 @@ CFG.model.downloadAllClasses = downloadAllClasses;
   } else {
     for (const k of CLASS_ORDER) {
       try {
-        const r = await fetch(`${ROOT}/assets/${k}/meta.json`);
+        const r = await fetch(`${ROOT}/assets/${k}/meta.json?v=20260101`);
         if (!r.ok) throw new Error(String(r.status));
         metas[k] = await r.json();
       } catch (err) {
