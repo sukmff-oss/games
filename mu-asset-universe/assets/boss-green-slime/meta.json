@@ -1,0 +1,82 @@
+{
+  "key": "boss-green-slime",
+  "key_base": "boss",
+  "class": "boss-green-slime",
+  "sfx_key": "boss-green-slime",
+  "custom": false,
+  "chibi": true,
+  "boss": true,
+  "boss_key": "green-slime",
+  "zh": "Q 版 BOSS・綠史萊姆",
+  "en": "Chibi Boss green-slime",
+  "tag": "原圖復刻 Q 版 BOSS",
+  "weapon": "酸液彈・毒沼",
+  "design": "Q 版 BOSS・綠史萊姆",
+  "accent": "#9bdd45",
+  "color": "custom",
+  "file": "assets/boss-green-slime/model.glb",
+  "bytes": 2166948,
+  "verts": 27010,
+  "tris": 49964,
+  "prims": 1,
+  "materials": 1,
+  "textures": 3,
+  "anims": {
+    "idle": 2.6,
+    "walk": 1.8,
+    "attack": 0.95,
+    "skill": 2.2,
+    "hit": 0.55,
+    "death": 1.5,
+    "victory": 1.9
+  },
+  "beats": {
+    "attack": {
+      "kind": "boss",
+      "windup": 0.2,
+      "release": 0.28,
+      "hits": [
+        0.48
+      ],
+      "loop_from": 0.65
+    },
+    "skill": {
+      "kind": "boss",
+      "windup": 0.55,
+      "release": 0.78,
+      "hits": [
+        1.18
+      ],
+      "loop_from": 1.6
+    }
+  },
+  "hero": false,
+  "rigged": true,
+  "bone_count": 3,
+  "rig_type": "root／body／cap",
+  "elements": [
+    "poison"
+  ],
+  "skill_name": "酸液彈・毒沼",
+  "skill_duration": 2.2,
+  "fx_class": "boss",
+  "model_pipeline": "Tripo API v3.1 · 50K target · 1K textures · Blender 3-bone bone-heat limb skin + rigid skull/torso zones · volume preservation · seven clips",
+  "source_name": "使用者手繪十二隻 BOSS 原圖",
+  "source_label": "assets/boss-source/crops/green-slime.png",
+  "license_note": "使用者提供原圖；依其要求建模",
+  "image": {
+    "width": 115,
+    "height": 125
+  },
+  "generated": "2026-12-31T04:29:42+08:00",
+  "tripo_task_id": "418aa1cb-3e8c-4013-ad08-f8f25f30baf7",
+  "tripo_source_group": "generated",
+  "review": {
+    "front_side_back": true,
+    "finite_vertices": true,
+    "max_sampled_edge_ratio": 1.1066,
+    "numeric_edge_gate_passed": true,
+    "visual_attack_skill_approved": true,
+    "all_actions_move": true
+  }
+}

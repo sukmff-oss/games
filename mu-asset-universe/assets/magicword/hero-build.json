@@ -1,0 +1,74 @@
+{
+  "class": "magicword",
+  "design": "闇月魔劍士",
+  "master": "blender\\magicword.blend",
+  "file": "assets\\magicword\\hero.glb",
+  "bytes": 1997084,
+  "vertices": 15411,
+  "triangles": 19238,
+  "bones": [
+    "hips",
+    "spine",
+    "chest",
+    "neck",
+    "head",
+    "shoulderL",
+    "upperArmL",
+    "lowerArmL",
+    "handL",
+    "shoulderR",
+    "upperArmR",
+    "lowerArmR",
+    "handR",
+    "thighL",
+    "shinL",
+    "footL",
+    "toeL",
+    "thighR",
+    "shinR",
+    "footR",
+    "toeR"
+  ],
+  "materials": [
+    "magicword_Hero_PBR"
+  ],
+  "actions": {
+    "idle": 2.6,
+    "walk": 1.6,
+    "attack": 1.24,
+    "skill": 1.05,
+    "hit": 0.34,
+    "death": 1.25,
+    "victory": 1.9
+  },
+  "beats": {
+    "attack": {
+      "kind": "melee",
+      "style": "magic",
+      "combo": 2,
+      "windup": 0.18600000000000003,
+      "release": 0.248,
+      "hits": [
+        0.248,
+        0.868
+      ],
+      "loop_from": 0.905
+    },
+    "skill": {
+      "kind": "cast",
+      "style": "orge",
+      "big": true,
+      "two_handed": true,
+      "windup": 0.315,
+      "release": 0.63,
+      "flight": 0.3,
+      "hits": [
+        0.93
+      ],
+      "loop_from": 0.693
+    }
+  },
+  "anim_stamp": "e79549adc454",
+  "anim_version": "2026.12",
+  "source": "Dark Elf Warrior"
+}

@@ -1,0 +1,76 @@
+{
+  "zh": "弓箭手",
+  "en": "Archer",
+  "tag": "射程最遠・多重箭雨",
+  "weapon": "長弓 + 箭袋",
+  "atk_sfx": "bow_draw,bow_release,impact_arrow",
+  "skill_sfx": "bow_draw,bow_multishot,impact_arrow,wind_whoosh",
+  "color": "jade",
+  "key": "archer",
+  "file": "assets/archer/hero.glb",
+  "verts": 14076,
+  "tris": 19150,
+  "prims": 1,
+  "materials": 1,
+  "textures": 2,
+  "anims": {
+    "idle": 2.6,
+    "walk": 1.6,
+    "attack": 0.78,
+    "skill": 2.34,
+    "hit": 0.34,
+    "death": 1.25,
+    "victory": 1.9
+  },
+  "bytes": 1577280,
+  "anim_stamp": "5855f3e4cbdf",
+  "anim_version": "2026.12",
+  "beats": {
+    "attack": {
+      "kind": "bow",
+      "shots": 1,
+      "per": 0.78,
+      "draw": [
+        0.031
+      ],
+      "draw_dur": 0.187,
+      "release": [
+        0.468
+      ],
+      "flight": 0.25,
+      "hits": [
+        0.718
+      ],
+      "loop_from": 0.515
+    },
+    "skill": {
+      "kind": "bow",
+      "shots": 3,
+      "per": 0.78,
+      "draw": [
+        0.031,
+        0.811,
+        1.591
+      ],
+      "draw_dur": 0.187,
+      "release": [
+        0.468,
+        1.248,
+        2.028
+      ],
+      "flight": 0.25,
+      "hits": [
+        0.718,
+        1.498,
+        2.278
+      ],
+      "loop_from": 2.075
+    }
+  },
+  "design": "蒼林風行者",
+  "hero": true,
+  "model_pipeline": "Blender 5.3.1 · source topology/texture + MU 21-bone rig",
+  "source_name": "Anime Archer Girl",
+  "source_page": "https://sukmff-oss.github.io/games/glb-studio-v2.html",
+  "license_note": "CC0（依使用者提供素材頁逐項標示）"
+}

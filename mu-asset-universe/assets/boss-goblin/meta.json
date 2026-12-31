@@ -1,0 +1,82 @@
+{
+  "key": "boss-goblin",
+  "key_base": "boss",
+  "class": "boss-goblin",
+  "sfx_key": "boss-goblin",
+  "custom": false,
+  "chibi": true,
+  "boss": true,
+  "boss_key": "goblin",
+  "zh": "Q 版 BOSS・哥布林",
+  "en": "Chibi Boss goblin",
+  "tag": "原圖復刻 Q 版 BOSS",
+  "weapon": "風刃旋斬",
+  "design": "Q 版 BOSS・哥布林",
+  "accent": "#74edc2",
+  "color": "custom",
+  "file": "assets/boss-goblin/model.glb",
+  "bytes": 2494444,
+  "verts": 27729,
+  "tris": 48128,
+  "prims": 1,
+  "materials": 1,
+  "textures": 3,
+  "anims": {
+    "idle": 2.6,
+    "walk": 1.8,
+    "attack": 0.95,
+    "skill": 2.2,
+    "hit": 0.55,
+    "death": 1.5,
+    "victory": 1.9
+  },
+  "beats": {
+    "attack": {
+      "kind": "boss",
+      "windup": 0.2,
+      "release": 0.28,
+      "hits": [
+        0.48
+      ],
+      "loop_from": 0.65
+    },
+    "skill": {
+      "kind": "boss",
+      "windup": 0.55,
+      "release": 0.78,
+      "hits": [
+        1.18
+      ],
+      "loop_from": 1.6
+    }
+  },
+  "hero": false,
+  "rigged": true,
+  "bone_count": 21,
+  "rig_type": "人形骨架",
+  "elements": [
+    "wind"
+  ],
+  "skill_name": "風刃旋斬",
+  "skill_duration": 2.2,
+  "fx_class": "boss",
+  "model_pipeline": "Tripo API v3.1 · 50K target · 1K textures · Blender 21-bone bone-heat limb skin + rigid skull/torso zones · volume preservation · seven clips",
+  "source_name": "使用者手繪十二隻 BOSS 原圖",
+  "source_label": "assets/boss-source/crops/goblin.png",
+  "license_note": "使用者提供原圖；依其要求建模",
+  "image": {
+    "width": 105,
+    "height": 155
+  },
+  "generated": "2026-12-31T04:29:42+08:00",
+  "tripo_task_id": "febd278f-2dba-4a0c-8319-de27f5635f3b",
+  "tripo_source_group": "generated",
+  "review": {
+    "front_side_back": true,
+    "finite_vertices": true,
+    "max_sampled_edge_ratio": 7.8886,
+    "numeric_edge_gate_passed": true,
+    "visual_attack_skill_approved": true,
+    "all_actions_move": true
+  }
+}

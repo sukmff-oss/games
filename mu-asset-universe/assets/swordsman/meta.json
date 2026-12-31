@@ -1,0 +1,60 @@
+{
+  "zh": "劍士",
+  "en": "Swordsman",
+  "tag": "血厚攻高・近戰旋風",
+  "weapon": "長劍 + 塔盾",
+  "atk_sfx": "swing_blade,impact_flesh",
+  "skill_sfx": "swing_blade,wind_whoosh,impact_flesh",
+  "color": "carmine",
+  "key": "swordsman",
+  "file": "assets/swordsman/hero.glb",
+  "verts": 15548,
+  "tris": 18986,
+  "prims": 1,
+  "materials": 1,
+  "textures": 2,
+  "anims": {
+    "idle": 2.6,
+    "walk": 1.6,
+    "attack": 0.62,
+    "skill": 1.8599999999999999,
+    "hit": 0.34,
+    "death": 1.25,
+    "victory": 1.9
+  },
+  "bytes": 1886564,
+  "anim_stamp": "db2f9ff36a29",
+  "anim_version": "2026.12",
+  "beats": {
+    "attack": {
+      "kind": "melee",
+      "style": "sword",
+      "combo": 1,
+      "windup": 0.18600000000000003,
+      "release": 0.248,
+      "hits": [
+        0.248
+      ],
+      "loop_from": 0.285
+    },
+    "skill": {
+      "kind": "melee",
+      "style": "sword",
+      "combo": 3,
+      "windup": 0.18600000000000003,
+      "release": 0.248,
+      "hits": [
+        0.248,
+        0.868,
+        1.488
+      ],
+      "loop_from": 1.525
+    }
+  },
+  "design": "緋紅聖殿騎士",
+  "hero": true,
+  "model_pipeline": "Blender 5.3.1 · source topology/texture + MU 21-bone rig",
+  "source_name": "Anime Knight Character",
+  "source_page": "https://sukmff-oss.github.io/games/glb-studio-v2.html",
+  "license_note": "CC0（依使用者提供素材頁逐項標示）"
+}

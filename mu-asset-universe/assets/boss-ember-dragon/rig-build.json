@@ -1,0 +1,70 @@
+{
+  "key": "boss-ember-dragon",
+  "source": "assets\\boss-source\\generated\\ember-dragon\\model-web-1k.glb",
+  "master": "blender\\boss-ember-dragon.blend",
+  "file": "assets\\boss-ember-dragon\\model.glb",
+  "bytes": 2671732,
+  "vertices": 28322,
+  "triangles": 49456,
+  "bone_count": 28,
+  "bones": [
+    "hips",
+    "spine",
+    "chest",
+    "neck",
+    "head",
+    "shoulderL",
+    "upperArmL",
+    "lowerArmL",
+    "handL",
+    "thighL",
+    "shinL",
+    "footL",
+    "toeL",
+    "shoulderR",
+    "upperArmR",
+    "lowerArmR",
+    "handR",
+    "thighR",
+    "shinR",
+    "footR",
+    "toeR",
+    "wingL1",
+    "wingL2",
+    "wingR1",
+    "wingR2",
+    "tail1",
+    "tail2",
+    "tail3"
+  ],
+  "rig_method": "28 bones · bone-heat limb skin · rigid skull/torso zones · volume-preserving skin",
+  "actions": {
+    "idle": 2.6,
+    "walk": 1.8,
+    "attack": 0.95,
+    "skill": 2.2,
+    "hit": 0.55,
+    "death": 1.5,
+    "victory": 1.9
+  },
+  "beats": {
+    "attack": {
+      "kind": "boss",
+      "windup": 0.2,
+      "release": 0.28,
+      "hits": [
+        0.48
+      ],
+      "loop_from": 0.65
+    },
+    "skill": {
+      "kind": "boss",
+      "windup": 0.55,
+      "release": 0.78,
+      "hits": [
+        1.18
+      ],
+      "loop_from": 1.6
+    }
+  }
+}

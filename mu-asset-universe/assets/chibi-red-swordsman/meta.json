@@ -1,0 +1,77 @@
+{
+  "key": "chibi-red-swordsman",
+  "key_base": "swordsman",
+  "class": "swordsman",
+  "sfx_key": "swordsman",
+  "custom": true,
+  "chibi": true,
+  "zh": "Q 版・緋紅小劍士",
+  "en": "Chibi Crimson Swordsman",
+  "tag": "原圖復刻 Q 版職業",
+  "weapon": "銀刃巨劍",
+  "design": "Q 版・緋紅小劍士",
+  "accent": "#d94a3a",
+  "color": "custom",
+  "file": "assets/chibi-red-swordsman/model.glb",
+  "bytes": 2871124,
+  "verts": 32664,
+  "tris": 50000,
+  "prims": 1,
+  "materials": 1,
+  "textures": 3,
+  "anims": {
+    "idle": 2.6,
+    "walk": 1.6,
+    "attack": 0.62,
+    "skill": 1.8599999999999999,
+    "hit": 0.34,
+    "death": 1.25,
+    "victory": 1.9
+  },
+  "beats": {
+    "attack": {
+      "kind": "melee",
+      "style": "sword",
+      "combo": 1,
+      "windup": 0.18600000000000003,
+      "release": 0.19,
+      "hits": [
+        0.35
+      ],
+      "loop_from": 0.39
+    },
+    "skill": {
+      "kind": "melee",
+      "style": "sword",
+      "combo": 3,
+      "windup": 0.18600000000000003,
+      "release": [
+        0.19,
+        0.81,
+        1.43
+      ],
+      "hits": [
+        0.35,
+        0.97,
+        1.59
+      ],
+      "loop_from": 1.63
+    }
+  },
+  "hero": false,
+  "model_pipeline": "Tripo API v3.1 · 50K web decimation · 1K textures · Blender 21-bone skin · idle/walk/attack/skill/hit/death/victory",
+  "source_name": "使用者手繪四人原圖",
+  "source_label": "使用者原圖 · 單人全身參考整理",
+  "license_note": "使用者提供原圖；依其要求建模",
+  "image": {
+    "width": 1024,
+    "height": 1536
+  },
+  "generated": "2026-12-30T01:06:26+08:00",
+  "tripo_task_id": "a2ab1d69-8ff7-4c63-9848-3ce6884c7791",
+  "tripo_decimate_task_id": "9391062b-0d03-431d-86b0-fca4013930e9",
+  "rigged": true,
+  "bone_count": 21,
+  "weapon_hand": "handR",
+  "fx_class": "swordsman"
+}

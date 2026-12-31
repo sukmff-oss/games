@@ -1,0 +1,137 @@
+{
+  "zh": "劍士",
+  "en": "Swordsman",
+  "tag": "血厚攻高・近戰旋風",
+  "weapon": "長劍 + 塔盾",
+  "atk_sfx": "swing_blade,impact_flesh",
+  "skill_sfx": "swing_blade,wind_whoosh,impact_flesh",
+  "color": "carmine",
+  "key": "swordsman_fb5b3cc4",
+  "sfx_key": "swordsman",
+  "custom": true,
+  "source_label": "",
+  "file": "assets/custom/swordsman_fb5b3cc4/model.glb",
+  "thumb": "assets/custom/swordsman_fb5b3cc4/source.png",
+  "tint": {
+    "carmine": [
+      0.6,
+      0.528,
+      0.5323
+    ],
+    "crimson": [
+      0.36,
+      0.3125,
+      0.3153
+    ],
+    "hair_brown": [
+      0.3529,
+      0.3529,
+      0.3529
+    ],
+    "leather": [
+      0.396,
+      0.3665,
+      0.3683
+    ]
+  },
+  "tint_report": {
+    "cls": "swordsman",
+    "image": {
+      "format": "png",
+      "width": 128,
+      "height": 120,
+      "bytes": 355
+    },
+    "skin": false,
+    "hair": true,
+    "picks": {
+      "main": null,
+      "sub": null,
+      "trim": null
+    },
+    "clusters": [
+      [
+        [
+          0.5098039215686191,
+          0.5098039215686191,
+          0.5098039215686191
+        ],
+        0.3333
+      ],
+      [
+        [
+          0.5490196078431024,
+          0.5490196078431024,
+          0.5490196078431024
+        ],
+        0.3333
+      ],
+      [
+        [
+          0.3529411764705558,
+          0.3529411764705558,
+          0.3529411764705558
+        ],
+        0.3333
+      ]
+    ],
+    "keys": {
+      "carmine": "baseline+tone",
+      "crimson": "image:main·dark",
+      "leather": "image:main·muted",
+      "hair_brown": "image:hair"
+    }
+  },
+  "image": {
+    "format": "png",
+    "width": 128,
+    "height": 120,
+    "bytes": 355
+  },
+  "accent": "#d94a3a",
+  "generated": "2026-12-31 07:57:32",
+  "build_s": 0.29,
+  "verts": 11407,
+  "tris": 9120,
+  "prims": 25,
+  "materials": 25,
+  "textures": 20,
+  "anims": {
+    "idle": 2.6,
+    "walk": 1.6,
+    "attack": 0.62,
+    "skill": 1.86,
+    "hit": 0.34,
+    "death": 1.25,
+    "victory": 1.9
+  },
+  "bytes": 1297588,
+  "anim_stamp": "db2f9ff36a29",
+  "anim_version": "2026.12",
+  "beats": {
+    "attack": {
+      "kind": "melee",
+      "style": "sword",
+      "combo": 1,
+      "windup": 0.18600000000000003,
+      "release": 0.248,
+      "hits": [
+        0.248
+      ],
+      "loop_from": 0.285
+    },
+    "skill": {
+      "kind": "melee",
+      "style": "sword",
+      "combo": 3,
+      "windup": 0.18600000000000003,
+      "release": 0.248,
+      "hits": [
+        0.248,
+        0.868,
+        1.488
+      ],
+      "loop_from": 1.525
+    }
+  }
+}

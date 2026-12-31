@@ -1,0 +1,1328 @@
+{
+  "sample_rate": 44100,
+  "count": 105,
+  "sfx": {
+    "bow_draw": {
+      "file": "assets/sfx/bow_draw.wav",
+      "dur": 0.45,
+      "kb": 38.8,
+      "kind": "component",
+      "label": "開弓"
+    },
+    "bow_multishot": {
+      "file": "assets/sfx/bow_multishot.wav",
+      "dur": 0.85,
+      "kb": 73.3,
+      "kind": "component",
+      "label": "多重箭"
+    },
+    "bow_release": {
+      "file": "assets/sfx/bow_release.wav",
+      "dur": 0.32,
+      "kb": 27.6,
+      "kind": "component",
+      "label": "放箭"
+    },
+    "heal_chime": {
+      "file": "assets/sfx/heal_chime.wav",
+      "dur": 1.4,
+      "kb": 120.6,
+      "kind": "component",
+      "label": "治癒鐘音"
+    },
+    "impact_arrow": {
+      "file": "assets/sfx/impact_arrow.wav",
+      "dur": 0.26,
+      "kb": 22.4,
+      "kind": "component",
+      "label": "箭矢命中"
+    },
+    "impact_flesh": {
+      "file": "assets/sfx/impact_flesh.wav",
+      "dur": 0.3,
+      "kb": 25.9,
+      "kind": "component",
+      "label": "命中血肉"
+    },
+    "impact_holy": {
+      "file": "assets/sfx/impact_holy.wav",
+      "dur": 0.6,
+      "kb": 51.7,
+      "kind": "component",
+      "label": "聖光命中"
+    },
+    "impact_magic": {
+      "file": "assets/sfx/impact_magic.wav",
+      "dur": 0.4,
+      "kb": 34.5,
+      "kind": "component",
+      "label": "魔法衝擊"
+    },
+    "magic_burst": {
+      "file": "assets/sfx/magic_burst.wav",
+      "dur": 0.9,
+      "kb": 77.6,
+      "kind": "component",
+      "label": "魔法爆發"
+    },
+    "magic_charge": {
+      "file": "assets/sfx/magic_charge.wav",
+      "dur": 0.75,
+      "kb": 64.6,
+      "kind": "component",
+      "label": "法力蓄勢"
+    },
+    "magic_fire": {
+      "file": "assets/sfx/magic_fire.wav",
+      "dur": 0.55,
+      "kb": 47.4,
+      "kind": "component",
+      "label": "火球"
+    },
+    "swing_blade": {
+      "file": "assets/sfx/swing_blade.wav",
+      "dur": 0.28,
+      "kb": 24.2,
+      "kind": "component",
+      "label": "刃風揮砍"
+    },
+    "swing_holy": {
+      "file": "assets/sfx/swing_holy.wav",
+      "dur": 0.36,
+      "kb": 31.1,
+      "kind": "component",
+      "label": "聖擊"
+    },
+    "swing_magic": {
+      "file": "assets/sfx/swing_magic.wav",
+      "dur": 0.34,
+      "kb": 29.3,
+      "kind": "component",
+      "label": "法術揮擊"
+    },
+    "wind_whoosh": {
+      "file": "assets/sfx/wind_whoosh.wav",
+      "dur": 0.9,
+      "kb": 77.6,
+      "kind": "component",
+      "label": "風嘯"
+    },
+    "atk_swordsman": {
+      "file": "assets/sfx/atk_swordsman.wav",
+      "dur": 0.898,
+      "kb": 77.4,
+      "cls": "swordsman",
+      "kind": "attack",
+      "label": "劍士 普攻",
+      "beat": {
+        "kind": "melee",
+        "style": "sword",
+        "combo": 1,
+        "windup": 0.18600000000000003,
+        "release": 0.248,
+        "hits": [
+          0.248
+        ],
+        "loop_from": 0.285
+      },
+      "sfx": [
+        "swing_blade",
+        "impact_flesh"
+      ],
+      "layers": [
+        {
+          "name": "swing_blade",
+          "at": 0.148,
+          "gain": 0.85
+        },
+        {
+          "name": "impact_flesh",
+          "at": 0.248,
+          "gain": 1.0
+        }
+      ]
+    },
+    "skill_swordsman": {
+      "file": "assets/sfx/skill_swordsman.wav",
+      "dur": 2.138,
+      "kb": 184.2,
+      "cls": "swordsman",
+      "kind": "skill",
+      "label": "劍士 技能",
+      "beat": {
+        "kind": "melee",
+        "style": "sword",
+        "combo": 3,
+        "windup": 0.18600000000000003,
+        "release": 0.248,
+        "hits": [
+          0.248,
+          0.868,
+          1.488
+        ],
+        "loop_from": 1.525
+      },
+      "sfx": [
+        "swing_blade",
+        "wind_whoosh",
+        "impact_flesh"
+      ],
+      "layers": [
+        {
+          "name": "wind_whoosh",
+          "at": 0.0,
+          "gain": 0.72
+        },
+        {
+          "name": "swing_blade",
+          "at": 0.148,
+          "gain": 0.85
+        },
+        {
+          "name": "impact_flesh",
+          "at": 0.248,
+          "gain": 1.0
+        },
+        {
+          "name": "swing_blade",
+          "at": 0.768,
+          "gain": 0.78
+        },
+        {
+          "name": "impact_flesh",
+          "at": 0.868,
+          "gain": 0.92
+        },
+        {
+          "name": "swing_blade",
+          "at": 1.388,
+          "gain": 0.78
+        },
+        {
+          "name": "impact_flesh",
+          "at": 1.488,
+          "gain": 0.92
+        }
+      ]
+    },
+    "atk_mage": {
+      "file": "assets/sfx/atk_mage.wav",
+      "dur": 1.398,
+      "kb": 120.5,
+      "cls": "mage",
+      "kind": "attack",
+      "label": "魔法師 普攻",
+      "beat": {
+        "kind": "cast",
+        "style": "fire",
+        "big": false,
+        "two_handed": false,
+        "windup": 0.216,
+        "release": 0.432,
+        "flight": 0.216,
+        "hits": [
+          0.648
+        ],
+        "loop_from": 0.475
+      },
+      "sfx": [
+        "magic_fire",
+        "impact_magic"
+      ],
+      "layers": [
+        {
+          "name": "magic_fire",
+          "at": 0.332,
+          "gain": 0.95
+        },
+        {
+          "name": "impact_magic",
+          "at": 0.648,
+          "gain": 1.0
+        }
+      ]
+    },
+    "skill_mage": {
+      "file": "assets/sfx/skill_mage.wav",
+      "dur": 1.7,
+      "kb": 146.5,
+      "cls": "mage",
+      "kind": "skill",
+      "label": "魔法師 技能",
+      "beat": {
+        "kind": "cast",
+        "style": "fire",
+        "big": true,
+        "two_handed": true,
+        "windup": 0.315,
+        "release": 0.63,
+        "flight": 0.3,
+        "hits": [
+          0.93
+        ],
+        "loop_from": 0.693
+      },
+      "sfx": [
+        "magic_charge",
+        "magic_burst",
+        "impact_magic"
+      ],
+      "layers": [
+        {
+          "name": "magic_charge",
+          "at": 0.0,
+          "gain": 0.85
+        },
+        {
+          "name": "magic_burst",
+          "at": 0.63,
+          "gain": 1.0
+        },
+        {
+          "name": "impact_magic",
+          "at": 0.93,
+          "gain": 1.0
+        }
+      ]
+    },
+    "atk_archer": {
+      "file": "assets/sfx/atk_archer.wav",
+      "dur": 1.328,
+      "kb": 114.4,
+      "cls": "archer",
+      "kind": "attack",
+      "label": "弓箭手 普攻",
+      "beat": {
+        "kind": "bow",
+        "shots": 1,
+        "per": 0.78,
+        "draw": [
+          0.031
+        ],
+        "draw_dur": 0.187,
+        "release": [
+          0.468
+        ],
+        "flight": 0.25,
+        "hits": [
+          0.718
+        ],
+        "loop_from": 0.515
+      },
+      "sfx": [
+        "bow_draw",
+        "bow_release",
+        "impact_arrow"
+      ],
+      "layers": [
+        {
+          "name": "bow_draw",
+          "at": 0.031,
+          "gain": 0.78
+        },
+        {
+          "name": "bow_release",
+          "at": 0.468,
+          "gain": 1.0
+        },
+        {
+          "name": "impact_arrow",
+          "at": 0.718,
+          "gain": 1.0
+        }
+      ]
+    },
+    "skill_archer": {
+      "file": "assets/sfx/skill_archer.wav",
+      "dur": 2.888,
+      "kb": 248.8,
+      "cls": "archer",
+      "kind": "skill",
+      "label": "弓箭手 技能",
+      "beat": {
+        "kind": "bow",
+        "shots": 3,
+        "per": 0.78,
+        "draw": [
+          0.031,
+          0.811,
+          1.591
+        ],
+        "draw_dur": 0.187,
+        "release": [
+          0.468,
+          1.248,
+          2.028
+        ],
+        "flight": 0.25,
+        "hits": [
+          0.718,
+          1.498,
+          2.278
+        ],
+        "loop_from": 2.075
+      },
+      "sfx": [
+        "bow_draw",
+        "bow_multishot",
+        "impact_arrow",
+        "wind_whoosh"
+      ],
+      "layers": [
+        {
+          "name": "bow_draw",
+          "at": 0.031,
+          "gain": 0.78
+        },
+        {
+          "name": "bow_multishot",
+          "at": 0.468,
+          "gain": 1.0
+        },
+        {
+          "name": "wind_whoosh",
+          "at": 0.518,
+          "gain": 0.35
+        },
+        {
+          "name": "impact_arrow",
+          "at": 0.718,
+          "gain": 1.0
+        },
+        {
+          "name": "impact_arrow",
+          "at": 1.498,
+          "gain": 0.92
+        },
+        {
+          "name": "impact_arrow",
+          "at": 2.278,
+          "gain": 0.92
+        }
+      ]
+    },
+    "atk_magicword": {
+      "file": "assets/sfx/atk_magicword.wav",
+      "dur": 1.618,
+      "kb": 139.4,
+      "cls": "magicword",
+      "kind": "attack",
+      "label": "魔劍士 普攻",
+      "beat": {
+        "kind": "melee",
+        "style": "magic",
+        "combo": 2,
+        "windup": 0.18600000000000003,
+        "release": 0.248,
+        "hits": [
+          0.248,
+          0.868
+        ],
+        "loop_from": 0.905
+      },
+      "sfx": [
+        "swing_blade",
+        "swing_magic",
+        "impact_flesh",
+        "impact_magic"
+      ],
+      "layers": [
+        {
+          "name": "swing_blade",
+          "at": 0.148,
+          "gain": 0.85
+        },
+        {
+          "name": "swing_magic",
+          "at": 0.148,
+          "gain": 0.85
+        },
+        {
+          "name": "impact_flesh",
+          "at": 0.248,
+          "gain": 1.0
+        },
+        {
+          "name": "impact_magic",
+          "at": 0.248,
+          "gain": 1.0
+        },
+        {
+          "name": "swing_blade",
+          "at": 0.768,
+          "gain": 0.78
+        },
+        {
+          "name": "swing_magic",
+          "at": 0.768,
+          "gain": 0.78
+        },
+        {
+          "name": "impact_flesh",
+          "at": 0.868,
+          "gain": 0.92
+        },
+        {
+          "name": "impact_magic",
+          "at": 0.868,
+          "gain": 0.92
+        }
+      ]
+    },
+    "skill_magicword": {
+      "file": "assets/sfx/skill_magicword.wav",
+      "dur": 1.7,
+      "kb": 146.5,
+      "cls": "magicword",
+      "kind": "skill",
+      "label": "魔劍士 技能",
+      "beat": {
+        "kind": "cast",
+        "style": "orge",
+        "big": true,
+        "two_handed": true,
+        "windup": 0.315,
+        "release": 0.63,
+        "flight": 0.3,
+        "hits": [
+          0.93
+        ],
+        "loop_from": 0.693
+      },
+      "sfx": [
+        "magic_charge",
+        "swing_magic",
+        "impact_magic",
+        "swing_blade",
+        "impact_flesh",
+        "magic_burst"
+      ],
+      "layers": [
+        {
+          "name": "magic_charge",
+          "at": 0.0,
+          "gain": 0.85
+        },
+        {
+          "name": "magic_burst",
+          "at": 0.63,
+          "gain": 1.0
+        },
+        {
+          "name": "swing_magic",
+          "at": 0.83,
+          "gain": 0.85
+        },
+        {
+          "name": "swing_blade",
+          "at": 0.83,
+          "gain": 0.85
+        },
+        {
+          "name": "impact_magic",
+          "at": 0.93,
+          "gain": 1.0
+        },
+        {
+          "name": "impact_flesh",
+          "at": 0.93,
+          "gain": 1.0
+        }
+      ]
+    },
+    "atk_priest": {
+      "file": "assets/sfx/atk_priest.wav",
+      "dur": 1.442,
+      "kb": 124.2,
+      "cls": "priest",
+      "kind": "attack",
+      "label": "聖導師 普攻",
+      "beat": {
+        "kind": "cast",
+        "style": "holy",
+        "big": false,
+        "two_handed": true,
+        "windup": 0.216,
+        "release": 0.432,
+        "flight": 0.06,
+        "hits": [
+          0.492
+        ],
+        "loop_from": 0.475
+      },
+      "sfx": [
+        "swing_holy",
+        "impact_holy"
+      ],
+      "layers": [
+        {
+          "name": "swing_holy",
+          "at": 0.392,
+          "gain": 0.85
+        },
+        {
+          "name": "impact_holy",
+          "at": 0.492,
+          "gain": 1.0
+        }
+      ]
+    },
+    "skill_priest": {
+      "file": "assets/sfx/skill_priest.wav",
+      "dur": 2.38,
+      "kb": 205.0,
+      "cls": "priest",
+      "kind": "skill",
+      "label": "聖導師 技能",
+      "beat": {
+        "kind": "cast",
+        "style": "buff",
+        "big": true,
+        "two_handed": true,
+        "windup": 0.315,
+        "release": 0.63,
+        "flight": 0.06,
+        "hits": [
+          0.69
+        ],
+        "loop_from": 0.693
+      },
+      "sfx": [
+        "magic_charge",
+        "heal_chime",
+        "impact_holy"
+      ],
+      "layers": [
+        {
+          "name": "magic_charge",
+          "at": 0.0,
+          "gain": 0.85
+        },
+        {
+          "name": "heal_chime",
+          "at": 0.63,
+          "gain": 1.0
+        },
+        {
+          "name": "impact_holy",
+          "at": 0.69,
+          "gain": 1.0
+        }
+      ]
+    },
+    "atk_gunner": {
+      "file": "assets/sfx/atk_gunner.wav",
+      "dur": 1.398,
+      "kb": 120.5,
+      "cls": "gunner",
+      "kind": "attack",
+      "label": "星紫魔導砲 普攻",
+      "beat": {
+        "kind": "cast",
+        "style": "fire",
+        "big": false,
+        "two_handed": false,
+        "windup": 0.216,
+        "release": 0.432,
+        "flight": 0.216,
+        "hits": [
+          0.648
+        ],
+        "loop_from": 0.475
+      },
+      "sfx": [
+        "magic_fire",
+        "magic_burst",
+        "impact_magic"
+      ],
+      "layers": [
+        {
+          "name": "magic_fire",
+          "at": 0.332,
+          "gain": 0.95
+        },
+        {
+          "name": "magic_burst",
+          "at": 0.432,
+          "gain": 0.55
+        },
+        {
+          "name": "impact_magic",
+          "at": 0.648,
+          "gain": 1.0
+        }
+      ]
+    },
+    "skill_gunner": {
+      "file": "assets/sfx/skill_gunner.wav",
+      "dur": 1.7,
+      "kb": 146.5,
+      "cls": "gunner",
+      "kind": "skill",
+      "label": "星紫魔導砲 技能",
+      "beat": {
+        "kind": "cast",
+        "style": "fire",
+        "big": true,
+        "two_handed": true,
+        "windup": 0.315,
+        "release": 0.63,
+        "flight": 0.3,
+        "hits": [
+          0.93
+        ],
+        "loop_from": 0.693
+      },
+      "sfx": [
+        "magic_charge",
+        "magic_burst",
+        "magic_fire",
+        "impact_magic"
+      ],
+      "layers": [
+        {
+          "name": "magic_charge",
+          "at": 0.0,
+          "gain": 0.85
+        },
+        {
+          "name": "magic_fire",
+          "at": 0.57,
+          "gain": 0.8
+        },
+        {
+          "name": "magic_burst",
+          "at": 0.63,
+          "gain": 1.0
+        },
+        {
+          "name": "impact_magic",
+          "at": 0.93,
+          "gain": 1.0
+        }
+      ]
+    },
+    "hurt_swordsman": {
+      "file": "assets/sfx/hurt_swordsman.wav",
+      "dur": 0.3,
+      "kb": 25.9,
+      "cls": "swordsman",
+      "kind": "hurt",
+      "label": "劍士 受擊"
+    },
+    "die_swordsman": {
+      "file": "assets/sfx/die_swordsman.wav",
+      "dur": 1.0,
+      "kb": 86.2,
+      "cls": "swordsman",
+      "kind": "death",
+      "label": "劍士 死亡"
+    },
+    "hurt_mage": {
+      "file": "assets/sfx/hurt_mage.wav",
+      "dur": 0.3,
+      "kb": 25.9,
+      "cls": "mage",
+      "kind": "hurt",
+      "label": "魔法師 受擊"
+    },
+    "die_mage": {
+      "file": "assets/sfx/die_mage.wav",
+      "dur": 1.0,
+      "kb": 86.2,
+      "cls": "mage",
+      "kind": "death",
+      "label": "魔法師 死亡"
+    },
+    "hurt_archer": {
+      "file": "assets/sfx/hurt_archer.wav",
+      "dur": 0.3,
+      "kb": 25.9,
+      "cls": "archer",
+      "kind": "hurt",
+      "label": "弓箭手 受擊"
+    },
+    "die_archer": {
+      "file": "assets/sfx/die_archer.wav",
+      "dur": 1.0,
+      "kb": 86.2,
+      "cls": "archer",
+      "kind": "death",
+      "label": "弓箭手 死亡"
+    },
+    "hurt_magicword": {
+      "file": "assets/sfx/hurt_magicword.wav",
+      "dur": 0.3,
+      "kb": 25.9,
+      "cls": "magicword",
+      "kind": "hurt",
+      "label": "魔劍士 受擊"
+    },
+    "die_magicword": {
+      "file": "assets/sfx/die_magicword.wav",
+      "dur": 1.0,
+      "kb": 86.2,
+      "cls": "magicword",
+      "kind": "death",
+      "label": "魔劍士 死亡"
+    },
+    "hurt_priest": {
+      "file": "assets/sfx/hurt_priest.wav",
+      "dur": 0.3,
+      "kb": 25.9,
+      "cls": "priest",
+      "kind": "hurt",
+      "label": "聖導師 受擊"
+    },
+    "die_priest": {
+      "file": "assets/sfx/die_priest.wav",
+      "dur": 1.0,
+      "kb": 86.2,
+      "cls": "priest",
+      "kind": "death",
+      "label": "聖導師 死亡"
+    },
+    "mob_growl": {
+      "file": "assets/sfx/mob_growl.wav",
+      "dur": 0.9,
+      "kb": 77.6,
+      "kind": "mob",
+      "label": "怪物吼"
+    },
+    "mob_growl_big": {
+      "file": "assets/sfx/mob_growl_big.wav",
+      "dur": 1.15,
+      "kb": 99.1,
+      "kind": "mob",
+      "label": "首領吼"
+    },
+    "mob_hit": {
+      "file": "assets/sfx/mob_hit.wav",
+      "dur": 0.42,
+      "kb": 36.2,
+      "kind": "mob",
+      "label": "怪物受擊"
+    },
+    "mob_hit_big": {
+      "file": "assets/sfx/mob_hit_big.wav",
+      "dur": 0.55,
+      "kb": 47.4,
+      "kind": "mob",
+      "label": "首領受擊"
+    },
+    "mob_die": {
+      "file": "assets/sfx/mob_die.wav",
+      "dur": 1.0,
+      "kb": 86.2,
+      "kind": "mob",
+      "label": "怪物死亡"
+    },
+    "mob_die_big": {
+      "file": "assets/sfx/mob_die_big.wav",
+      "dur": 1.2,
+      "kb": 103.4,
+      "kind": "mob",
+      "label": "首領死亡"
+    },
+    "ui_select": {
+      "file": "assets/sfx/ui_select.wav",
+      "dur": 0.16,
+      "kb": 13.8,
+      "kind": "ui",
+      "label": "選擇"
+    },
+    "ui_ok": {
+      "file": "assets/sfx/ui_ok.wav",
+      "dur": 0.5,
+      "kb": 43.1,
+      "kind": "ui",
+      "label": "確定"
+    },
+    "levelup": {
+      "file": "assets/sfx/levelup.wav",
+      "dur": 1.85,
+      "kb": 159.4,
+      "kind": "ui",
+      "label": "升級"
+    },
+    "jump": {
+      "file": "assets/sfx/jump.wav",
+      "dur": 0.3,
+      "kb": 25.9,
+      "kind": "fx",
+      "label": "跳躍"
+    },
+    "land": {
+      "file": "assets/sfx/land.wav",
+      "dur": 0.35,
+      "kb": 30.2,
+      "kind": "fx",
+      "label": "落地"
+    },
+    "hurt_gunner": {
+      "file": "assets/sfx/hurt_gunner.wav",
+      "dur": 0.3,
+      "kb": 25.9,
+      "cls": "gunner",
+      "kind": "hurt",
+      "label": "星紫魔導砲 受擊"
+    },
+    "die_gunner": {
+      "file": "assets/sfx/die_gunner.wav",
+      "dur": 1.0,
+      "kb": 86.2,
+      "cls": "gunner",
+      "kind": "death",
+      "label": "星紫魔導砲 死亡"
+    },
+    "atk_boss-purple-bat": {
+      "file": "assets/sfx/atk_boss-purple-bat.wav",
+      "dur": 0.95,
+      "kb": 81.9,
+      "cls": "boss-purple-bat",
+      "kind": "attack",
+      "label": "紫翼蝙蝠 專屬攻擊"
+    },
+    "skill_boss-purple-bat": {
+      "file": "assets/sfx/skill_boss-purple-bat.wav",
+      "dur": 2.2,
+      "kb": 189.5,
+      "cls": "boss-purple-bat",
+      "kind": "skill",
+      "label": "紫翼蝙蝠 專屬技能"
+    },
+    "hurt_boss-purple-bat": {
+      "file": "assets/sfx/mob_hit_big.wav",
+      "dur": 0.55,
+      "kb": 47.4,
+      "cls": "boss-purple-bat",
+      "kind": "hit",
+      "label": "紫翼蝙蝠 受擊"
+    },
+    "die_boss-purple-bat": {
+      "file": "assets/sfx/mob_die_big.wav",
+      "dur": 1.2,
+      "kb": 103.4,
+      "cls": "boss-purple-bat",
+      "kind": "death",
+      "label": "紫翼蝙蝠 倒下"
+    },
+    "atk_boss-ember-dragon": {
+      "file": "assets/sfx/atk_boss-ember-dragon.wav",
+      "dur": 0.95,
+      "kb": 81.9,
+      "cls": "boss-ember-dragon",
+      "kind": "attack",
+      "label": "赤焰幼龍 專屬攻擊"
+    },
+    "skill_boss-ember-dragon": {
+      "file": "assets/sfx/skill_boss-ember-dragon.wav",
+      "dur": 2.2,
+      "kb": 189.5,
+      "cls": "boss-ember-dragon",
+      "kind": "skill",
+      "label": "赤焰幼龍 專屬技能"
+    },
+    "hurt_boss-ember-dragon": {
+      "file": "assets/sfx/mob_hit_big.wav",
+      "dur": 0.55,
+      "kb": 47.4,
+      "cls": "boss-ember-dragon",
+      "kind": "hit",
+      "label": "赤焰幼龍 受擊"
+    },
+    "die_boss-ember-dragon": {
+      "file": "assets/sfx/mob_die_big.wav",
+      "dur": 1.2,
+      "kb": 103.4,
+      "cls": "boss-ember-dragon",
+      "kind": "death",
+      "label": "赤焰幼龍 倒下"
+    },
+    "atk_boss-moss-golem": {
+      "file": "assets/sfx/atk_boss-moss-golem.wav",
+      "dur": 0.95,
+      "kb": 81.9,
+      "cls": "boss-moss-golem",
+      "kind": "attack",
+      "label": "苔岩巨像 專屬攻擊"
+    },
+    "skill_boss-moss-golem": {
+      "file": "assets/sfx/skill_boss-moss-golem.wav",
+      "dur": 2.2,
+      "kb": 189.5,
+      "cls": "boss-moss-golem",
+      "kind": "skill",
+      "label": "苔岩巨像 專屬技能"
+    },
+    "hurt_boss-moss-golem": {
+      "file": "assets/sfx/mob_hit_big.wav",
+      "dur": 0.55,
+      "kb": 47.4,
+      "cls": "boss-moss-golem",
+      "kind": "hit",
+      "label": "苔岩巨像 受擊"
+    },
+    "die_boss-moss-golem": {
+      "file": "assets/sfx/mob_die_big.wav",
+      "dur": 1.2,
+      "kb": 103.4,
+      "cls": "boss-moss-golem",
+      "kind": "death",
+      "label": "苔岩巨像 倒下"
+    },
+    "atk_boss-green-slime": {
+      "file": "assets/sfx/atk_boss-green-slime.wav",
+      "dur": 0.95,
+      "kb": 81.9,
+      "cls": "boss-green-slime",
+      "kind": "attack",
+      "label": "綠史萊姆 專屬攻擊"
+    },
+    "skill_boss-green-slime": {
+      "file": "assets/sfx/skill_boss-green-slime.wav",
+      "dur": 2.2,
+      "kb": 189.5,
+      "cls": "boss-green-slime",
+      "kind": "skill",
+      "label": "綠史萊姆 專屬技能"
+    },
+    "hurt_boss-green-slime": {
+      "file": "assets/sfx/mob_hit_big.wav",
+      "dur": 0.55,
+      "kb": 47.4,
+      "cls": "boss-green-slime",
+      "kind": "hit",
+      "label": "綠史萊姆 受擊"
+    },
+    "die_boss-green-slime": {
+      "file": "assets/sfx/mob_die_big.wav",
+      "dur": 1.2,
+      "kb": 103.4,
+      "cls": "boss-green-slime",
+      "kind": "death",
+      "label": "綠史萊姆 倒下"
+    },
+    "atk_boss-mushroom-sprite": {
+      "file": "assets/sfx/atk_boss-mushroom-sprite.wav",
+      "dur": 0.95,
+      "kb": 81.9,
+      "cls": "boss-mushroom-sprite",
+      "kind": "attack",
+      "label": "蘑菇精 專屬攻擊"
+    },
+    "skill_boss-mushroom-sprite": {
+      "file": "assets/sfx/skill_boss-mushroom-sprite.wav",
+      "dur": 2.2,
+      "kb": 189.5,
+      "cls": "boss-mushroom-sprite",
+      "kind": "skill",
+      "label": "蘑菇精 專屬技能"
+    },
+    "hurt_boss-mushroom-sprite": {
+      "file": "assets/sfx/mob_hit_big.wav",
+      "dur": 0.55,
+      "kb": 47.4,
+      "cls": "boss-mushroom-sprite",
+      "kind": "hit",
+      "label": "蘑菇精 受擊"
+    },
+    "die_boss-mushroom-sprite": {
+      "file": "assets/sfx/mob_die_big.wav",
+      "dur": 1.2,
+      "kb": 103.4,
+      "cls": "boss-mushroom-sprite",
+      "kind": "death",
+      "label": "蘑菇精 倒下"
+    },
+    "atk_boss-flame-boar": {
+      "file": "assets/sfx/atk_boss-flame-boar.wav",
+      "dur": 0.95,
+      "kb": 81.9,
+      "cls": "boss-flame-boar",
+      "kind": "attack",
+      "label": "火焰野豬 專屬攻擊"
+    },
+    "skill_boss-flame-boar": {
+      "file": "assets/sfx/skill_boss-flame-boar.wav",
+      "dur": 2.2,
+      "kb": 189.5,
+      "cls": "boss-flame-boar",
+      "kind": "skill",
+      "label": "火焰野豬 專屬技能"
+    },
+    "hurt_boss-flame-boar": {
+      "file": "assets/sfx/mob_hit_big.wav",
+      "dur": 0.55,
+      "kb": 47.4,
+      "cls": "boss-flame-boar",
+      "kind": "hit",
+      "label": "火焰野豬 受擊"
+    },
+    "die_boss-flame-boar": {
+      "file": "assets/sfx/mob_die_big.wav",
+      "dur": 1.2,
+      "kb": 103.4,
+      "cls": "boss-flame-boar",
+      "kind": "death",
+      "label": "火焰野豬 倒下"
+    },
+    "atk_boss-goblin": {
+      "file": "assets/sfx/atk_boss-goblin.wav",
+      "dur": 0.95,
+      "kb": 81.9,
+      "cls": "boss-goblin",
+      "kind": "attack",
+      "label": "哥布林 專屬攻擊"
+    },
+    "skill_boss-goblin": {
+      "file": "assets/sfx/skill_boss-goblin.wav",
+      "dur": 2.2,
+      "kb": 189.5,
+      "cls": "boss-goblin",
+      "kind": "skill",
+      "label": "哥布林 專屬技能"
+    },
+    "hurt_boss-goblin": {
+      "file": "assets/sfx/mob_hit_big.wav",
+      "dur": 0.55,
+      "kb": 47.4,
+      "cls": "boss-goblin",
+      "kind": "hit",
+      "label": "哥布林 受擊"
+    },
+    "die_boss-goblin": {
+      "file": "assets/sfx/mob_die_big.wav",
+      "dur": 1.2,
+      "kb": 103.4,
+      "cls": "boss-goblin",
+      "kind": "death",
+      "label": "哥布林 倒下"
+    },
+    "atk_boss-skeleton-warrior": {
+      "file": "assets/sfx/atk_boss-skeleton-warrior.wav",
+      "dur": 0.95,
+      "kb": 81.9,
+      "cls": "boss-skeleton-warrior",
+      "kind": "attack",
+      "label": "骷髏戰士 專屬攻擊"
+    },
+    "skill_boss-skeleton-warrior": {
+      "file": "assets/sfx/skill_boss-skeleton-warrior.wav",
+      "dur": 2.2,
+      "kb": 189.5,
+      "cls": "boss-skeleton-warrior",
+      "kind": "skill",
+      "label": "骷髏戰士 專屬技能"
+    },
+    "hurt_boss-skeleton-warrior": {
+      "file": "assets/sfx/mob_hit_big.wav",
+      "dur": 0.55,
+      "kb": 47.4,
+      "cls": "boss-skeleton-warrior",
+      "kind": "hit",
+      "label": "骷髏戰士 受擊"
+    },
+    "die_boss-skeleton-warrior": {
+      "file": "assets/sfx/mob_die_big.wav",
+      "dur": 1.2,
+      "kb": 103.4,
+      "cls": "boss-skeleton-warrior",
+      "kind": "death",
+      "label": "骷髏戰士 倒下"
+    },
+    "atk_boss-pink-rabbit": {
+      "file": "assets/sfx/atk_boss-pink-rabbit.wav",
+      "dur": 3.0,
+      "kb": 258.4,
+      "cls": "boss-pink-rabbit",
+      "kind": "attack",
+      "label": "粉兔 專屬攻擊"
+    },
+    "skill_boss-pink-rabbit": {
+      "file": "assets/sfx/skill_boss-pink-rabbit.wav",
+      "dur": 2.2,
+      "kb": 189.5,
+      "cls": "boss-pink-rabbit",
+      "kind": "skill",
+      "label": "粉兔 專屬技能"
+    },
+    "hurt_boss-pink-rabbit": {
+      "file": "assets/sfx/mob_hit_big.wav",
+      "dur": 0.55,
+      "kb": 47.4,
+      "cls": "boss-pink-rabbit",
+      "kind": "hit",
+      "label": "粉兔 受擊"
+    },
+    "die_boss-pink-rabbit": {
+      "file": "assets/sfx/mob_die_big.wav",
+      "dur": 1.2,
+      "kb": 103.4,
+      "cls": "boss-pink-rabbit",
+      "kind": "death",
+      "label": "粉兔 倒下"
+    },
+    "atk_boss-cyclops": {
+      "file": "assets/sfx/atk_boss-cyclops.wav",
+      "dur": 0.95,
+      "kb": 81.9,
+      "cls": "boss-cyclops",
+      "kind": "attack",
+      "label": "紫色獨眼怪 專屬攻擊"
+    },
+    "skill_boss-cyclops": {
+      "file": "assets/sfx/skill_boss-cyclops.wav",
+      "dur": 2.2,
+      "kb": 189.5,
+      "cls": "boss-cyclops",
+      "kind": "skill",
+      "label": "紫色獨眼怪 專屬技能"
+    },
+    "hurt_boss-cyclops": {
+      "file": "assets/sfx/mob_hit_big.wav",
+      "dur": 0.55,
+      "kb": 47.4,
+      "cls": "boss-cyclops",
+      "kind": "hit",
+      "label": "紫色獨眼怪 受擊"
+    },
+    "die_boss-cyclops": {
+      "file": "assets/sfx/mob_die_big.wav",
+      "dur": 1.2,
+      "kb": 103.4,
+      "cls": "boss-cyclops",
+      "kind": "death",
+      "label": "紫色獨眼怪 倒下"
+    },
+    "atk_boss-mimic": {
+      "file": "assets/sfx/atk_boss-mimic.wav",
+      "dur": 0.95,
+      "kb": 81.9,
+      "cls": "boss-mimic",
+      "kind": "attack",
+      "label": "寶箱怪 專屬攻擊"
+    },
+    "skill_boss-mimic": {
+      "file": "assets/sfx/skill_boss-mimic.wav",
+      "dur": 2.2,
+      "kb": 189.5,
+      "cls": "boss-mimic",
+      "kind": "skill",
+      "label": "寶箱怪 專屬技能"
+    },
+    "hurt_boss-mimic": {
+      "file": "assets/sfx/mob_hit_big.wav",
+      "dur": 0.55,
+      "kb": 47.4,
+      "cls": "boss-mimic",
+      "kind": "hit",
+      "label": "寶箱怪 受擊"
+    },
+    "die_boss-mimic": {
+      "file": "assets/sfx/mob_die_big.wav",
+      "dur": 1.2,
+      "kb": 103.4,
+      "cls": "boss-mimic",
+      "kind": "death",
+      "label": "寶箱怪 倒下"
+    },
+    "atk_boss-black-cat": {
+      "file": "assets/sfx/atk_boss-black-cat.wav",
+      "dur": 0.95,
+      "kb": 81.9,
+      "cls": "boss-black-cat",
+      "kind": "attack",
+      "label": "黑貓 專屬攻擊"
+    },
+    "skill_boss-black-cat": {
+      "file": "assets/sfx/skill_boss-black-cat.wav",
+      "dur": 2.2,
+      "kb": 189.5,
+      "cls": "boss-black-cat",
+      "kind": "skill",
+      "label": "黑貓 專屬技能"
+    },
+    "hurt_boss-black-cat": {
+      "file": "assets/sfx/mob_hit_big.wav",
+      "dur": 0.55,
+      "kb": 47.4,
+      "cls": "boss-black-cat",
+      "kind": "hit",
+      "label": "黑貓 受擊"
+    },
+    "die_boss-black-cat": {
+      "file": "assets/sfx/mob_die_big.wav",
+      "dur": 1.2,
+      "kb": 103.4,
+      "cls": "boss-black-cat",
+      "kind": "death",
+      "label": "黑貓 倒下"
+    },
+    "atk_starlight-mage": {
+      "file": "assets/sfx/atk_starlight-mage.wav",
+      "dur": 1.0,
+      "kb": 172.3,
+      "cls": "starlight-mage",
+      "kind": "attack",
+      "label": "暗黑版EVA・紫夜追蹤彈單手揮杖三米爆裂",
+      "synthesis": "synthesized stereo whoosh, cat-like glissando and impact; no recorded animal audio"
+    },
+    "hurt_starlight-mage": {
+      "file": "assets/sfx/hurt_mage.wav",
+      "dur": 0.3,
+      "kb": 25.9,
+      "cls": "starlight-mage",
+      "kind": "hit",
+      "label": "暗黑版EVA 受擊"
+    },
+    "die_starlight-mage": {
+      "file": "assets/sfx/die_mage.wav",
+      "dur": 1.0,
+      "kb": 86.2,
+      "cls": "starlight-mage",
+      "kind": "death",
+      "label": "暗黑版EVA 死亡"
+    },
+    "skill1_starlight-mage": {
+      "file": "assets/sfx/skill1_starlight-mage.wav",
+      "dur": 2.4,
+      "kb": 413.5,
+      "cls": "starlight-mage",
+      "kind": "skill",
+      "label": "暗黑版EVA・一轉四向八貓兩米慢速衝撞",
+      "synthesis": "synthesized stereo whoosh, cat-like glissando and impact; no recorded animal audio"
+    },
+    "skill2_starlight-mage": {
+      "file": "assets/sfx/skill2_starlight-mage.wav",
+      "dur": 2.8,
+      "kb": 482.4,
+      "cls": "starlight-mage",
+      "kind": "skill",
+      "label": "暗黑版EVA・二轉四黑貓兩步起跳四向三米裂爪",
+      "synthesis": "synthesized stereo whoosh, cat-like glissando and impact; no recorded animal audio"
+    },
+    "skill3_starlight-mage": {
+      "file": "assets/sfx/skill3_starlight-mage.wav",
+      "dur": 4.8,
+      "kb": 826.9,
+      "cls": "starlight-mage",
+      "kind": "skill",
+      "label": "暗黑版EVA・三轉終極黑貓撕咬裂爪召喚",
+      "synthesis": "synthesized stereo whoosh, cat-like glissando and impact; no recorded animal audio"
+    },
+    "meow_starlight-mage": {
+      "file": "assets/sfx/meow_starlight-mage.mp3",
+      "dur": 0.528,
+      "kb": 21.7,
+      "cls": "starlight-mage",
+      "kind": "skill",
+      "label": "終極黑貓・真實貓叫（CC0）",
+      "internal": true,
+      "license": "CC0 1.0",
+      "author": "Joseph Sardin",
+      "source": "https://bigsoundbank.com/little-meow-of-a-cat-s0494.html",
+      "recording": "Little Meow of a Cat #1, sound 0494; real studio cat recording"
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "class": "priest",
+  "design": "曦光聖導師",
+  "master": "blender\\priest.blend",
+  "file": "assets\\priest\\hero.glb",
+  "bytes": 1978872,
+  "vertices": 18066,
+  "triangles": 18864,
+  "bones": [
+    "hips",
+    "spine",
+    "chest",
+    "neck",
+    "head",
+    "shoulderL",
+    "upperArmL",
+    "lowerArmL",
+    "handL",
+    "shoulderR",
+    "upperArmR",
+    "lowerArmR",
+    "handR",
+    "thighL",
+    "shinL",
+    "footL",
+    "toeL",
+    "thighR",
+    "shinR",
+    "footR",
+    "toeR"
+  ],
+  "materials": [
+    "priest_Hero_PBR"
+  ],
+  "actions": {
+    "idle": 2.6,
+    "walk": 1.6,
+    "attack": 0.72,
+    "skill": 1.05,
+    "hit": 0.34,
+    "death": 1.25,
+    "victory": 1.9
+  },
+  "beats": {
+    "attack": {
+      "kind": "cast",
+      "style": "holy",
+      "big": false,
+      "two_handed": true,
+      "windup": 0.216,
+      "release": 0.432,
+      "flight": 0.06,
+      "hits": [
+        0.492
+      ],
+      "loop_from": 0.475
+    },
+    "skill": {
+      "kind": "cast",
+      "style": "buff",
+      "big": true,
+      "two_handed": true,
+      "windup": 0.315,
+      "release": 0.63,
+      "flight": 0.06,
+      "hits": [
+        0.69
+      ],
+      "loop_from": 0.693
+    }
+  },
+  "anim_stamp": "df4dcf1b2b93",
+  "anim_version": "2026.12",
+  "source": "Anime Angel Girl"
+}

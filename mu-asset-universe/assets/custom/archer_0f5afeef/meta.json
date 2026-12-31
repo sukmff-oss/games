@@ -1,0 +1,187 @@
+{
+  "zh": "弓箭手",
+  "en": "Archer",
+  "tag": "射程最遠・多重箭雨",
+  "weapon": "長弓 + 箭袋",
+  "atk_sfx": "bow_draw,bow_release,impact_arrow",
+  "skill_sfx": "bow_draw,bow_multishot,impact_arrow,wind_whoosh",
+  "color": "jade",
+  "key": "archer_0f5afeef",
+  "sfx_key": "archer",
+  "custom": true,
+  "source_label": "綠",
+  "file": "assets/custom/archer_0f5afeef/model.glb",
+  "thumb": "assets/custom/archer_0f5afeef/source.png",
+  "tint": {
+    "hair_green": [
+      0.1176,
+      0.2353,
+      0.1176
+    ],
+    "jade": [
+      0.1569,
+      0.6667,
+      0.3529
+    ],
+    "leaf": [
+      0.4401,
+      0.84,
+      0.4383
+    ],
+    "leather": [
+      0.2314,
+      0.44,
+      0.3116
+    ],
+    "moss": [
+      0.0635,
+      0.4,
+      0.1929
+    ],
+    "skin": [
+      0.9314,
+      0.8725,
+      0.7549
+    ],
+    "skin_dark": [
+      0.6892,
+      0.6379,
+      0.5351
+    ]
+  },
+  "tint_report": {
+    "cls": "archer",
+    "image": {
+      "format": "png",
+      "width": 128,
+      "height": 200,
+      "bytes": 548
+    },
+    "skin": true,
+    "hair": true,
+    "picks": {
+      "main": [
+        0.1568627450980374,
+        0.6666666666666241,
+        0.3529411764705558
+      ],
+      "sub": [
+        0.7843137254902818,
+        0.9019607843137909,
+        0.4705882352941414
+      ],
+      "trim": null
+    },
+    "clusters": [
+      [
+        [
+          0.1568627450980374,
+          0.6666666666666241,
+          0.3529411764705558
+        ],
+        0.2
+      ],
+      [
+        [
+          0.9313725490196584,
+          0.8725490196079561,
+          0.754901960784492
+        ],
+        0.4
+      ],
+      [
+        [
+          0.11764705882353535,
+          0.2352941176470707,
+          0.11764705882353535
+        ],
+        0.2
+      ],
+      [
+        [
+          0.7843137254902818,
+          0.9019607843137909,
+          0.4705882352941414
+        ],
+        0.2
+      ]
+    ],
+    "keys": {
+      "jade": "image:main",
+      "moss": "image:main·dark",
+      "leaf": "image:accent",
+      "leather": "image:main·muted",
+      "skin": "image:skin",
+      "skin_dark": "image:skin·dark",
+      "hair_green": "image:hair"
+    }
+  },
+  "image": {
+    "format": "png",
+    "width": 128,
+    "height": 200,
+    "bytes": 548
+  },
+  "accent": "#49c07a",
+  "generated": "2026-12-31 07:57:36",
+  "build_s": 0.23,
+  "verts": 8745,
+  "tris": 7450,
+  "prims": 23,
+  "materials": 23,
+  "textures": 17,
+  "anims": {
+    "idle": 2.6,
+    "walk": 1.6,
+    "attack": 0.78,
+    "skill": 2.34,
+    "hit": 0.34,
+    "death": 1.25,
+    "victory": 1.9
+  },
+  "bytes": 1083868,
+  "anim_stamp": "5855f3e4cbdf",
+  "anim_version": "2026.12",
+  "beats": {
+    "attack": {
+      "kind": "bow",
+      "shots": 1,
+      "per": 0.78,
+      "draw": [
+        0.031
+      ],
+      "draw_dur": 0.187,
+      "release": [
+        0.468
+      ],
+      "flight": 0.25,
+      "hits": [
+        0.718
+      ],
+      "loop_from": 0.515
+    },
+    "skill": {
+      "kind": "bow",
+      "shots": 3,
+      "per": 0.78,
+      "draw": [
+        0.031,
+        0.811,
+        1.591
+      ],
+      "draw_dur": 0.187,
+      "release": [
+        0.468,
+        1.248,
+        2.028
+      ],
+      "flight": 0.25,
+      "hits": [
+        0.718,
+        1.498,
+        2.278
+      ],
+      "loop_from": 2.075
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "zh": "聖導師",
+  "en": "Priest",
+  "tag": "治療隊友・組隊核心",
+  "weapon": "聖錫杖 + 聖典",
+  "atk_sfx": "swing_holy,impact_holy",
+  "skill_sfx": "magic_charge,heal_chime,impact_holy",
+  "color": "holy",
+  "key": "priest",
+  "file": "assets/priest/hero.glb",
+  "verts": 18066,
+  "tris": 18864,
+  "prims": 1,
+  "materials": 1,
+  "textures": 2,
+  "anims": {
+    "idle": 2.6,
+    "walk": 1.6,
+    "attack": 0.72,
+    "skill": 1.05,
+    "hit": 0.34,
+    "death": 1.25,
+    "victory": 1.9
+  },
+  "bytes": 1978872,
+  "anim_stamp": "df4dcf1b2b93",
+  "anim_version": "2026.12",
+  "beats": {
+    "attack": {
+      "kind": "cast",
+      "style": "holy",
+      "big": false,
+      "two_handed": true,
+      "windup": 0.216,
+      "release": 0.432,
+      "flight": 0.06,
+      "hits": [
+        0.492
+      ],
+      "loop_from": 0.475
+    },
+    "skill": {
+      "kind": "cast",
+      "style": "buff",
+      "big": true,
+      "two_handed": true,
+      "windup": 0.315,
+      "release": 0.63,
+      "flight": 0.06,
+      "hits": [
+        0.69
+      ],
+      "loop_from": 0.693
+    }
+  },
+  "design": "曦光聖導師",
+  "hero": true,
+  "model_pipeline": "Blender 5.3.1 · source topology/texture + MU 21-bone rig",
+  "source_name": "Anime Angel Girl",
+  "source_page": "https://sukmff-oss.github.io/games/glb-studio-v2.html",
+  "license_note": "CC0（依使用者提供素材頁逐項標示）"
+}

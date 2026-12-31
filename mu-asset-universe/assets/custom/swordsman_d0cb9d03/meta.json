@@ -1,0 +1,69 @@
+{
+  "zh": "劍士",
+  "en": "Swordsman",
+  "tag": "血厚攻高・近戰旋風",
+  "weapon": "長劍 + 塔盾",
+  "atk_sfx": "swing_blade,impact_flesh",
+  "skill_sfx": "swing_blade,wind_whoosh,impact_flesh",
+  "color": "carmine",
+  "key": "swordsman_d0cb9d03",
+  "sfx_key": "swordsman",
+  "custom": true,
+  "source_label": "開關-不换色",
+  "file": "assets/custom/swordsman_d0cb9d03/model.glb",
+  "thumb": "assets/custom/swordsman_d0cb9d03/source.png",
+  "tint": {},
+  "tint_report": {},
+  "image": {
+    "format": "png",
+    "width": 128,
+    "height": 200,
+    "bytes": 548
+  },
+  "accent": "#d94a3a",
+  "generated": "2026-12-31 07:57:39",
+  "build_s": 0.29,
+  "verts": 11407,
+  "tris": 9120,
+  "prims": 25,
+  "materials": 25,
+  "textures": 20,
+  "anims": {
+    "idle": 2.6,
+    "walk": 1.6,
+    "attack": 0.62,
+    "skill": 1.86,
+    "hit": 0.34,
+    "death": 1.25,
+    "victory": 1.9
+  },
+  "bytes": 1297568,
+  "anim_stamp": "db2f9ff36a29",
+  "anim_version": "2026.12",
+  "beats": {
+    "attack": {
+      "kind": "melee",
+      "style": "sword",
+      "combo": 1,
+      "windup": 0.18600000000000003,
+      "release": 0.248,
+      "hits": [
+        0.248
+      ],
+      "loop_from": 0.285
+    },
+    "skill": {
+      "kind": "melee",
+      "style": "sword",
+      "combo": 3,
+      "windup": 0.18600000000000003,
+      "release": 0.248,
+      "hits": [
+        0.248,
+        0.868,
+        1.488
+      ],
+      "loop_from": 1.525
+    }
+  }
+}

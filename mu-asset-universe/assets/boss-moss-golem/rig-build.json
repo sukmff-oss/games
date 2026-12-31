@@ -1,0 +1,63 @@
+{
+  "key": "boss-moss-golem",
+  "source": "assets\\boss-source\\generated\\moss-golem\\model-web-1k.glb",
+  "master": "blender\\boss-moss-golem.blend",
+  "file": "assets\\boss-moss-golem\\model.glb",
+  "bytes": 3359548,
+  "vertices": 29769,
+  "triangles": 48508,
+  "bone_count": 21,
+  "bones": [
+    "hips",
+    "spine",
+    "chest",
+    "neck",
+    "head",
+    "shoulderL",
+    "upperArmL",
+    "lowerArmL",
+    "handL",
+    "thighL",
+    "shinL",
+    "footL",
+    "toeL",
+    "shoulderR",
+    "upperArmR",
+    "lowerArmR",
+    "handR",
+    "thighR",
+    "shinR",
+    "footR",
+    "toeR"
+  ],
+  "rig_method": "21 bones · bone-heat limb skin · rigid skull/torso zones · volume-preserving skin",
+  "actions": {
+    "idle": 2.6,
+    "walk": 1.8,
+    "attack": 0.95,
+    "skill": 2.2,
+    "hit": 0.55,
+    "death": 1.5,
+    "victory": 1.9
+  },
+  "beats": {
+    "attack": {
+      "kind": "boss",
+      "windup": 0.2,
+      "release": 0.28,
+      "hits": [
+        0.48
+      ],
+      "loop_from": 0.65
+    },
+    "skill": {
+      "kind": "boss",
+      "windup": 0.55,
+      "release": 0.78,
+      "hits": [
+        1.18
+      ],
+      "loop_from": 1.6
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "key": "boss-purple-bat",
+  "key_base": "boss",
+  "class": "boss-purple-bat",
+  "sfx_key": "boss-purple-bat",
+  "custom": false,
+  "chibi": true,
+  "boss": true,
+  "boss_key": "purple-bat",
+  "zh": "Q 版 BOSS・紫翼蝙蝠",
+  "en": "Chibi Boss purple-bat",
+  "tag": "原圖復刻 Q 版 BOSS",
+  "weapon": "紫翼音波・蝙蝠旋陣",
+  "design": "Q 版 BOSS・紫翼蝙蝠",
+  "accent": "#74edc2",
+  "color": "custom",
+  "file": "assets/boss-purple-bat/model.glb",
+  "bytes": 2792424,
+  "verts": 28352,
+  "tris": 48720,
+  "prims": 1,
+  "materials": 1,
+  "textures": 3,
+  "anims": {
+    "idle": 2.6,
+    "walk": 1.8,
+    "attack": 0.95,
+    "skill": 2.2,
+    "hit": 0.55,
+    "death": 1.5,
+    "victory": 1.9
+  },
+  "beats": {
+    "attack": {
+      "kind": "boss",
+      "windup": 0.2,
+      "release": 0.28,
+      "hits": [
+        0.48
+      ],
+      "loop_from": 0.65
+    },
+    "skill": {
+      "kind": "boss",
+      "windup": 0.55,
+      "release": 0.78,
+      "hits": [
+        1.18
+      ],
+      "loop_from": 1.6
+    }
+  },
+  "hero": false,
+  "rigged": true,
+  "bone_count": 28,
+  "rig_type": "翼骨／四肢／尾骨",
+  "elements": [
+    "wind",
+    "dark"
+  ],
+  "skill_name": "紫翼音波・蝙蝠旋陣",
+  "skill_duration": 2.2,
+  "fx_class": "boss",
+  "model_pipeline": "Tripo API v3.1 · 50K target · 1K textures · Blender 28-bone bone-heat limb skin + rigid skull/torso zones · volume preservation · seven clips",
+  "source_name": "使用者手繪十二隻 BOSS 原圖",
+  "source_label": "assets/boss-source/completed/purple-bat.png",
+  "license_note": "使用者提供原圖；依其要求建模",
+  "image": {
+    "width": 1024,
+    "height": 1024
+  },
+  "generated": "2026-12-31T04:29:42+08:00",
+  "tripo_task_id": "013d6a35-90e5-4127-9796-2afea8c56b7d",
+  "tripo_source_group": "generated",
+  "review": {
+    "front_side_back": true,
+    "finite_vertices": true,
+    "max_sampled_edge_ratio": 8.4265,
+    "numeric_edge_gate_passed": false,
+    "visual_attack_skill_approved": true,
+    "all_actions_move": true
+  }
+}

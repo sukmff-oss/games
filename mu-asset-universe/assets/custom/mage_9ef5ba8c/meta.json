@@ -1,0 +1,163 @@
+{
+  "zh": "魔法師",
+  "en": "Mage",
+  "tag": "遠程爆發・範圍魔法",
+  "weapon": "魔力法杖",
+  "atk_sfx": "magic_fire,impact_magic",
+  "skill_sfx": "magic_charge,magic_burst,impact_magic",
+  "color": "azure",
+  "key": "mage_9ef5ba8c",
+  "sfx_key": "mage",
+  "custom": true,
+  "source_label": "藍紫",
+  "file": "assets/custom/mage_9ef5ba8c/model.glb",
+  "thumb": "assets/custom/mage_9ef5ba8c/source.png",
+  "tint": {
+    "arcane": [
+      0.1353,
+      0.3644,
+      0.96
+    ],
+    "azure": [
+      0.1569,
+      0.3529,
+      0.8627
+    ],
+    "hair_blue": [
+      0.0784,
+      0.0784,
+      0.1569
+    ],
+    "royal": [
+      0.0518,
+      0.1812,
+      0.5176
+    ],
+    "skin": [
+      0.951,
+      0.8725,
+      0.8275
+    ],
+    "skin_dark": [
+      0.7037,
+      0.6352,
+      0.5959
+    ]
+  },
+  "tint_report": {
+    "cls": "mage",
+    "image": {
+      "format": "png",
+      "width": 128,
+      "height": 200,
+      "bytes": 545
+    },
+    "skin": true,
+    "hair": true,
+    "picks": {
+      "main": [
+        0.1568627450980374,
+        0.3529411764705558,
+        0.8627450980392609
+      ],
+      "sub": null,
+      "trim": null
+    },
+    "clusters": [
+      [
+        [
+          0.1568627450980374,
+          0.3529411764705558,
+          0.8627450980392609
+        ],
+        0.2
+      ],
+      [
+        [
+          0.9509803921569067,
+          0.8725490196079584,
+          0.8274509803922762
+        ],
+        0.4
+      ],
+      [
+        [
+          0.0784313725490187,
+          0.0784313725490187,
+          0.1568627450980374
+        ],
+        0.2
+      ],
+      [
+        [
+          0.6274509803921496,
+          0.3529411764705558,
+          1.0
+        ],
+        0.2
+      ]
+    ],
+    "keys": {
+      "azure": "image:main",
+      "royal": "image:main·dark",
+      "arcane": "image:main·bright",
+      "skin": "image:skin",
+      "skin_dark": "image:skin·dark",
+      "hair_blue": "image:hair"
+    }
+  },
+  "image": {
+    "format": "png",
+    "width": 128,
+    "height": 200,
+    "bytes": 545
+  },
+  "accent": "#4aa8ff",
+  "generated": "2026-12-31 07:57:35",
+  "build_s": 0.22,
+  "verts": 9932,
+  "tris": 8392,
+  "prims": 22,
+  "materials": 22,
+  "textures": 17,
+  "anims": {
+    "idle": 2.6,
+    "walk": 1.6,
+    "attack": 0.72,
+    "skill": 1.05,
+    "hit": 0.34,
+    "death": 1.25,
+    "victory": 1.9
+  },
+  "bytes": 1162788,
+  "anim_stamp": "dfadfd2319c3",
+  "anim_version": "2026.12",
+  "beats": {
+    "attack": {
+      "kind": "cast",
+      "style": "fire",
+      "big": false,
+      "two_handed": false,
+      "windup": 0.216,
+      "release": 0.432,
+      "flight": 0.216,
+      "hits": [
+        0.648
+      ],
+      "loop_from": 0.475
+    },
+    "skill": {
+      "kind": "cast",
+      "style": "fire",
+      "big": true,
+      "two_handed": true,
+      "windup": 0.315,
+      "release": 0.63,
+      "flight": 0.3,
+      "hits": [
+        0.93
+      ],
+      "loop_from": 0.693
+    }
+  }
+}

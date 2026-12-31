@@ -1,0 +1,103 @@
+{
+  "key": "boss-pink-rabbit",
+  "key_base": "boss",
+  "class": "boss-pink-rabbit",
+  "sfx_key": "boss-pink-rabbit",
+  "custom": false,
+  "chibi": true,
+  "boss": true,
+  "boss_key": "pink-rabbit",
+  "zh": "Q 版 BOSS・粉兔",
+  "en": "Chibi Boss pink-rabbit",
+  "tag": "原圖復刻 Q 版 BOSS",
+  "weapon": "聖光星彈",
+  "design": "Q 版 BOSS・粉兔",
+  "accent": "#ffe89a",
+  "color": "custom",
+  "file": "assets/boss-pink-rabbit/model.glb",
+  "bytes": 2430120,
+  "verts": 28045,
+  "tris": 49916,
+  "prims": 1,
+  "materials": 1,
+  "textures": 3,
+  "anims": {
+    "idle": 2.6,
+    "walk": 1.8,
+    "attack": 3.0,
+    "skill": 2.2,
+    "hit": 0.55,
+    "death": 1.5,
+    "victory": 1.9
+  },
+  "beats": {
+    "attack": {
+      "kind": "boss",
+      "windup": 0.25,
+      "release": [
+        0.45,
+        0.7,
+        0.95,
+        1.2,
+        1.45,
+        1.7,
+        1.95,
+        2.2,
+        2.45,
+        2.7
+      ],
+      "hits": [
+        0.63,
+        0.88,
+        1.13,
+        1.38,
+        1.63,
+        1.88,
+        2.13,
+        2.38,
+        2.63,
+        2.88
+      ],
+      "loop_from": 2.9
+    },
+    "skill": {
+      "kind": "boss",
+      "windup": 0.55,
+      "release": 0.78,
+      "hits": [
+        1.18
+      ],
+      "loop_from": 1.6
+    }
+  },
+  "hero": false,
+  "rigged": true,
+  "bone_count": 23,
+  "rig_type": "人形／耳骨",
+  "elements": [
+    "light"
+  ],
+  "skill_name": "聖光星彈",
+  "skill_duration": 2.2,
+  "fx_class": "boss",
+  "model_pipeline": "Tripo API v3.1 · 50K target · 1K textures · Blender 23-bone bone-heat limb skin + rigid skull/torso zones · volume preservation · seven clips",
+  "source_name": "使用者手繪十二隻 BOSS 原圖",
+  "source_label": "assets/boss-source/crops/pink-rabbit.png",
+  "license_note": "使用者提供原圖；依其要求建模",
+  "image": {
+    "width": 120,
+    "height": 190
+  },
+  "generated": "2026-12-31T04:29:42+08:00",
+  "tripo_task_id": "b412ef6e-f48c-416b-b8d9-cac8b0ee7bc8",
+  "tripo_source_group": "generated",
+  "review": {
+    "front_side_back": true,
+    "finite_vertices": true,
+    "max_sampled_edge_ratio": 4.0482,
+    "numeric_edge_gate_passed": true,
+    "visual_attack_skill_approved": true,
+    "all_actions_move": true
+  },
+  "attack_name": "紅心連舞"
+}

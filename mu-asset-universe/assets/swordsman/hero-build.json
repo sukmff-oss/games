@@ -1,0 +1,73 @@
+{
+  "class": "swordsman",
+  "design": "緋紅聖殿騎士",
+  "master": "blender\\swordsman.blend",
+  "file": "assets\\swordsman\\hero.glb",
+  "bytes": 1886564,
+  "vertices": 15548,
+  "triangles": 18986,
+  "bones": [
+    "hips",
+    "spine",
+    "chest",
+    "neck",
+    "head",
+    "shoulderL",
+    "upperArmL",
+    "lowerArmL",
+    "handL",
+    "shoulderR",
+    "upperArmR",
+    "lowerArmR",
+    "handR",
+    "thighL",
+    "shinL",
+    "footL",
+    "toeL",
+    "thighR",
+    "shinR",
+    "footR",
+    "toeR"
+  ],
+  "materials": [
+    "swordsman_Hero_PBR"
+  ],
+  "actions": {
+    "idle": 2.6,
+    "walk": 1.6,
+    "attack": 0.62,
+    "skill": 1.8599999999999999,
+    "hit": 0.34,
+    "death": 1.25,
+    "victory": 1.9
+  },
+  "beats": {
+    "attack": {
+      "kind": "melee",
+      "style": "sword",
+      "combo": 1,
+      "windup": 0.18600000000000003,
+      "release": 0.248,
+      "hits": [
+        0.248
+      ],
+      "loop_from": 0.285
+    },
+    "skill": {
+      "kind": "melee",
+      "style": "sword",
+      "combo": 3,
+      "windup": 0.18600000000000003,
+      "release": 0.248,
+      "hits": [
+        0.248,
+        0.868,
+        1.488
+      ],
+      "loop_from": 1.525
+    }
+  },
+  "anim_stamp": "db2f9ff36a29",
+  "anim_version": "2026.12",
+  "source": "Anime Knight Character"
+}

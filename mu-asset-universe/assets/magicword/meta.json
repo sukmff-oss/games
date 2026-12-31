@@ -1,0 +1,61 @@
+{
+  "zh": "魔劍士",
+  "en": "Magic Swordsman",
+  "tag": "魔武雙修・劍氣縱橫",
+  "weapon": "符文魔劍 + 短刃",
+  "atk_sfx": "swing_blade,swing_magic,impact_flesh,impact_magic",
+  "skill_sfx": "magic_charge,swing_magic,impact_magic,swing_blade,impact_flesh,magic_burst",
+  "color": "violet",
+  "key": "magicword",
+  "file": "assets/magicword/hero.glb",
+  "verts": 15411,
+  "tris": 19238,
+  "prims": 1,
+  "materials": 1,
+  "textures": 2,
+  "anims": {
+    "idle": 2.6,
+    "walk": 1.6,
+    "attack": 1.24,
+    "skill": 1.05,
+    "hit": 0.34,
+    "death": 1.25,
+    "victory": 1.9
+  },
+  "bytes": 1997084,
+  "anim_stamp": "e79549adc454",
+  "anim_version": "2026.12",
+  "beats": {
+    "attack": {
+      "kind": "melee",
+      "style": "magic",
+      "combo": 2,
+      "windup": 0.18600000000000003,
+      "release": 0.248,
+      "hits": [
+        0.248,
+        0.868
+      ],
+      "loop_from": 0.905
+    },
+    "skill": {
+      "kind": "cast",
+      "style": "orge",
+      "big": true,
+      "two_handed": true,
+      "windup": 0.315,
+      "release": 0.63,
+      "flight": 0.3,
+      "hits": [
+        0.93
+      ],
+      "loop_from": 0.693
+    }
+  },
+  "design": "闇月魔劍士",
+  "hero": true,
+  "model_pipeline": "Blender 5.3.1 · source topology/texture + MU 21-bone rig",
+  "source_name": "Dark Elf Warrior",
+  "source_page": "https://sukmff-oss.github.io/games/glb-studio-v2.html",
+  "license_note": "CC0（依使用者提供素材頁逐項標示）"
+}

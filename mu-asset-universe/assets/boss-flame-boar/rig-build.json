@@ -1,0 +1,63 @@
+{
+  "key": "boss-flame-boar",
+  "source": "assets\\boss-source\\generated\\flame-boar\\model-web-1k.glb",
+  "master": "blender\\boss-flame-boar.blend",
+  "file": "assets\\boss-flame-boar\\model.glb",
+  "bytes": 2504556,
+  "vertices": 28381,
+  "triangles": 49848,
+  "bone_count": 21,
+  "bones": [
+    "root",
+    "spine",
+    "chest",
+    "neck",
+    "head",
+    "jaw",
+    "frontUpperL",
+    "frontLowerL",
+    "frontFootL",
+    "backUpperL",
+    "backLowerL",
+    "backFootL",
+    "frontUpperR",
+    "frontLowerR",
+    "frontFootR",
+    "backUpperR",
+    "backLowerR",
+    "backFootR",
+    "tail1",
+    "tail2",
+    "tail3"
+  ],
+  "rig_method": "21 bones · bone-heat limb skin · rigid skull/torso zones · volume-preserving skin",
+  "actions": {
+    "idle": 2.6,
+    "walk": 1.8,
+    "attack": 0.95,
+    "skill": 2.2,
+    "hit": 0.55,
+    "death": 1.5,
+    "victory": 1.9
+  },
+  "beats": {
+    "attack": {
+      "kind": "boss",
+      "windup": 0.2,
+      "release": 0.28,
+      "hits": [
+        0.48
+      ],
+      "loop_from": 0.65
+    },
+    "skill": {
+      "kind": "boss",
+      "windup": 0.48,
+      "release": 0.56,
+      "hits": [
+        1.08
+      ],
+      "loop_from": 1.92
+    }
+  }
+}

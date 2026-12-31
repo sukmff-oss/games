@@ -1,0 +1,130 @@
+{
+  "key": "mage-1221-q",
+  "key_base": "mage",
+  "class": "mage",
+  "sfx_key": "starlight-mage",
+  "custom": true,
+  "chibi": true,
+  "photo_chibi": true,
+  "zh": "Q 版・暗黑版EVA",
+  "en": "Chibi Dark EVA",
+  "tag": "使用者原圖人物復刻 Q 版職業",
+  "weapon": "星藍水晶法杖",
+  "design": "黑髮低髻、白口罩、深色銀線服裝、短披風、側背包與星藍水晶法杖",
+  "accent": "#8f8dff",
+  "color": "custom",
+  "file": "assets/mage-1221-q/model.glb",
+  "bytes": 14166444,
+  "verts": 30372,
+  "tris": 49912,
+  "prims": 1,
+  "materials": 1,
+  "textures": 3,
+  "anims": {
+    "idle": 2.6,
+    "walk": 1.6,
+    "attack": 1.0,
+    "skill1": 2.4,
+    "skill2": 2.8,
+    "skill3": 4.8,
+    "hit": 0.34,
+    "death": 1.25,
+    "victory": 1.9
+  },
+  "beats": {
+    "attack": {
+      "kind": "cast",
+      "style": "void",
+      "big": false,
+      "two_handed": false,
+      "windup": 0.18,
+      "release": 0.25,
+      "flight": 0.55,
+      "hits": [
+        0.8
+      ],
+      "homing": true,
+      "singleTarget": true,
+      "attackRange": 3,
+      "explosion": true,
+      "loop_from": 0.9,
+      "cooldown": 2
+    },
+    "skill1": {
+      "kind": "cast",
+      "style": "fire",
+      "big": false,
+      "two_handed": false,
+      "windup": 0.27,
+      "release": 0.45,
+      "flight": 1.08,
+      "hits": [
+        1.53,
+        1.89
+      ],
+      "loop_from": 2.05,
+      "cooldown": 8
+    },
+    "skill2": {
+      "kind": "cast",
+      "style": "fire",
+      "big": true,
+      "two_handed": true,
+      "windup": 0.08,
+      "release": 0.1,
+      "flight": 1.08,
+      "hits": [
+        2.61
+      ],
+      "loop_from": 2.7,
+      "cooldown": 15
+    },
+    "skill3": {
+      "kind": "summon",
+      "style": "void",
+      "windup": 0.3,
+      "release": 0.45,
+      "hits": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "loop_from": 4.7,
+      "summonDuration": 15,
+      "cooldown": 60,
+      "attackRange": 3,
+      "biteDuration": 3,
+      "clawDuration": 3,
+      "stunDuration": 1,
+      "heightMultiplier": 2,
+      "randomRoam": true,
+      "roamDirections": [
+        "up",
+        "down",
+        "left",
+        "right"
+      ]
+    }
+  },
+  "hero": false,
+  "model_pipeline": "Tripo API v3.1 · 49,912 triangles · original detailed textures · Blender 21-bone rigid-island skin · idle/walk/attack/skill1/skill2/skill3/hit/death/victory",
+  "source_name": "1221_0_hhld.jpg",
+  "source_label": "使用者提供正面人物原圖",
+  "license_note": "使用者提供原圖；依其要求建模",
+  "appearance_note": "保留正面可見特徵；單張正面圖未顯示的背面、法杖細節與法師服飾結構屬推定設計。",
+  "generated": "2026-12-31T00:01:50+08:00",
+  "tripo_task_id": "2b90fea8-9692-48a3-974b-75bf29cb73b9",
+  "rigged": true,
+  "bone_count": 21,
+  "weapon_hand": "handR",
+  "fx_class": "mage",
+  "summon_style": "black-cat",
+  "attack_name": "紫夜追蹤彈・單手揮杖三米爆裂",
+  "skill1_name": "八貓夜襲・四向兩米慢速衝撞",
+  "skill2_name": "四影貓神・兩步起跳四向三米裂爪",
+  "skill3_name": "終極黑貓・撕咬裂爪十五秒鎮域",
+  "skill_name": "四影貓神・兩步起跳四向三米裂爪",
+  "thumb": "preview/mage_1221_q.png"
+}

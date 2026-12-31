@@ -1,0 +1,62 @@
+{
+  "zh": "魔法師",
+  "en": "Mage",
+  "tag": "遠程爆發・範圍魔法",
+  "weapon": "魔力法杖",
+  "atk_sfx": "magic_fire,impact_magic",
+  "skill_sfx": "magic_charge,magic_burst,impact_magic",
+  "color": "azure",
+  "key": "mage",
+  "file": "assets/mage/hero.glb",
+  "verts": 14415,
+  "tris": 19994,
+  "prims": 1,
+  "materials": 1,
+  "textures": 2,
+  "anims": {
+    "idle": 2.6,
+    "walk": 1.6,
+    "attack": 0.72,
+    "skill": 1.05,
+    "hit": 0.34,
+    "death": 1.25,
+    "victory": 1.9
+  },
+  "bytes": 1743644,
+  "anim_stamp": "dfadfd2319c3",
+  "anim_version": "2026.12",
+  "beats": {
+    "attack": {
+      "kind": "cast",
+      "style": "fire",
+      "big": false,
+      "two_handed": false,
+      "windup": 0.216,
+      "release": 0.432,
+      "flight": 0.216,
+      "hits": [
+        0.648
+      ],
+      "loop_from": 0.475
+    },
+    "skill": {
+      "kind": "cast",
+      "style": "fire",
+      "big": true,
+      "two_handed": true,
+      "windup": 0.315,
+      "release": 0.63,
+      "flight": 0.3,
+      "hits": [
+        0.93
+      ],
+      "loop_from": 0.693
+    }
+  },
+  "design": "星詠秘法師",
+  "hero": true,
+  "model_pipeline": "Blender 5.3.1 · source topology/texture + MU 21-bone rig",
+  "source_name": "Anime Mage Girl",
+  "source_page": "https://sukmff-oss.github.io/games/glb-studio-v2.html",
+  "license_note": "CC0（依使用者提供素材頁逐項標示）"
+}

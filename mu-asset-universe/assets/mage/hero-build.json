@@ -1,0 +1,75 @@
+{
+  "class": "mage",
+  "design": "星詠秘法師",
+  "master": "blender\\mage.blend",
+  "file": "assets\\mage\\hero.glb",
+  "bytes": 1743644,
+  "vertices": 14415,
+  "triangles": 19994,
+  "bones": [
+    "hips",
+    "spine",
+    "chest",
+    "neck",
+    "head",
+    "shoulderL",
+    "upperArmL",
+    "lowerArmL",
+    "handL",
+    "shoulderR",
+    "upperArmR",
+    "lowerArmR",
+    "handR",
+    "thighL",
+    "shinL",
+    "footL",
+    "toeL",
+    "thighR",
+    "shinR",
+    "footR",
+    "toeR"
+  ],
+  "materials": [
+    "mage_Hero_PBR"
+  ],
+  "actions": {
+    "idle": 2.6,
+    "walk": 1.6,
+    "attack": 0.72,
+    "skill": 1.05,
+    "hit": 0.34,
+    "death": 1.25,
+    "victory": 1.9
+  },
+  "beats": {
+    "attack": {
+      "kind": "cast",
+      "style": "fire",
+      "big": false,
+      "two_handed": false,
+      "windup": 0.216,
+      "release": 0.432,
+      "flight": 0.216,
+      "hits": [
+        0.648
+      ],
+      "loop_from": 0.475
+    },
+    "skill": {
+      "kind": "cast",
+      "style": "fire",
+      "big": true,
+      "two_handed": true,
+      "windup": 0.315,
+      "release": 0.63,
+      "flight": 0.3,
+      "hits": [
+        0.93
+      ],
+      "loop_from": 0.693
+    }
+  },
+  "anim_stamp": "dfadfd2319c3",
+  "anim_version": "2026.12",
+  "source": "Anime Mage Girl"
+}

@@ -1,0 +1,155 @@
+{
+  "zh": "劍士",
+  "en": "Swordsman",
+  "tag": "血厚攻高・近戰旋風",
+  "weapon": "長劍 + 塔盾",
+  "atk_sfx": "swing_blade,impact_flesh",
+  "skill_sfx": "swing_blade,wind_whoosh,impact_flesh",
+  "color": "carmine",
+  "key": "swordsman_c4fc97bc",
+  "sfx_key": "swordsman",
+  "custom": true,
+  "source_label": "開關-頭髮",
+  "file": "assets/custom/swordsman_c4fc97bc/model.glb",
+  "thumb": "assets/custom/swordsman_c4fc97bc/source.png",
+  "tint": {
+    "carmine": [
+      0.8392,
+      0.1569,
+      0.1569
+    ],
+    "crimson": [
+      0.5035,
+      0.0532,
+      0.0532
+    ],
+    "leather": [
+      0.5539,
+      0.2747,
+      0.2747
+    ],
+    "skin": [
+      0.96,
+      0.8699,
+      0.7641
+    ],
+    "skin_dark": [
+      0.711,
+      0.6322,
+      0.5398
+    ]
+  },
+  "tint_report": {
+    "cls": "swordsman",
+    "image": {
+      "format": "png",
+      "width": 128,
+      "height": 200,
+      "bytes": 548
+    },
+    "skin": true,
+    "hair": false,
+    "picks": {
+      "main": [
+        0.8392156862745696,
+        0.1568627450980374,
+        0.1568627450980374
+      ],
+      "sub": null,
+      "trim": null
+    },
+    "clusters": [
+      [
+        [
+          0.8392156862745696,
+          0.1568627450980374,
+          0.1568627450980374
+        ],
+        0.2
+      ],
+      [
+        [
+          0.2352941176470707,
+          0.11764705882353535,
+          0.0784313725490187
+        ],
+        0.2
+      ],
+      [
+        [
+          0.9607843137253699,
+          0.870588235294151,
+          0.7647058823531154
+        ],
+        0.4
+      ],
+      [
+        [
+          1.0,
+          0.823529411764777,
+          0.3529411764705558
+        ],
+        0.2
+      ]
+    ],
+    "keys": {
+      "carmine": "image:main",
+      "crimson": "image:main·dark",
+      "leather": "image:main·muted",
+      "skin": "image:skin",
+      "skin_dark": "image:skin·dark"
+    }
+  },
+  "image": {
+    "format": "png",
+    "width": 128,
+    "height": 200,
+    "bytes": 548
+  },
+  "accent": "#d94a3a",
+  "generated": "2026-12-31 07:57:40",
+  "build_s": 0.29,
+  "verts": 11407,
+  "tris": 9120,
+  "prims": 25,
+  "materials": 25,
+  "textures": 20,
+  "anims": {
+    "idle": 2.6,
+    "walk": 1.6,
+    "attack": 0.62,
+    "skill": 1.86,
+    "hit": 0.34,
+    "death": 1.25,
+    "victory": 1.9
+  },
+  "bytes": 1297596,
+  "anim_stamp": "db2f9ff36a29",
+  "anim_version": "2026.12",
+  "beats": {
+    "attack": {
+      "kind": "melee",
+      "style": "sword",
+      "combo": 1,
+      "windup": 0.18600000000000003,
+      "release": 0.248,
+      "hits": [
+        0.248
+      ],
+      "loop_from": 0.285
+    },
+    "skill": {
+      "kind": "melee",
+      "style": "sword",
+      "combo": 3,
+      "windup": 0.18600000000000003,
+      "release": 0.248,
+      "hits": [
+        0.248,
+        0.868,
+        1.488
+      ],
+      "loop_from": 1.525
+    }
+  }
+}

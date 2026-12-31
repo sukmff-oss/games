@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MU 資產宇宙 · 職業角色與模組倉庫</title>
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "./vendor/three.module.js",
+  "three/addons/": "./vendor/"
+} }
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="sigil"></span>
+    <div>
+      <h1>MU 資產宇宙</h1>
+      <p class="sub">五位 3D 職業 · 自訂模組 · 獨立倉庫 · 商店 NPC</p>
+    </div>
+  </div>
+  <div class="top-account"><span>商店金幣</span><b id="goldLabel">99,999</b></div>
+  <nav class="classes" id="classList" aria-label="原始五職業快速預覽"></nav>
+</header>
+
+<div class="app-shell">
+  <aside class="warehouse-rail">
+    <div class="rail-heading"><span>ASSET VAULTS</span><b>專屬倉庫</b><small id="assetTotal">17 個資產</small></div>
+    <nav id="warehouseNav" aria-label="資產倉庫"></nav>
+    <button class="add-vault" id="addWarehouseBtn">＋ 新增專屬倉庫</button>
+    <button class="reset-vault" id="resetVaultBtn">↺ 重設倉庫</button>
+    <div class="rail-note">拖放卡片到左側倉庫，或使用資產詳情的「移動倉庫」。資料會保存在此瀏覽器。</div>
+  </aside>
+
+  <div class="workspace">
+    <details class="studio-shell" open>
+      <summary>圖片生成工作室 <span>保留原有五職業換色與自訂模組功能</span></summary>
+      <section class="studio" id="studio">
+        <label class="drop" id="drop">
+          <input type="file" id="pickFile" accept="image/png,image/jpeg,image/webp,image/gif,image/bmp" hidden>
+          <img id="studioThumb" alt="" hidden>
+          <span class="dropText" id="dropText"><b>拖一張圖片到這裡</b>依圖片配色生成新模組（骨架・動作・音效沿用）</span>
+        </label>
+        <div class="studioCtl">
+          <span class="swatches" id="studioSwatches" title="從圖片抽出的主色"><i class="muted">還沒選圖</i></span>
+          <label class="fld">職業<select id="classSel"><option value="auto" selected>自動判斷</option><option value="swordsman">劍士</option><option value="mage">魔法師</option><option value="archer">弓箭手</option><option value="magicword">魔劍士</option><option value="priest">聖導師</option></select></label>
+          <label class="fld">名稱<input type="text" id="labelInput" maxlength="24" placeholder="給這個模組取名（可留空）"></label>
+          <label class="chk"><input type="checkbox" id="tintOn" checked><span>依圖換色</span></label>
+          <label class="chk"><input type="checkbox" id="skinOn" checked><span>連皮膚</span></label>
+          <label class="chk"><input type="checkbox" id="hairOn" checked><span>連頭髮</span></label>
+          <button class="gen" id="genBtn" disabled>生成模組</button>
+          <span class="genStatus" id="genStatus">選好圖片就能生成（約 0.5 秒）</span>
+        </div>
+        <div class="studioRow" id="genResult"></div><div class="customRow" id="customList"></div>
+      </section>
+    </details>
+
+    <div class="asset-workspace">
+      <section class="asset-browser">
+        <div class="browser-heading"><div><span>WAREHOUSE</span><h2 id="warehouseTitle">職業英雄</h2><p id="warehouseSummary">五位全新 3D 職業、自訂角色與已購人物</p></div><b id="resultCount">5 項</b></div>
+        <div class="browser-tools">
+          <label class="search-box"><span>⌕</span><input id="assetSearch" type="search" placeholder="搜尋角色、NPC 或模組編號…" aria-label="搜尋資產"></label>
+          <div class="filter-row">
+            <select id="assetSort" aria-label="資產排序"><option value="default">預設排序</option><option value="name">名稱排序</option><option value="level">等級最高</option><option value="attack">攻擊最高</option></select>
+          </div>
+          <div class="filter-row studio-filters" id="studioFilters" hidden>
+            <select id="sourceSub" aria-label="素材子分類"><option value="">全部子分類</option></select>
+            <select id="sourceState" aria-label="素材保存狀態"><option value="all">全部保存狀態</option><option value="saved">已保存 GLB</option><option value="unsaved">尚未保存</option></select>
+          </div>
+          <p class="studio-local-note" id="studioLocalNote" hidden></p>
+        </div>
+        <div class="asset-grid" id="assetGrid" aria-live="polite"></div>
+        <nav class="asset-pagination" id="assetPagination" aria-label="資產分頁"></nav>
+      </section>
+
+      <main class="stage">
+        <section class="viewer">
+          <div class="canvas-wrap">
+            <canvas id="c"></canvas>
+            <button type="button" class="viewer-nav viewer-nav-prev" id="viewerPrev" aria-label="上一項資產" title="上一項資產"><span aria-hidden="true">‹</span><small>上一項</small></button>
+            <button type="button" class="viewer-nav viewer-nav-next" id="viewerNext" aria-label="下一項資產" title="下一項資產"><span aria-hidden="true">›</span><small>下一項</small></button>
+            <div class="hud" id="hud">載入中…</div>
+            <div class="badge" id="pose"></div>
+            <div class="viewer-caption"><span>3D LIVE PREVIEW</span><small>拖曳旋轉 · 滾輪縮放</small></div>
+          </div>
+          <div class="transport">
+            <div class="row"><div class="seek" id="seek" role="slider" aria-label="時間軸" tabindex="0"><div class="track"><div class="fill" id="fill"></div><div class="head" id="head"></div></div><div class="marks" id="marks"></div><div class="dur" id="durLabel"></div></div></div>
+            <div class="row ctl">
+              <label class="chk"><input type="checkbox" id="loop" checked><span>循環</span></label>
+              <label class="fld">速度<select id="speed"><option value="0.25">0.25× 逐幀核對</option><option value="0.5">0.5×</option><option value="1" selected>1×</option></select></label>
+              <label class="chk"><input type="checkbox" id="audio" checked><span>音效</span></label>
+              <label class="chk"><input type="checkbox" id="layered"><span>分層播放</span></label>
+              <label class="chk"><input type="checkbox" id="grid" checked><span>地面格線</span></label>
+              <span class="grow"></span><span class="hint">空白鍵播放／暫停 · ←→ 逐幀</span>
+            </div><div class="beatline" id="beatline"></div>
+          </div>
+        </section>
+
+        <aside class="side">
+          <section class="card asset-detail" id="assetDetail" aria-live="polite"></section>
+          <section class="card" id="classCard"><h2 id="clsTitle">—</h2><p class="tag" id="clsTag"></p><dl class="stats" id="clsStats"></dl></section>
+          <section class="card" id="animPanel"><h2>動作</h2><div class="anims" id="animList"></div></section>
+          <section class="card" id="beatsPanel"><h2>命中節拍 <span class="muted">meta.json → beats</span></h2><div class="beats" id="beatTable"></div></section>
+          <section class="card" id="sfxPanel"><h2>音效 <span class="muted">assets/sfx</span></h2><div class="sfx" id="sfxList"></div></section>
+          <section class="card" id="exportPanel"><h2>整套匯出 <span class="muted">完整角色・全部動作・貼圖・骨骼與音效</span></h2><div class="dl" id="dlBox"></div><p class="dlNote" id="dlNote"></p></section>
+        </aside>
+      </main>
+    </div>
+  </div>
+</div>
+
+<div class="notice" id="notice" hidden><b>要用本地伺服器開</b><p>GLB 與 wav 要用 <code>fetch</code> 讀取。在專案根目錄執行 <code>npm run dev</code>，再開本地預覽。</p></div>
+<div class="mu-toast" id="muToast" role="status" aria-live="polite" hidden></div>
+<div class="mu-modal" id="muModal" hidden role="dialog" aria-modal="true" aria-labelledby="muModalTitle">
+  <div class="mu-modal-panel"><button class="modal-close" id="muModalClose" aria-label="關閉">×</button><h2 id="muModalTitle">倉庫管理</h2><div id="muModalBody"></div></div>
+</div>
+<script src="vendor/jszip.min.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
