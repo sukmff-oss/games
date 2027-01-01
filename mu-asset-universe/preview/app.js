@@ -17,11 +17,11 @@
  *                   逐聲聽得出誰對誰，用來驗節拍表本身對不對
  */
 import * as THREE from 'three';
-import { OrbitControls } from './vendor/OrbitControls.js?v=20260102';
-import { GLTFLoader } from './vendor/GLTFLoader.js?v=20260102';
-import { WarehouseManager } from './warehouse.js?v=20260102';
-import { saveStudioAsset, applyStudioSaved } from './studio-catalog.js?v=20260102';
-import { HeroCombatFX } from './hero-effects.js?v=20260102';
+import { OrbitControls } from './vendor/OrbitControls.js?v=20260103';
+import { GLTFLoader } from './vendor/GLTFLoader.js?v=20260103';
+import { WarehouseManager } from './warehouse.js?v=20260103';
+import { saveStudioAsset, applyStudioSaved } from './studio-catalog.js?v=20260103';
+import { HeroCombatFX } from './hero-effects.js?v=20260103';
 
 const ROOT = '..';                                   // preview/ 的上一層就是專案根
 const CLASS_ORDER = ['swordsman', 'mage', 'archer', 'magicword', 'priest'];
@@ -281,9 +281,20 @@ function loadGltf(url) {
   return new Promise((res, rej) => new GLTFLoader().load(url, res, undefined,
     (e) => rej(new Error((e && e.message) || url + ' 載入失敗'))));
 }
+/* 素材檔案的 file 欄位有三種形式，必須統一轉成「相對於 preview/」的 URL，
+   否則會重複疊加 '../'（→ 子路徑部署下多退一層而 404）：
+     (a) 相對於 assets/ 的裸路徑      'assets/x.glb'
+     (b) 已相對於 preview/ 的路徑      '../assets/x.glb'（studio local-index / meta.json）
+     (c) 舊快取的絕對路徑              '/assets/x.glb'（會打到網域根目錄） */
+function assetUrl(file, fallback) {
+  if (!file) return fallback;
+  if (/^(?:blob:|data:|https?:)/i.test(file)) return file;
+  if (file.startsWith('/')) return `..${file}`;
+  if (file.startsWith('./') || file.startsWith('../')) return file;
+  return `${ROOT}/${file}`;
+}
 function modelUrl(file, key) {
-  if (file && (/^(?:blob:|data:|https?:)/i.test(file) || file.startsWith('/'))) return file;
-  return file ? `${ROOT}/${file}` : `${ROOT}/assets/${key}/model.glb`;
+  return assetUrl(file, `${ROOT}/assets/${key}/model.glb`);
 }
 async function loadThumbnailAsset(item) {
   if (item.studio) {
@@ -312,7 +323,7 @@ async function loadThumbnailAsset(item) {
   const key = meta.key || item.classKey;
   const url = (OFF && OFF[key])
     ? offUrl(OFF[key].glb, 'model/gltf-binary')
-    : (meta.file ? `${ROOT}/${meta.file}` : `${ROOT}/assets/${item.classKey}/model.glb`);
+    : assetUrl(meta.file, `${ROOT}/assets/${item.classKey}/model.glb`);
   return { gltf: await loadGltf(url), meta };
 }
 
@@ -371,7 +382,7 @@ async function loadClass(keyOrMeta) {
       if (OFF && OFF[key]) {                              // 離線版：meta 内嵌
         state.meta = JSON.parse(offText(OFF[key].meta));
       } else {
-        const r = await fetch(`${ROOT}/assets/${key}/meta.json?v=20260102`, { cache: 'no-store' });
+        const r = await fetch(`${ROOT}/assets/${key}/meta.json?v=20260103`, { cache: 'no-store' });
         if (!r.ok) throw new Error(`meta.json ${r.status}`);
         state.meta = await r.json();
       }
@@ -1054,7 +1065,7 @@ async function doGenerate() {
     studioStatus(((m.log || [])[0] || m.key) + ' — 已載入到畫布', '');
     const dir = `assets/custom/${m.key}`;
     studio.els.result.innerHTML =
-      `<span class="chip">${m.key} <a href="${ROOT}/${m.file}" download="${m.key}.glb">GLB</a>` +
+      `<span class="chip">${m.key} <a href="${assetUrl(m.file, '')}" download="${m.key}.glb">GLB</a>` +
       `<a href="${ROOT}/${dir}/meta.json" download="meta.json">meta</a>` +
       (m.thumb ? `<a href="${ROOT}/${m.thumb}" download="source.png">縮圖</a>` : '') +
       ` ・${(m.bytes / 1024).toFixed(0)}KB・${m.build_s}s</span>`;
@@ -1108,14 +1119,14 @@ async function loadCustomList() {
 
 async function loadBuiltInMeta(key) {
   if (OFF && OFF[key]) return JSON.parse(offText(OFF[key].meta));
-  const r = await fetch(`${ROOT}/assets/${key}/meta.json?v=20260102`, { cache: 'no-store' });
+  const r = await fetch(`${ROOT}/assets/${key}/meta.json?v=20260103`, { cache: 'no-store' });
   if (!r.ok) throw new Error(`${key}/meta.json ${r.status}`);
   return await r.json();
 }
 
 /* 自訂模組的 meta：音效沿用原職業（sfx_key），音效檔沒複製一份，還是指向 assets/sfx */
 async function loadCustomMeta(key) {
-  const r = await fetch(`${ROOT}/assets/custom/${key}/meta.json?v=20260102`, { cache: 'no-store' });
+  const r = await fetch(`${ROOT}/assets/custom/${key}/meta.json?v=20260103`, { cache: 'no-store' });
   if (!r.ok) throw new Error(`custom/${key}/meta.json ${r.status}`);
   return await r.json();
 }
@@ -1432,7 +1443,7 @@ CFG.model.downloadAllClasses = downloadAllClasses;
     if (OFF_MANIFEST) {                                    // 離線版：manifest 也内嵌
       sfx.manifest = OFF_MANIFEST;
     } else {
-      const r = await fetch(`${ROOT}/assets/sfx/manifest.json?v=20260102`, { cache: 'no-store' });
+      const r = await fetch(`${ROOT}/assets/sfx/manifest.json?v=20260103`, { cache: 'no-store' });
       if (!r.ok) throw new Error(`manifest.json ${r.status}`);
       sfx.manifest = (await r.json()).sfx;
     }
@@ -1450,7 +1461,7 @@ CFG.model.downloadAllClasses = downloadAllClasses;
   } else {
     for (const k of CLASS_ORDER) {
       try {
-        const r = await fetch(`${ROOT}/assets/${k}/meta.json?v=20260102`, { cache: 'no-store' });
+        const r = await fetch(`${ROOT}/assets/${k}/meta.json?v=20260103`, { cache: 'no-store' });
         if (!r.ok) throw new Error(String(r.status));
         metas[k] = await r.json();
       } catch (err) {
