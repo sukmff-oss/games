@@ -1,0 +1,21 @@
+{
+  "id": "mint-electronics-2-in-1-convertible-laptop",
+  "safeId": "mint-electronics-2-in-1-convertible-laptop-1a10c6884f",
+  "name": "2-in-1 Convertible Laptop",
+  "cat": "道具",
+  "sub": "prop_machine",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/188226c3a40fc67383d62d455b7d9f16bf4e7ce29eb33a73b939f0c980787ea0",
+  "bytes": 1516608,
+  "sha256": "bfbd570fe21fcaabe457794339398e44579bd79acc1954ce9cc048f1c78abcc4",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-electronics-2-in-1-convertible-laptop-1a10c6884f/model.glb",
+  "note": "電子 · 19,744 三角 · 1.92×1.21×1.41 m",
+  "downloadedAt": "2026-12-31T19:17:17.170456+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/188226c3a40fc67383d62d455b7d9f16bf4e7ce29eb33a73b939f0c980787ea0"
+}

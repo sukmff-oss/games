@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-toddler-character",
+  "safeId": "mint-characters-cartoon-toddler-character-08f4aec355",
+  "name": "Cartoon Toddler Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/577e1556d8333056dc649a45fa64ec7d31111cdce69ec03ef76652e019d4fa8c",
+  "bytes": 1418640,
+  "sha256": "6e4c4cbe502f63e125c09d93066635f561d342d591b575d9d64c6816dc4b7767",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-toddler-character-08f4aec355/model.glb",
+  "note": "角色 · 19,834 三角 · 1.46×1.90×0.81 m",
+  "downloadedAt": "2027-01-01T10:31:46.989342+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/577e1556d8333056dc649a45fa64ec7d31111cdce69ec03ef76652e019d4fa8c"
+}

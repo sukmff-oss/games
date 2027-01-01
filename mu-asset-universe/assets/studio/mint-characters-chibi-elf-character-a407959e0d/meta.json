@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-chibi-elf-character",
+  "safeId": "mint-characters-chibi-elf-character-a407959e0d",
+  "name": "Chibi Elf Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/305f0ee3425b9b715df6a2e43eccb64ccec1788f539e8cccf68bb010613942cd",
+  "bytes": 1427128,
+  "sha256": "e25a958cc852c80c1ff4283c396dd6c1c43508ec1f6f610dbee651fe61ae9b5a",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-chibi-elf-character-a407959e0d/model.glb",
+  "note": "角色 · 19,844 三角 · 1.38×1.90×1.13 m",
+  "downloadedAt": "2027-01-01T10:37:22.578302+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/305f0ee3425b9b715df6a2e43eccb64ccec1788f539e8cccf68bb010613942cd"
+}

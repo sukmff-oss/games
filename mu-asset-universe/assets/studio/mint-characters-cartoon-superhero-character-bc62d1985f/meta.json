@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-superhero-character",
+  "safeId": "mint-characters-cartoon-superhero-character-bc62d1985f",
+  "name": "Cartoon Superhero Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/e2b2ea4e6b4c0dddeca6b994199a9544ce0db0c7b5b6dd67e1e614e5c58275bd",
+  "bytes": 1294376,
+  "sha256": "d78947e2d1e71f7d8f78f1a137a935746e528658eb97fac6c02427ed48e245dd",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-superhero-character-bc62d1985f/model.glb",
+  "note": "角色 · 19,844 三角 · 1.23×1.90×0.90 m",
+  "downloadedAt": "2027-01-01T10:30:52.633722+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/e2b2ea4e6b4c0dddeca6b994199a9544ce0db0c7b5b6dd67e1e614e5c58275bd"
+}

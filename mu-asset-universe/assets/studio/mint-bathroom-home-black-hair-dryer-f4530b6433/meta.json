@@ -1,0 +1,21 @@
+{
+  "id": "mint-bathroom-home-black-hair-dryer",
+  "safeId": "mint-bathroom-home-black-hair-dryer-f4530b6433",
+  "name": "Black Hair Dryer",
+  "cat": "道具",
+  "sub": "prop_machine",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/30aa7420897db41594a628a1004bcf52cc4f1cb967590f5fbc22b9ed0e032a0e",
+  "bytes": 1217064,
+  "sha256": "8c625e5f2496f864b2b23d88d2e2c9543357e11a0eacda37e5498626eb6c8e9a",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-bathroom-home-black-hair-dryer-f4530b6433/model.glb",
+  "note": "居家 · 19,232 三角 · 0.63×1.90×1.88 m",
+  "downloadedAt": "2026-12-31T19:17:15.766924+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/30aa7420897db41594a628a1004bcf52cc4f1cb967590f5fbc22b9ed0e032a0e"
+}

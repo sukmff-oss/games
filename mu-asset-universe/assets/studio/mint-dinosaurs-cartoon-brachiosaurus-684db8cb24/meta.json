@@ -1,0 +1,21 @@
+{
+  "id": "mint-dinosaurs-cartoon-brachiosaurus",
+  "safeId": "mint-dinosaurs-cartoon-brachiosaurus-684db8cb24",
+  "name": "Cartoon Brachiosaurus",
+  "cat": "動物",
+  "sub": "animal_wild",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/fec4984060d00ceaf37d5e55287c299519a6f5574367ffc625c7a7b405a1cad0",
+  "bytes": 1157728,
+  "sha256": "f1d1faec57eaa2a801fdefb87be7292644371d2326e0eb5e2d596d5c40aa95cb",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-dinosaurs-cartoon-brachiosaurus-684db8cb24/model.glb",
+  "note": "恐龍 · 18,946 三角 · 0.70×1.90×1.62 m",
+  "downloadedAt": "2027-01-01T11:30:46.029885+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/fec4984060d00ceaf37d5e55287c299519a6f5574367ffc625c7a7b405a1cad0"
+}

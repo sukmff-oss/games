@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-yellow-canary",
+  "safeId": "mint-birds-yellow-canary-cd7675ae88",
+  "name": "Canary",
+  "cat": "動物",
+  "sub": "animal_pet",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/b2940f9a8476d12372aee65274b7b5c216176dfb5cf0e75937f39e383eaf0041",
+  "bytes": 1568716,
+  "sha256": "897d4ac59c8dd8446b6443cbe5a2340a81ba2f02a37ab36217ae2fb3128ac31f",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-yellow-canary-cd7675ae88/model.glb",
+  "note": "鳥類 · 18,734 三角 · 1.08×1.90×1.62 m",
+  "downloadedAt": "2026-12-31T19:31:32.445606+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/b2940f9a8476d12372aee65274b7b5c216176dfb5cf0e75937f39e383eaf0041"
+}

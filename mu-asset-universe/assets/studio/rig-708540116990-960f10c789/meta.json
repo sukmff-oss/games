@@ -1,0 +1,21 @@
+{
+  "id": "rig-708540116990",
+  "safeId": "rig-708540116990-960f10c789",
+  "name": "hat beanie",
+  "cat": "裝備",
+  "sub": "equip_cloth",
+  "source": "NoLimitNexus/game-models",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/NoLimitNexus/game-models/HEAD/library/ours/parts/hat_beanie.glb",
+  "bytes": 32004,
+  "sha256": "cfa2c14e3084d3b007b4b0406987024c2a2a4a144d66ff94ab88b45bb8077a1f",
+  "bones": 23,
+  "skins": 1,
+  "animations": 0,
+  "meshes": 2,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-708540116990-960f10c789/model.glb",
+  "note": "GitHub 開源模型庫 · 🦴 骨骼綁定（23 根骨骼）",
+  "downloadedAt": "2027-01-01T11:12:35.621238+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/NoLimitNexus/game-models/HEAD/library/ours/parts/hat_beanie.glb"
+}

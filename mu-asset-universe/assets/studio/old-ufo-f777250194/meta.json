@@ -1,0 +1,21 @@
+{
+  "id": "old-ufo",
+  "safeId": "old-ufo-f777250194",
+  "name": "ufo",
+  "cat": "載具",
+  "sub": "vehicle_misc",
+  "source": "Babylon.js",
+  "license": "各模型原始授權（詳見來源）",
+  "sourceUrl": "https://raw.githubusercontent.com/BabylonJS/Assets/master/meshes/ufo.glb",
+  "bytes": 17975912,
+  "sha256": "42d48d9364b12fefdcf5081a13efe9f8c3ce3b73f40114b7715b75e218aecaa9",
+  "bones": 8,
+  "skins": 1,
+  "animations": 3,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/old-ufo-f777250194/model.glb",
+  "note": "",
+  "downloadedAt": "2026-12-31T08:29:56.106765+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/BabylonJS/Assets/master/meshes/ufo.glb"
+}

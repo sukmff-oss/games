@@ -1,0 +1,21 @@
+{
+  "id": "rig-875648877737",
+  "safeId": "rig-875648877737-e4872aa994",
+  "name": "騎士 #737",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "Quaternius",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/Vuena/free-game-assets-mega-starter-cc0/HEAD/Characters/GLB/blocky_03_knight.glb",
+  "bytes": 409540,
+  "sha256": "ebf6b3fbf4f2ec1afe38abb320e1f17927ebb0d965dfcc9705621f363d569547",
+  "bones": 22,
+  "skins": 1,
+  "animations": 10,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-875648877737-e4872aa994/model.glb",
+  "note": "Quaternius 低多邊形角色 · CC0 · 🦴 骨骼綁定（22 根骨骼） · 🎬 10 組動畫",
+  "downloadedAt": "2027-01-01T11:19:51.576881+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/Vuena/free-game-assets-mega-starter-cc0/HEAD/Characters/GLB/blocky_03_knight.glb"
+}

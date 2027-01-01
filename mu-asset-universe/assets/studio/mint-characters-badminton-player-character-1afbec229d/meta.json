@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-badminton-player-character",
+  "safeId": "mint-characters-badminton-player-character-1afbec229d",
+  "name": "Badminton Player Character",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/d88767b21e623a0fcd677e9a27d88a4b2ad83a62284ebe2a89278cc454c48abd",
+  "bytes": 1401472,
+  "sha256": "83cb26f4c28b27944ab36bcc16a754ed38443863710e8720707df32c5ea8259b",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-badminton-player-character-1afbec229d/model.glb",
+  "note": "角色 · 19,576 三角 · 0.88×1.91×0.65 m",
+  "downloadedAt": "2027-01-01T10:04:08.550314+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/d88767b21e623a0fcd677e9a27d88a4b2ad83a62284ebe2a89278cc454c48abd"
+}

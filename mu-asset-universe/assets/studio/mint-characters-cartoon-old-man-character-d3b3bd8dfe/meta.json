@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-old-man-character",
+  "safeId": "mint-characters-cartoon-old-man-character-d3b3bd8dfe",
+  "name": "Cartoon Old Man Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/b5bbcd5a52116663b6fc53c37137ddce69909c8a295249d815e6d8a4559e128d",
+  "bytes": 1452704,
+  "sha256": "9c32a121b683dfd498e6ad2269d228d00d443e503958d06684207ef4c9150815",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-old-man-character-d3b3bd8dfe/model.glb",
+  "note": "角色 · 19,892 三角 · 1.14×1.91×0.81 m",
+  "downloadedAt": "2027-01-01T10:27:27.596417+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/b5bbcd5a52116663b6fc53c37137ddce69909c8a295249d815e6d8a4559e128d"
+}

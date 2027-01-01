@@ -1,0 +1,21 @@
+{
+  "id": "new-daf8568ab741",
+  "safeId": "new-daf8568ab741-331b031967",
+  "name": "blocky 08 robot",
+  "cat": "人物",
+  "sub": "human_blocky",
+  "source": "Vuena/free-low-poly-characters-cc0",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/Vuena/free-low-poly-characters-cc0/main/Godot/characters/blocky_08_robot.glb",
+  "bytes": 339320,
+  "sha256": "15b0c800a0181db3372104eb85c1df5a07d2d130b42382a316f7b70ff380b59b",
+  "bones": 22,
+  "skins": 1,
+  "animations": 10,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/new-daf8568ab741-331b031967/model.glb",
+  "note": "有骨骼綁定 · 10 組動畫 · 2,504 三角面",
+  "downloadedAt": "2026-12-31T19:03:08.722654+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/Vuena/free-low-poly-characters-cc0/main/Godot/characters/blocky_08_robot.glb"
+}

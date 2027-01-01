@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-female-soccer-player",
+  "safeId": "mint-characters-female-soccer-player-8afdbd2516",
+  "name": "Female Soccer Player",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/96da123050b3579218c593f76ec30a2c25c6bba839a39b7369b359f2c770330a",
+  "bytes": 1465284,
+  "sha256": "d4320ab1eee2834bd7b9f2364e6d0192df23324702097d700cb11b806ea042e6",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-female-soccer-player-8afdbd2516/model.glb",
+  "note": "角色 · 19,012 三角 · 0.78×1.91×0.39 m",
+  "downloadedAt": "2027-01-01T11:00:38.183085+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/96da123050b3579218c593f76ec30a2c25c6bba839a39b7369b359f2c770330a"
+}

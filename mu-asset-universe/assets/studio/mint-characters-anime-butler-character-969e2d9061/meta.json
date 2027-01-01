@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-anime-butler-character",
+  "safeId": "mint-characters-anime-butler-character-969e2d9061",
+  "name": "Anime Butler Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/1051047832f7fbb06e384f2dc1372bfc6a17b1d1362fad3e47b170e827fd7254",
+  "bytes": 1348480,
+  "sha256": "469a583f77b26efd5989dca7821fd25ca3db521669c0ff66dc52d73844545a96",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-anime-butler-character-969e2d9061/model.glb",
+  "note": "角色 · 18,830 三角 · 0.95×1.91×0.62 m",
+  "downloadedAt": "2026-12-31T11:49:13.838355+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/1051047832f7fbb06e384f2dc1372bfc6a17b1d1362fad3e47b170e827fd7254"
+}

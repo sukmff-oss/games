@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-athlete-runner",
+  "safeId": "mint-characters-cartoon-athlete-runner-e1d9fc0f90",
+  "name": "Cartoon Athlete Runner",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/1e4ea076eeaae3b92e00831c545231c79bfb3e474fdd801237974a24a4c26fc6",
+  "bytes": 1437668,
+  "sha256": "57c4e284f0731374a67733833fc51d8224e287c4aad751572d34f77f9db0ea20",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-athlete-runner-e1d9fc0f90/model.glb",
+  "note": "角色 · 19,686 三角 · 1.18×1.89×1.18 m",
+  "downloadedAt": "2027-01-01T10:17:30.663861+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/1e4ea076eeaae3b92e00831c545231c79bfb3e474fdd801237974a24a4c26fc6"
+}

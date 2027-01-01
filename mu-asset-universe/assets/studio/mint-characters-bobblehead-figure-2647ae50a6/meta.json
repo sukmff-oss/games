@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-bobblehead-figure",
+  "safeId": "mint-characters-bobblehead-figure-2647ae50a6",
+  "name": "Bobblehead Figure",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/ff7fd07b316a804f7452b98897cbca76a9328a1be162eff3d46486d7a22a4ee3",
+  "bytes": 1281248,
+  "sha256": "bd7086d403d6db48d6a1fde4c95dd5376ea86cb0fa7bc9fbe38b649403af9ed8",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-bobblehead-figure-2647ae50a6/model.glb",
+  "note": "角色 · 19,798 三角 · 0.84×1.91×0.97 m",
+  "downloadedAt": "2027-01-01T10:12:26.514147+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/ff7fd07b316a804f7452b98897cbca76a9328a1be162eff3d46486d7a22a4ee3"
+}

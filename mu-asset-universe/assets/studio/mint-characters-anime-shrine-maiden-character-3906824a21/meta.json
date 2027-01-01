@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-anime-shrine-maiden-character",
+  "safeId": "mint-characters-anime-shrine-maiden-character-3906824a21",
+  "name": "Anime Shrine Maiden Character",
+  "cat": "環境",
+  "sub": "env_building",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/a2025807ea76c00851d314654a935982cf8ef0395ee833758711d8dfa7a89ccd",
+  "bytes": 1540488,
+  "sha256": "56ace21ba78d2052d28d37cd09aa11b38dbcbe44d2361fbf3befb3856bafd111",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-anime-shrine-maiden-character-3906824a21/model.glb",
+  "note": "角色 · 19,550 三角 · 1.32×1.90×0.67 m",
+  "downloadedAt": "2026-12-31T19:17:14.336337+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/a2025807ea76c00851d314654a935982cf8ef0395ee833758711d8dfa7a89ccd"
+}

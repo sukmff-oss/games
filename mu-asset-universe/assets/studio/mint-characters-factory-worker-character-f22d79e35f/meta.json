@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-factory-worker-character",
+  "safeId": "mint-characters-factory-worker-character-f22d79e35f",
+  "name": "Factory Worker Character",
+  "cat": "環境",
+  "sub": "env_nature",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/659b0fe0af8896dc1609693c603c6914d9116bccf302895e5984a7a81d6618af",
+  "bytes": 1253664,
+  "sha256": "9d5deec6075b60a6e069188bee8d189d3b1d8c5dfd25b230141c0da753b9ad9b",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-factory-worker-character-f22d79e35f/model.glb",
+  "note": "角色 · 18,640 三角 · 0.86×1.89×0.39 m",
+  "downloadedAt": "2026-12-31T19:25:17.621280+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/659b0fe0af8896dc1609693c603c6914d9116bccf302895e5984a7a81d6618af"
+}

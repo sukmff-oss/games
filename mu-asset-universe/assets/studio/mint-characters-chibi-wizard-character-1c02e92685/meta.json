@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-chibi-wizard-character",
+  "safeId": "mint-characters-chibi-wizard-character-1c02e92685",
+  "name": "Chibi Wizard Character",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/eb8562b5610cd19bca80d25e2cf64d011e569fbcd275313bd5dbbb6411f0d9c9",
+  "bytes": 1383384,
+  "sha256": "8c122ebe1d8bfc61ebf0a19db7b4bb14848419e12ce84a8c8e1cf76bc684ff80",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-chibi-wizard-character-1c02e92685/model.glb",
+  "note": "角色 · 19,384 三角 · 1.31×1.90×1.31 m",
+  "downloadedAt": "2027-01-01T10:38:55.526074+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/eb8562b5610cd19bca80d25e2cf64d011e569fbcd275313bd5dbbb6411f0d9c9"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-wild-animals-cartoon-hippo",
+  "safeId": "mint-wild-animals-cartoon-hippo-54e74ba262",
+  "name": "Cartoon Hippo",
+  "cat": "BOSS",
+  "sub": "boss_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/52c90a8ff44fa2dbdf577457f344d1056011de24bd921659d384537e41c20f0c",
+  "bytes": 1198684,
+  "sha256": "da5855278f713687506f0d0273bb491ab0835208aa373d0c8a7f23fbf180cb7e",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-wild-animals-cartoon-hippo-54e74ba262/model.glb",
+  "note": "野生動物 · 19,322 三角 · 1.38×1.92×1.24 m",
+  "downloadedAt": "2026-12-31T10:20:19.199133+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/52c90a8ff44fa2dbdf577457f344d1056011de24bd921659d384537e41c20f0c"
+}

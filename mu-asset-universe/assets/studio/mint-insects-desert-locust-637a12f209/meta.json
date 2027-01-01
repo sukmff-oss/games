@@ -1,0 +1,21 @@
+{
+  "id": "mint-insects-desert-locust",
+  "safeId": "mint-insects-desert-locust-637a12f209",
+  "name": "Desert Locust",
+  "cat": "座騎",
+  "sub": "mount_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/1fad96609c44f06158bfc674de2ecd2f4504b4f9481b8e3e1cd1e44433681dfc",
+  "bytes": 2542080,
+  "sha256": "e192a22ef7b0e00289f79640825ad3243e20a60d021e9ce12a0b2747e09c8167",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-insects-desert-locust-637a12f209/model.glb",
+  "note": "昆蟲 · 18,644 三角 · 1.62×1.05×1.91 m",
+  "downloadedAt": "2026-12-31T09:43:40.467163+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/1fad96609c44f06158bfc674de2ecd2f4504b4f9481b8e3e1cd1e44433681dfc"
+}

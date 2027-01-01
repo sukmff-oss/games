@@ -1,0 +1,21 @@
+{
+  "id": "mint-pets-cartoon-goldfish",
+  "safeId": "mint-pets-cartoon-goldfish-1aab05abb7",
+  "name": "Cartoon Goldfish",
+  "cat": "動物",
+  "sub": "animal_pet",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/64c8cbf1d793f1297f4269ad6ef97687a3e37eb9203474fd1787f2fd78009c85",
+  "bytes": 1313188,
+  "sha256": "960526e76a118538f55fe66e4f8daef3b459ccd3bba4cbda1fca0f07da2e4740",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-pets-cartoon-goldfish-1aab05abb7/model.glb",
+  "note": "寵物 · 19,992 三角 · 1.91×1.82×1.77 m",
+  "downloadedAt": "2026-12-31T20:51:26.810331+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/64c8cbf1d793f1297f4269ad6ef97687a3e37eb9203474fd1787f2fd78009c85"
+}

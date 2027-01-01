@@ -1,0 +1,21 @@
+{
+  "id": "mint-food-watermelon-slice",
+  "safeId": "mint-food-watermelon-slice-4817eeed79",
+  "name": "Watermelon Slice",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/2df6b6581ac9ac9814ff55bad7e4d43e728324c24592326317c9eb5ec87f27a2",
+  "bytes": 1117120,
+  "sha256": "1c43ee4204279e0f65e002a08aed7d4ef01018fb645e9567235827643eb12a08",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-food-watermelon-slice-4817eeed79/model.glb",
+  "note": "食物 · 18,916 三角 · 1.73×1.91×1.07 m",
+  "downloadedAt": "2026-12-31T12:49:33.234335+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/2df6b6581ac9ac9814ff55bad7e4d43e728324c24592326317c9eb5ec87f27a2"
+}

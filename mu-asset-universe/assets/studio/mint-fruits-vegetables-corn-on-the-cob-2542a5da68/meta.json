@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-corn-on-the-cob",
+  "safeId": "mint-fruits-vegetables-corn-on-the-cob-2542a5da68",
+  "name": "Corn on the Cob",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/0a0b3eb2669b319b7665e4007fca83c0069d0170d601b1b370262f9c55a970a1",
+  "bytes": 1413340,
+  "sha256": "3fa32a7ae0dd0d9c7e5101b1f752350e648c2b8ff69869afcaa4434fcc5d7ec1",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-corn-on-the-cob-2542a5da68/model.glb",
+  "note": "蔬果 · 18,750 三角 · 1.70×1.90×1.80 m",
+  "downloadedAt": "2027-01-01T08:22:06.800678+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/0a0b3eb2669b319b7665e4007fca83c0069d0170d601b1b370262f9c55a970a1"
+}

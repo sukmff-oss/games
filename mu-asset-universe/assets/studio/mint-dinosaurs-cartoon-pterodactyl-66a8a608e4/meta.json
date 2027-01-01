@@ -1,0 +1,21 @@
+{
+  "id": "mint-dinosaurs-cartoon-pterodactyl",
+  "safeId": "mint-dinosaurs-cartoon-pterodactyl-66a8a608e4",
+  "name": "Cartoon Pterodactyl",
+  "cat": "動物",
+  "sub": "animal_wild",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/b659cf087561e08445bbd12b8b3d7aa2c06396a28db9946f908b9c8de7eafa6c",
+  "bytes": 1290616,
+  "sha256": "1d62c8303565c964eabf079f7ba2da081d2ea96e5c4b4a17c92e1119ab58d4e6",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-dinosaurs-cartoon-pterodactyl-66a8a608e4/model.glb",
+  "note": "恐龍 · 19,934 三角 · 1.88×1.51×1.48 m",
+  "downloadedAt": "2027-01-01T11:31:38.355114+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/b659cf087561e08445bbd12b8b3d7aa2c06396a28db9946f908b9c8de7eafa6c"
+}

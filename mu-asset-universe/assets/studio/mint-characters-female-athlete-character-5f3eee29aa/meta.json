@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-female-athlete-character",
+  "safeId": "mint-characters-female-athlete-character-5f3eee29aa",
+  "name": "Female Athlete Character",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/da92b71e47f2dafb2bbcf292192b0e3170acf8bec8d0d46ee8ba8ccd5c4a5158",
+  "bytes": 1245956,
+  "sha256": "46fb86d068eb1da7c6ec28e8873723794a07645765d91b969d649ed5eb58d69e",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-female-athlete-character-5f3eee29aa/model.glb",
+  "note": "角色 · 18,668 三角 · 0.68×1.91×0.35 m",
+  "downloadedAt": "2027-01-01T10:54:50.746795+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/da92b71e47f2dafb2bbcf292192b0e3170acf8bec8d0d46ee8ba8ccd5c4a5158"
+}

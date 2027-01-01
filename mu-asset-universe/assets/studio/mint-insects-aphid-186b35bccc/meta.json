@@ -1,0 +1,21 @@
+{
+  "id": "mint-insects-aphid",
+  "safeId": "mint-insects-aphid-186b35bccc",
+  "name": "Aphid",
+  "cat": "怪物",
+  "sub": "mon_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/e04fc0f8f4bec201f03dfc6fe056d7d6374ce590574b45b387d66b7e37875a0b",
+  "bytes": 1575536,
+  "sha256": "a207b06c97a941970293b98ac6c7e6c0adf45ec68ced5e81536bec1648f4e839",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-insects-aphid-186b35bccc/model.glb",
+  "note": "昆蟲 · 19,064 三角 · 1.42×1.61×1.89 m",
+  "downloadedAt": "2026-12-31T09:13:58.011168+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/e04fc0f8f4bec201f03dfc6fe056d7d6374ce590574b45b387d66b7e37875a0b"
+}

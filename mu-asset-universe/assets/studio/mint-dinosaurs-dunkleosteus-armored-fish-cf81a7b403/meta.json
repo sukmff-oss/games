@@ -1,0 +1,21 @@
+{
+  "id": "mint-dinosaurs-dunkleosteus-armored-fish",
+  "safeId": "mint-dinosaurs-dunkleosteus-armored-fish-cf81a7b403",
+  "name": "Dunkleosteus Armored Fish",
+  "cat": "動物",
+  "sub": "animal_fish",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/6a002dbec65ac2de980fbc7e8a8b9c6990d96c5d9e8b28398b6639bd627cb017",
+  "bytes": 2788348,
+  "sha256": "f01f38f0321cab3e22318253076e308592b5dc1b127bf358763514f2cbd109fb",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-dinosaurs-dunkleosteus-armored-fish-cf81a7b403/model.glb",
+  "note": "恐龍 · 19,420 三角 · 0.88×0.80×1.90 m",
+  "downloadedAt": "2026-12-31T09:13:41.994337+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/6a002dbec65ac2de980fbc7e8a8b9c6990d96c5d9e8b28398b6639bd627cb017"
+}

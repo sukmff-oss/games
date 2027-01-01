@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-cartoon-strawberry",
+  "safeId": "mint-fruits-vegetables-cartoon-strawberry-e0c75f0409",
+  "name": "Cartoon Strawberry",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/4569c54edc28728b2ce58501f1f010aecb0565a365696887c1a254fbb33b8000",
+  "bytes": 1185032,
+  "sha256": "6ed6704884e4b4187b6c53e1a618861bc194b11966cf33ab2e8399c0e4b0ed20",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-cartoon-strawberry-e0c75f0409/model.glb",
+  "note": "蔬果 · 18,628 三角 · 1.56×1.91×1.55 m",
+  "downloadedAt": "2026-12-31T12:49:38.353550+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/4569c54edc28728b2ce58501f1f010aecb0565a365696887c1a254fbb33b8000"
+}

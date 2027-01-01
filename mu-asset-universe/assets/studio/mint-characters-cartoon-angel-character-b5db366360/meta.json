@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-angel-character",
+  "safeId": "mint-characters-cartoon-angel-character-b5db366360",
+  "name": "Cartoon Angel Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/3be1028f12129185dc4d10abd8f905bf843fe4f5d3a0d5593ed95e597c653f18",
+  "bytes": 1449988,
+  "sha256": "f10126609f517779a6714dcc6df5ee1de6d30624c42fc5a940545a383e45fe10",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-angel-character-b5db366360/model.glb",
+  "note": "角色 · 19,522 三角 · 1.09×1.91×0.94 m",
+  "downloadedAt": "2027-01-01T10:16:53.210751+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/3be1028f12129185dc4d10abd8f905bf843fe4f5d3a0d5593ed95e597c653f18"
+}

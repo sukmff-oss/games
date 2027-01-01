@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-orange-slice",
+  "safeId": "mint-fruits-vegetables-orange-slice-ceff245a7b",
+  "name": "Orange Slice",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/708c645eab4d009604bbc0764b03f346f576c64faf2c9a87a4c851a22c4079c7",
+  "bytes": 1235532,
+  "sha256": "6ec1ea7168faf81bd004c9050f98bf26b4c85251c677b5efde233d15eeaaeec2",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-orange-slice-ceff245a7b/model.glb",
+  "note": "蔬果 · 19,612 三角 · 1.90×1.53×1.40 m",
+  "downloadedAt": "2027-01-01T08:22:46.711599+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/708c645eab4d009604bbc0764b03f346f576c64faf2c9a87a4c851a22c4079c7"
+}

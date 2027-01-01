@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-indian-boy-character",
+  "safeId": "mint-characters-cartoon-indian-boy-character-6bc199dd62",
+  "name": "Cartoon Indian Boy Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/6f9c2289e6b23fcff2d7aac97140e7b429e6a313b3d26f144471f8df9c9b25dc",
+  "bytes": 1461364,
+  "sha256": "3659498a7705ba0c3628f8f2b6584e532f9412305c6c1c675b55db80b2f9c09d",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-indian-boy-character-6bc199dd62/model.glb",
+  "note": "角色 · 19,398 三角 · 1.06×1.90×0.80 m",
+  "downloadedAt": "2027-01-01T10:25:02.759137+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/6f9c2289e6b23fcff2d7aac97140e7b429e6a313b3d26f144471f8df9c9b25dc"
+}

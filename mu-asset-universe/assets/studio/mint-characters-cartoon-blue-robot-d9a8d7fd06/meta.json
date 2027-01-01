@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-blue-robot",
+  "safeId": "mint-characters-cartoon-blue-robot-d9a8d7fd06",
+  "name": "Cartoon Blue Robot",
+  "cat": "BOSS",
+  "sub": "boss_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/f9124649c03245c0aadbf02af1d8229fc11b33441f5f49c8e91e54ce923048ec",
+  "bytes": 1256996,
+  "sha256": "ee9548ec4bd869b96cd37624a286620d86758e6ffa56a6733054c3d8b8576e6f",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-blue-robot-d9a8d7fd06/model.glb",
+  "note": "角色 · 19,420 三角 · 1.63×1.89×0.96 m",
+  "downloadedAt": "2026-12-31T10:18:57.182248+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/f9124649c03245c0aadbf02af1d8229fc11b33441f5f49c8e91e54ce923048ec"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-food-whole-watermelon",
+  "safeId": "mint-food-whole-watermelon-b6eae18ba4",
+  "name": "Whole Watermelon",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/1bb995322de609b8f4f2dd6ff78be1c56e4518681e6b6cadffebbfa1b97661d7",
+  "bytes": 1448728,
+  "sha256": "d884ff034d70606e9a6fc0f39c1130792da0479ba33bedfefe09a8fc308e04cb",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-food-whole-watermelon-b6eae18ba4/model.glb",
+  "note": "食物 · 19,010 三角 · 1.32×1.88×1.32 m",
+  "downloadedAt": "2026-12-31T12:49:35.935375+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/1bb995322de609b8f4f2dd6ff78be1c56e4518681e6b6cadffebbfa1b97661d7"
+}

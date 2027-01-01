@@ -1,0 +1,21 @@
+{
+  "id": "mint-dinosaurs-low-poly-tyrannosaurus",
+  "safeId": "mint-dinosaurs-low-poly-tyrannosaurus-464b939c53",
+  "name": "Low Poly Tyrannosaurus",
+  "cat": "BOSS",
+  "sub": "boss_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/ceaff5b6f00cfea8b2dfb8dc4890d4b59b6692cb31e1b5f54ddd469c8d1906e5",
+  "bytes": 1197144,
+  "sha256": "2c46b0d7d8a7dead6fb08c33f6da59aaee4b3ebe7de684cb5904ea84623fbaad",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-dinosaurs-low-poly-tyrannosaurus-464b939c53/model.glb",
+  "note": "恐龍 · 18,830 三角 · 0.87×1.39×1.92 m",
+  "downloadedAt": "2027-01-01T11:38:48.948859+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/ceaff5b6f00cfea8b2dfb8dc4890d4b59b6692cb31e1b5f54ddd469c8d1906e5"
+}

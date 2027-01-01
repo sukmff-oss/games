@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-chibi-robot-character",
+  "safeId": "mint-characters-chibi-robot-character-0900db3463",
+  "name": "Chibi Robot Character",
+  "cat": "人物",
+  "sub": "human_robot",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/281fd5ee1ce63ea7fa1ec7cd7d3e6ee1fbe0bdb42536d546da16721c45af85c6",
+  "bytes": 1528780,
+  "sha256": "7d92b61040965187cb0e915267955e68894752fa0f963fe63e391ec584a3765a",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-chibi-robot-character-0900db3463/model.glb",
+  "note": "角色 · 19,726 三角 · 1.55×1.90×1.18 m",
+  "downloadedAt": "2026-12-31T18:43:30.726668+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/281fd5ee1ce63ea7fa1ec7cd7d3e6ee1fbe0bdb42536d546da16721c45af85c6"
+}

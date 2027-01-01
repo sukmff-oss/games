@@ -1,0 +1,21 @@
+{
+  "id": "rig-65271717242",
+  "safeId": "rig-65271717242-b9bbb45785",
+  "name": "Enemy",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "Quaternius",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/platformer_game_pack/Enemy.glb",
+  "bytes": 159796,
+  "sha256": "1432712fb6a0734adbed0a13fea9d1f793908e6757dd0e4fd97f20aeb9021d6a",
+  "bones": 7,
+  "skins": 3,
+  "animations": 10,
+  "meshes": 3,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-65271717242-b9bbb45785/model.glb",
+  "note": "Quaternius 動畫包 · CC0 · 🦴 骨骼綁定（21 根骨骼） · 🎬 10 組動畫",
+  "downloadedAt": "2026-12-31T18:57:59.751499+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/platformer_game_pack/Enemy.glb"
+}

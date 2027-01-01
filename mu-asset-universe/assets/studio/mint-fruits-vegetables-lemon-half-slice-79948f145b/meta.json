@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-lemon-half-slice",
+  "safeId": "mint-fruits-vegetables-lemon-half-slice-79948f145b",
+  "name": "Lemon Half Slice",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/41cdaf422e6911657260515d24c807017fb52d205b6ed5fb1dae50d004a09517",
+  "bytes": 1053196,
+  "sha256": "c9e1dfbf6c89fbd30b293d43832d0a456eb5d0c43cef3df24917dd447e4bc0f0",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-lemon-half-slice-79948f145b/model.glb",
+  "note": "蔬果 · 19,650 三角 · 1.90×1.65×1.81 m",
+  "downloadedAt": "2027-01-01T08:22:35.746930+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/41cdaf422e6911657260515d24c807017fb52d205b6ed5fb1dae50d004a09517"
+}

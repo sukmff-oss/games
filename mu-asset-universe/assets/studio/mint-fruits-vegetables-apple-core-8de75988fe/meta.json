@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-apple-core",
+  "safeId": "mint-fruits-vegetables-apple-core-8de75988fe",
+  "name": "Apple Core",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/62afc49f1bfdcf530718cff8ed6b2b06861903fec8fafe53dc09d9052602f632",
+  "bytes": 1443428,
+  "sha256": "b71afd6448186c14d2410ca05daf6f99d9ba40341b6d29230ac9dfc7a0e642cf",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-apple-core-8de75988fe/model.glb",
+  "note": "蔬果 · 18,854 三角 · 1.26×1.90×1.28 m",
+  "downloadedAt": "2026-12-31T12:49:50.508957+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/62afc49f1bfdcf530718cff8ed6b2b06861903fec8fafe53dc09d9052602f632"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "milktruck",
+  "safeId": "milktruck-768c39b052",
+  "name": "MilkTruck 冷藏車",
+  "cat": "座騎",
+  "sub": "mount_beast",
+  "source": "Khronos glTF Sample Assets",
+  "license": "各模型原始授權（詳見來源）",
+  "sourceUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/CesiumMilkTruck/glTF-Binary/CesiumMilkTruck.glb",
+  "bytes": 369980,
+  "sha256": "09371b34608116de5842d23abe260bf11acf3e1554daf334a647eb566eee5c49",
+  "bones": 0,
+  "skins": 0,
+  "animations": 1,
+  "meshes": 2,
+  "extensionsRequired": [],
+  "url": "../assets/studio/milktruck-768c39b052/model.glb",
+  "note": "可駕駛的載具模型，含輪胎動畫與完整貼圖",
+  "downloadedAt": "2026-12-31T12:50:44.803536+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/CesiumMilkTruck/glTF-Binary/CesiumMilkTruck.glb"
+}

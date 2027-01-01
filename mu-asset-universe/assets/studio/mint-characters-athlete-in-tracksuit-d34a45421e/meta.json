@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-athlete-in-tracksuit",
+  "safeId": "mint-characters-athlete-in-tracksuit-d34a45421e",
+  "name": "Athlete in Tracksuit",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/2c5a27b69f2642a7e74bbbb2e5a551a738511edd37e619f303313705ae2c3fcf",
+  "bytes": 1321876,
+  "sha256": "898d749efe4b14defb0169337f64ed2b2ed1da3de9108ae028062b585f9dbd6a",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-athlete-in-tracksuit-d34a45421e/model.glb",
+  "note": "角色 · 19,372 三角 · 0.73×1.90×0.36 m",
+  "downloadedAt": "2027-01-01T10:02:04.957611+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/2c5a27b69f2642a7e74bbbb2e5a551a738511edd37e619f303313705ae2c3fcf"
+}

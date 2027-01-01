@@ -1,0 +1,21 @@
+{
+  "id": "mint-food-low-poly-pear",
+  "safeId": "mint-food-low-poly-pear-501c5a2aa1",
+  "name": "Low Poly Pear",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/7f561b87269c0ba22b277ebf5c087fa12ab05ac33d71ff6e058534fa6af97835",
+  "bytes": 1225760,
+  "sha256": "0d20d91dca44354741dab1ae11c98db7d28ef7a8c5ea01ab120f8a4a0cf6ffdb",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-food-low-poly-pear-501c5a2aa1/model.glb",
+  "note": "食物 · 19,568 三角 · 1.17×1.90×1.17 m",
+  "downloadedAt": "2026-12-31T12:48:59.282251+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/7f561b87269c0ba22b277ebf5c087fa12ab05ac33d71ff6e058534fa6af97835"
+}

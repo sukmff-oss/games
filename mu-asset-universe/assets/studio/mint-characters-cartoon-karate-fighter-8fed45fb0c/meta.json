@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-karate-fighter",
+  "safeId": "mint-characters-cartoon-karate-fighter-8fed45fb0c",
+  "name": "Cartoon Karate Fighter",
+  "cat": "載具",
+  "sub": "vehicle_air",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/455ab1cba97d936d980ee0596cce27eb6fd80b674bf53526ad0e6b348b9b1b0c",
+  "bytes": 1512440,
+  "sha256": "a4e484ed2e8b317ba6944351f8c20e53bc0b683e2cfda2388a0e1b7cf2bd5e9b",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-karate-fighter-8fed45fb0c/model.glb",
+  "note": "角色 · 19,972 三角 · 1.56×1.89×1.07 m",
+  "downloadedAt": "2026-12-31T08:32:25.196848+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/455ab1cba97d936d980ee0596cce27eb6fd80b674bf53526ad0e6b348b9b1b0c"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-female-surgeon-in-scrubs",
+  "safeId": "mint-characters-female-surgeon-in-scrubs-bae472f172",
+  "name": "Female Surgeon in Scrubs",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/ce29e115f61da248c122c458cb65fdfe2b577642fd314fa8ac475c4a513581ea",
+  "bytes": 1149340,
+  "sha256": "41894c2b90ec0fda9bc630c4160062f01e1e13e422a75e7549b1e108363b36ed",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-female-surgeon-in-scrubs-bae472f172/model.glb",
+  "note": "角色 · 19,086 三角 · 0.58×1.90×0.42 m",
+  "downloadedAt": "2027-01-01T11:02:35.858563+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/ce29e115f61da248c122c458cb65fdfe2b577642fd314fa8ac475c4a513581ea"
+}

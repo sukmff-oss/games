@@ -1,0 +1,25 @@
+{
+  "id": "rig-character-zombie-65",
+  "safeId": "rig-character-zombie-65-e9ce52a2d8",
+  "name": "character zombie",
+  "cat": "怪物",
+  "sub": "mon_demon",
+  "source": "Kenney",
+  "license": "依 Kenney 原始授權",
+  "sourceUrl": "https://raw.githubusercontent.com/shorepine/kenney/main/3d/graveyard/character-zombie.glb",
+  "bytes": 256036,
+  "sha256": "c94c162eddc5bb8e304e4765ce3721688693bcf9afc48123ef964ccc51507732",
+  "bones": 0,
+  "skins": 0,
+  "animations": 32,
+  "meshes": 6,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-character-zombie-65-e9ce52a2d8/model.glb",
+  "note": "真實 GLB · static / idle / walk",
+  "downloadedAt": "2026-12-31T12:00:24.008511+00:00",
+  "finalUrl": "../assets/studio/rig-character-zombie-65-e9ce52a2d8/model.glb",
+  "embeddedResources": [
+    "Textures/colormap.png"
+  ],
+  "packagingNote": "原始 Kenney GLB；外部 colormap.png 已嵌入，網格、骨架與動畫未重建。"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-air-hostess-in-red-uniform",
+  "safeId": "mint-characters-air-hostess-in-red-uniform-c6e7a2a72a",
+  "name": "Air Hostess in Red Uniform",
+  "cat": "裝備",
+  "sub": "equip_cloth",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/f60a30fb66dd34e27033fb771f08906e547713d5cd2469d235187069cb43a7e4",
+  "bytes": 1394284,
+  "sha256": "baa3f0698dfcfa7c14708f8e724b7054a18a01e58618d7159b92e565b77c5af1",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-air-hostess-in-red-uniform-c6e7a2a72a/model.glb",
+  "note": "角色 · 19,172 三角 · 0.58×1.92×0.40 m",
+  "downloadedAt": "2027-01-01T09:40:27.623855+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/f60a30fb66dd34e27033fb771f08906e547713d5cd2469d235187069cb43a7e4"
+}

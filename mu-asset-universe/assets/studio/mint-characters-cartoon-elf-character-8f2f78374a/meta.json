@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-elf-character",
+  "safeId": "mint-characters-cartoon-elf-character-8f2f78374a",
+  "name": "Cartoon Elf Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/28e9c69cd8ea1ee6781e3b0cc2e5ce5289855102c95b27c82af4fb96e1117a50",
+  "bytes": 1370144,
+  "sha256": "35fbe77ec9095594170bd3aaf085cb13626baa1c47ef62172976a4d521035cb0",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-elf-character-8f2f78374a/model.glb",
+  "note": "角色 · 18,540 三角 · 1.30×1.90×0.86 m",
+  "downloadedAt": "2027-01-01T10:22:18.056168+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/28e9c69cd8ea1ee6781e3b0cc2e5ce5289855102c95b27c82af4fb96e1117a50"
+}

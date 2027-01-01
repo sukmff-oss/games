@@ -1,0 +1,21 @@
+{
+  "id": "mint-dinosaurs-cartoon-triceratops",
+  "safeId": "mint-dinosaurs-cartoon-triceratops-8891bd4cf0",
+  "name": "Cartoon Triceratops",
+  "cat": "動物",
+  "sub": "animal_wild",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/b1fcbca78e65306fb877dc4063db3d4f3ab9f90e00cf2d92807c32c4846c97ad",
+  "bytes": 1135624,
+  "sha256": "d89d1da5add41ea0339b0f1a2297b27c70f66878060953eaa8b7342f2aaab56c",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-dinosaurs-cartoon-triceratops-8891bd4cf0/model.glb",
+  "note": "恐龍 · 19,330 三角 · 1.90×1.67×1.90 m",
+  "downloadedAt": "2027-01-01T11:31:54.139180+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/b1fcbca78e65306fb877dc4063db3d4f3ab9f90e00cf2d92807c32c4846c97ad"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-blue-and-gold-macaw",
+  "safeId": "mint-birds-blue-and-gold-macaw-118a380483",
+  "name": "Blue and Gold Macaw",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/9359b528e560f2b6c3996496ebcadaea9f2b8c3a3d7d893d585c176fb27f3d03",
+  "bytes": 1492420,
+  "sha256": "d9ec64a0d1003b94135de46852eab4c7b40a9a339be45918d5fb1fcd9595ef49",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-blue-and-gold-macaw-118a380483/model.glb",
+  "note": "鳥類 · 19,574 三角 · 1.44×1.90×1.57 m",
+  "downloadedAt": "2026-12-31T19:31:28.768774+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/9359b528e560f2b6c3996496ebcadaea9f2b8c3a3d7d893d585c176fb27f3d03"
+}

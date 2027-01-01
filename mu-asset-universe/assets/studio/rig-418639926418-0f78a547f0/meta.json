@@ -1,0 +1,21 @@
+{
+  "id": "rig-418639926418",
+  "safeId": "rig-418639926418-0f78a547f0",
+  "name": "Enemy 2Legs",
+  "cat": "BOSS",
+  "sub": "boss_beast",
+  "source": "Quaternius",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/cyberpunk_pack/Enemy_2Legs.glb",
+  "bytes": 563656,
+  "sha256": "d5d1de1481560415c9006dd1989c2dd09ee1b59955c43bcd8d331445a5e69cb7",
+  "bones": 15,
+  "skins": 1,
+  "animations": 7,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-418639926418-0f78a547f0/model.glb",
+  "note": "Quaternius 動畫包 · CC0 · 🦴 骨骼綁定（15 根骨骼） · 🎬 7 組動畫",
+  "downloadedAt": "2026-12-31T18:58:01.150211+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/cyberpunk_pack/Enemy_2Legs.glb"
+}

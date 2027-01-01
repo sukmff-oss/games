@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-bellhop-character",
+  "safeId": "mint-characters-bellhop-character-f7617c3ba6",
+  "name": "Bellhop Character",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/7a8554639a55501b92ca95f9522fc071489e0ce8c5a47b7eaeb47fef53bc2b3c",
+  "bytes": 1363292,
+  "sha256": "c975cbeb51ef64333838fccebb0a02e26ac4ceba6ba7a619c692a8d8ee99d66c",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-bellhop-character-f7617c3ba6/model.glb",
+  "note": "角色 · 18,978 三角 · 0.71×1.90×0.35 m",
+  "downloadedAt": "2027-01-01T10:08:14.228628+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/7a8554639a55501b92ca95f9522fc071489e0ce8c5a47b7eaeb47fef53bc2b3c"
+}

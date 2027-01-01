@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-teenage-girl-character",
+  "safeId": "mint-characters-cartoon-teenage-girl-character-834ff61d29",
+  "name": "Cartoon Teenage Girl Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/c6520ae57fda27b286ac17b0a2c7accf8b428b4e27d26abb858de2c741d9d1cd",
+  "bytes": 1428704,
+  "sha256": "1614b8f020f0d25a94f86de0822252e13f4225ad968060367cacffa38328ff01",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-teenage-girl-character-834ff61d29/model.glb",
+  "note": "角色 · 19,280 三角 · 0.94×1.90×0.96 m",
+  "downloadedAt": "2027-01-01T10:31:29.701930+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/c6520ae57fda27b286ac17b0a2c7accf8b428b4e27d26abb858de2c741d9d1cd"
+}

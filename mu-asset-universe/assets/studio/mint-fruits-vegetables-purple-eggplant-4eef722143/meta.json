@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-purple-eggplant",
+  "safeId": "mint-fruits-vegetables-purple-eggplant-4eef722143",
+  "name": "Purple Eggplant",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/8b13196d915fd330917751470eda50124b435a54b07ae04c8611374054c03cb1",
+  "bytes": 1320860,
+  "sha256": "66f3e64633dfcd8f4200ae3f0b2245a5005a184a0cdb77679440d041f43c80fe",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-purple-eggplant-4eef722143/model.glb",
+  "note": "蔬果 · 19,158 三角 · 0.89×1.90×0.89 m",
+  "downloadedAt": "2027-01-01T08:23:02.783513+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/8b13196d915fd330917751470eda50124b435a54b07ae04c8611374054c03cb1"
+}

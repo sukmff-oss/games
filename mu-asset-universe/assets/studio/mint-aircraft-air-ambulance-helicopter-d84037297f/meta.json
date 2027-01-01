@@ -1,0 +1,21 @@
+{
+  "id": "mint-aircraft-air-ambulance-helicopter",
+  "safeId": "mint-aircraft-air-ambulance-helicopter-d84037297f",
+  "name": "Air Ambulance Helicopter",
+  "cat": "載具",
+  "sub": "vehicle_car",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/9731ae1116c33ee1f2c65d37c69adc4165bdfec34ebf4ee94788e0fd384a8d99",
+  "bytes": 2236416,
+  "sha256": "9cc027747dc4bf2adb8768ccd5e1d038eb58712abe194d603ac029d2dd40f3fd",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-aircraft-air-ambulance-helicopter-d84037297f/model.glb",
+  "note": "航空器 · 19,324 三角 · 1.59×0.92×1.90 m",
+  "downloadedAt": "2026-12-31T08:29:38.559600+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/9731ae1116c33ee1f2c65d37c69adc4165bdfec34ebf4ee94788e0fd384a8d99"
+}

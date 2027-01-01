@@ -1,0 +1,21 @@
+{
+  "id": "mint-insects-green-praying-mantis",
+  "safeId": "mint-insects-green-praying-mantis-61a9a67dff",
+  "name": "Green Praying Mantis",
+  "cat": "動物",
+  "sub": "animal_insect",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/6346c7944927622a7143ecaf19043240c349d1ac42157f983a13c176e8b11bbc",
+  "bytes": 1640608,
+  "sha256": "8d836346b55a19b73cbfb8800b65ca5425c8bf7ef9090ea69db8ffc989bfbdde",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-insects-green-praying-mantis-61a9a67dff/model.glb",
+  "note": "昆蟲 · 19,758 三角 · 1.50×1.81×1.37 m",
+  "downloadedAt": "2026-12-31T19:29:34.350535+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/6346c7944927622a7143ecaf19043240c349d1ac42157f983a13c176e8b11bbc"
+}

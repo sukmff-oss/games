@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-policewoman-character",
+  "safeId": "mint-characters-cartoon-policewoman-character-a444096bdc",
+  "name": "Cartoon Policewoman Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/ccb260d9d46587990554669b5d779d4c41df8d3ac731118c025bde3509489cf3",
+  "bytes": 1360276,
+  "sha256": "76e941028fa46a9260a4756885ebe84cdf6f1af26eee05574341757e29546ef8",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-policewoman-character-a444096bdc/model.glb",
+  "note": "角色 · 19,390 三角 · 0.74×1.89×0.90 m",
+  "downloadedAt": "2027-01-01T10:28:26.903978+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/ccb260d9d46587990554669b5d779d4c41df8d3ac731118c025bde3509489cf3"
+}

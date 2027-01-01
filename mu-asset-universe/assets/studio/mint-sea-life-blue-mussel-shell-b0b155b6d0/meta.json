@@ -1,0 +1,21 @@
+{
+  "id": "mint-sea-life-blue-mussel-shell",
+  "safeId": "mint-sea-life-blue-mussel-shell-b0b155b6d0",
+  "name": "Blue Mussel Shell",
+  "cat": "動物",
+  "sub": "animal_fish",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/68f1322807ccb02ab8f36d4f761acae680cc333b036a5d416a8317a41367b06a",
+  "bytes": 1300712,
+  "sha256": "69e622ff3ccd6e97f804ce1fd4f49b3f223efe242410a986c44d49a041f5f1ac",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-sea-life-blue-mussel-shell-b0b155b6d0/model.glb",
+  "note": "海洋生物 · 19,912 三角 · 1.81×1.91×1.13 m",
+  "downloadedAt": "2026-12-31T12:42:26.656657+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/68f1322807ccb02ab8f36d4f761acae680cc333b036a5d416a8317a41367b06a"
+}

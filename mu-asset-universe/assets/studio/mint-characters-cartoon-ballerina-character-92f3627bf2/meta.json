@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-ballerina-character",
+  "safeId": "mint-characters-cartoon-ballerina-character-92f3627bf2",
+  "name": "Cartoon Ballerina Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/0df86203131a45bf42ae70e9faa29b2b3165edee203a9eb06c94a96fc750ac6e",
+  "bytes": 1381256,
+  "sha256": "a20b4b6eaecdc64f729f79f3f4941084de7b376d98c936073a2248fb051d64c4",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-ballerina-character-92f3627bf2/model.glb",
+  "note": "角色 · 19,826 三角 · 1.04×1.90×1.05 m",
+  "downloadedAt": "2027-01-01T10:17:54.333101+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/0df86203131a45bf42ae70e9faa29b2b3165edee203a9eb06c94a96fc750ac6e"
+}

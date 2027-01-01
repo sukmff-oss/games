@@ -1,0 +1,21 @@
+{
+  "id": "rig-430363071946",
+  "safeId": "rig-430363071946-f381513601",
+  "name": "Enemy Large Gun",
+  "cat": "BOSS",
+  "sub": "boss_beast",
+  "source": "Quaternius",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/cyberpunk_pack/Enemy_Large_Gun.glb",
+  "bytes": 711592,
+  "sha256": "5c5f5b28c002592f590b23503c2cb98bf230293b165e56496d650bd6eeaafd9e",
+  "bones": 15,
+  "skins": 1,
+  "animations": 8,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-430363071946-f381513601/model.glb",
+  "note": "Quaternius 動畫包 · CC0 · 🦴 骨骼綁定（15 根骨骼） · 🎬 8 組動畫",
+  "downloadedAt": "2026-12-31T18:59:29.352392+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/cyberpunk_pack/Enemy_Large_Gun.glb"
+}

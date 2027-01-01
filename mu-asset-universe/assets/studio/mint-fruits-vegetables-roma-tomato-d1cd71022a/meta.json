@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-roma-tomato",
+  "safeId": "mint-fruits-vegetables-roma-tomato-d1cd71022a",
+  "name": "Roma Tomato",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/0f4996ed91817d8b89f905a5c10ab1d615a6bd9a4bb25fedb5bc24525265a386",
+  "bytes": 1097044,
+  "sha256": "5c46bb9b82632922ad74f3e9d00a590a42dc4b87d0906ce10f2285302b10bfe1",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-roma-tomato-d1cd71022a/model.glb",
+  "note": "蔬果 · 18,770 三角 · 1.19×1.90×1.20 m",
+  "downloadedAt": "2027-01-01T08:23:19.796067+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/0f4996ed91817d8b89f905a5c10ab1d615a6bd9a4bb25fedb5bc24525265a386"
+}

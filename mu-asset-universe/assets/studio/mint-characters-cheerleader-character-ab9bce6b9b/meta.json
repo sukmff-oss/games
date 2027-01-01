@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cheerleader-character",
+  "safeId": "mint-characters-cheerleader-character-ab9bce6b9b",
+  "name": "Cheerleader Character",
+  "cat": "人物",
+  "sub": "human_mascot",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/7a07f04c2ab415ea532af8a0e03554c9e1dba75f3aa3e21796660abd5f219211",
+  "bytes": 2426848,
+  "sha256": "8d0f9478c512855f415e40fc7de861b21a4698fba7f89d6187593be9610828a7",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cheerleader-character-ab9bce6b9b/model.glb",
+  "note": "角色 · 19,600 三角 · 1.05×1.86×0.39 m",
+  "downloadedAt": "2027-01-01T10:34:58.766920+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/7a07f04c2ab415ea532af8a0e03554c9e1dba75f3aa3e21796660abd5f219211"
+}

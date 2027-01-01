@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-detective",
+  "safeId": "mint-characters-detective-1b19ccdd6b",
+  "name": "Detective",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/5bbebe1243d33c8d4984fcb5bed70255c27c3170be613ec1f733ed91d93274b0",
+  "bytes": 1433300,
+  "sha256": "070019f3ba4c87726626ebff63582032aad37f5493636db657dccc8183b18d73",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-detective-1b19ccdd6b/model.glb",
+  "note": "角色 · 19,892 三角 · 0.74×1.91×0.59 m",
+  "downloadedAt": "2027-01-01T10:48:05.791302+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/5bbebe1243d33c8d4984fcb5bed70255c27c3170be613ec1f733ed91d93274b0"
+}

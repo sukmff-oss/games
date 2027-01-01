@@ -1,0 +1,21 @@
+{
+  "id": "mint-food-low-poly-red-mushroom",
+  "safeId": "mint-food-low-poly-red-mushroom-5dce5b4d04",
+  "name": "Low Poly Red Mushroom",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/0726929c3d4ec9d915b4c8676c4ebfa27f78c36f37cacc365707b1ab2cb7f4cc",
+  "bytes": 1259656,
+  "sha256": "311afe2d3d596b00a0a97fe98f5baf5067b1d48a01e8948db40853bd01c7edbe",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-food-low-poly-red-mushroom-5dce5b4d04/model.glb",
+  "note": "食物 · 18,600 三角 · 1.90×1.78×1.89 m",
+  "downloadedAt": "2026-12-31T12:49:01.770087+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/0726929c3d4ec9d915b4c8676c4ebfa27f78c36f37cacc365707b1ab2cb7f4cc"
+}

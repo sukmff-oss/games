@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-black-boy-character",
+  "safeId": "mint-characters-black-boy-character-64888741f1",
+  "name": "Black Boy Character",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/0d8dc229dfe8b4e147f731f93263869c473a7b991cfbaab2d2a13f41220f4ed4",
+  "bytes": 1420632,
+  "sha256": "c5f12549559877e380ba4ad517513fe5ad66928621338db111718ce7a544bd88",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-black-boy-character-64888741f1/model.glb",
+  "note": "角色 · 18,960 三角 · 0.95×1.91×0.39 m",
+  "downloadedAt": "2027-01-01T10:09:35.743292+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/0d8dc229dfe8b4e147f731f93263869c473a7b991cfbaab2d2a13f41220f4ed4"
+}

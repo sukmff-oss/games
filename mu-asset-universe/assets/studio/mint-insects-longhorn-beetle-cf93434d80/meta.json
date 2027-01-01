@@ -1,0 +1,21 @@
+{
+  "id": "mint-insects-longhorn-beetle",
+  "safeId": "mint-insects-longhorn-beetle-cf93434d80",
+  "name": "Longhorn Beetle",
+  "cat": "動物",
+  "sub": "animal_insect",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/bf0487033c55f3054e0cea582e29baeeb635a9ae3672aff49abda913bd0969f4",
+  "bytes": 1766708,
+  "sha256": "af64264c9bd79f82af5c13c7373799c95c6048f08c8ab5ed7292dd2f847bf6e4",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-insects-longhorn-beetle-cf93434d80/model.glb",
+  "note": "昆蟲 · 19,740 三角 · 1.89×1.23×1.06 m",
+  "downloadedAt": "2026-12-31T19:29:27.150977+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/bf0487033c55f3054e0cea582e29baeeb635a9ae3672aff49abda913bd0969f4"
+}

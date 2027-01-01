@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-chinese-man-in-tang-suit",
+  "safeId": "mint-characters-chinese-man-in-tang-suit-15dd1dce82",
+  "name": "Chinese Man in Tang Suit",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/c00cbd8f5b10e186dd63e4285c3ca3d205c15a23d97abdbc94bf9d9670d20cd0",
+  "bytes": 1256736,
+  "sha256": "e84fc35e3a6fff962c13ad7227c9562124d0551e526335222996a26d4fb26680",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-chinese-man-in-tang-suit-15dd1dce82/model.glb",
+  "note": "角色 · 19,526 三角 · 0.67×1.91×0.40 m",
+  "downloadedAt": "2027-01-01T10:40:03.720472+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/c00cbd8f5b10e186dd63e4285c3ca3d205c15a23d97abdbc94bf9d9670d20cd0"
+}

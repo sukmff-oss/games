@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-schoolgirl-character",
+  "safeId": "mint-characters-cartoon-schoolgirl-character-28d955715e",
+  "name": "Cartoon Schoolgirl Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/a1a75ed756bc11d8d843da0e84382e3c3ab5a17f9b704261b4d934aaea800107",
+  "bytes": 1300904,
+  "sha256": "a81b60b6bda60919bf093524b5d159bdb51dcd76c566810d6cbfbfc5d9281e39",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-schoolgirl-character-28d955715e/model.glb",
+  "note": "角色 · 18,296 三角 · 1.42×1.90×0.76 m",
+  "downloadedAt": "2027-01-01T10:29:27.866107+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/a1a75ed756bc11d8d843da0e84382e3c3ab5a17f9b704261b4d934aaea800107"
+}

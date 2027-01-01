@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-fantasy-giant-with-club",
+  "safeId": "mint-characters-fantasy-giant-with-club-7af891ec7e",
+  "name": "Fantasy Giant with Club",
+  "cat": "武器",
+  "sub": "wpn_axe",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/27bdb4f12c163d541aa3a7b79817788e87c496b6d1cecf56a3784da85c7c7d73",
+  "bytes": 2446528,
+  "sha256": "bdb54c1b895058b26fc7539a55a36b6b215d837b1d14db9bbaba777db7d512c6",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-fantasy-giant-with-club-7af891ec7e/model.glb",
+  "note": "角色 · 18,924 三角 · 1.37×1.92×1.09 m",
+  "downloadedAt": "2026-12-31T20:40:54.748388+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/27bdb4f12c163d541aa3a7b79817788e87c496b6d1cecf56a3784da85c7c7d73"
+}

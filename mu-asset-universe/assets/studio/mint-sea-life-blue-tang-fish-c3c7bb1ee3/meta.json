@@ -1,0 +1,21 @@
+{
+  "id": "mint-sea-life-blue-tang-fish",
+  "safeId": "mint-sea-life-blue-tang-fish-c3c7bb1ee3",
+  "name": "Blue Tang Fish",
+  "cat": "動物",
+  "sub": "animal_fish",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/84c37a2ad226930d42d78ed68982d4d0f4984b77f55c27f6f95a2b2b8f23cd8a",
+  "bytes": 1498976,
+  "sha256": "97b81777dd301f5525496a3e961db239a81c2a03cbad92db27332d1a9de86304",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-sea-life-blue-tang-fish-c3c7bb1ee3/model.glb",
+  "note": "海洋生物 · 19,482 三角 · 0.84×1.36×1.91 m",
+  "downloadedAt": "2026-12-31T12:42:46.359589+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/84c37a2ad226930d42d78ed68982d4d0f4984b77f55c27f6f95a2b2b8f23cd8a"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rig-561150122444",
+  "safeId": "rig-561150122444-85381592aa",
+  "name": "OldClassy Female",
+  "cat": "怪物",
+  "sub": "mon_beast",
+  "source": "Yametech12/ghostname-3d-assets",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/Yametech12/ghostname-3d-assets/HEAD/models/OldClassy_Female.glb",
+  "bytes": 1299552,
+  "sha256": "0c4bdaff4af87bbbbc43f439fcdca4d6b94ab36613e4ce4760f1b3959157d53b",
+  "bones": 23,
+  "skins": 1,
+  "animations": 17,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-561150122444-85381592aa/model.glb",
+  "note": "GitHub 開源模型庫 · 🦴 骨骼綁定（23 根骨骼） · 🎬 17 組動畫",
+  "downloadedAt": "2026-12-31T09:43:00.869987+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/Yametech12/ghostname-3d-assets/HEAD/models/OldClassy_Female.glb"
+}

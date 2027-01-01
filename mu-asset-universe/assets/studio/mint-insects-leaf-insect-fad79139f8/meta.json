@@ -1,0 +1,21 @@
+{
+  "id": "mint-insects-leaf-insect",
+  "safeId": "mint-insects-leaf-insect-fad79139f8",
+  "name": "Leaf Insect",
+  "cat": "環境",
+  "sub": "env_plant",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/0b0d17cda626d6ffd0477a8d0b073db5ef47e420e8c5ec07eacf72faacfc5ddd",
+  "bytes": 2183972,
+  "sha256": "7d445ad20d8897f4b9e934161fbd8f0e4966e4d4daa6ebccbf5bbb21f2ccd5e9",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-insects-leaf-insect-fad79139f8/model.glb",
+  "note": "昆蟲 · 19,398 三角 · 1.90×1.47×1.65 m",
+  "downloadedAt": "2026-12-31T19:29:28.395388+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/0b0d17cda626d6ffd0477a8d0b073db5ef47e420e8c5ec07eacf72faacfc5ddd"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-cartoon-broccoli",
+  "safeId": "mint-fruits-vegetables-cartoon-broccoli-7f04e545af",
+  "name": "Cartoon Broccoli",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/ecce9b15f2200833333b09457b3426ae6aecc46f130ceeb45a0cb2d5a0cb3895",
+  "bytes": 1107784,
+  "sha256": "11faef184926c5e62675e05661d8346d6ecca3d2c7660da8489d965edbe0bbe0",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-cartoon-broccoli-7f04e545af/model.glb",
+  "note": "蔬果 · 19,856 三角 · 1.61×1.91×1.46 m",
+  "downloadedAt": "2026-12-31T12:49:40.931386+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/ecce9b15f2200833333b09457b3426ae6aecc46f130ceeb45a0cb2d5a0cb3895"
+}

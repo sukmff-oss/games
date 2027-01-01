@@ -1,0 +1,21 @@
+{
+  "id": "mint-insects-green-katydid",
+  "safeId": "mint-insects-green-katydid-9907330a64",
+  "name": "Green Katydid",
+  "cat": "怪物",
+  "sub": "mon_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/6ef276813dc8eab7a976c865b38dbf47589aa0856f189224afafe977db402fb6",
+  "bytes": 1656092,
+  "sha256": "cb55c610b2dc5e181c7f1db58667fb7bdf76ea243146e402ce6bed6645b21a27",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-insects-green-katydid-9907330a64/model.glb",
+  "note": "昆蟲 · 19,212 三角 · 1.00×1.89×1.69 m",
+  "downloadedAt": "2026-12-31T19:29:35.506223+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/6ef276813dc8eab7a976c865b38dbf47589aa0856f189224afafe977db402fb6"
+}

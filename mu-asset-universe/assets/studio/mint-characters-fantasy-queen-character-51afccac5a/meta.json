@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-fantasy-queen-character",
+  "safeId": "mint-characters-fantasy-queen-character-51afccac5a",
+  "name": "Fantasy Queen Character",
+  "cat": "BOSS",
+  "sub": "boss_human",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/e5c97c8db9a7ae1083f683badea18081476a4306cd42672fd0724c4b5036380a",
+  "bytes": 2026684,
+  "sha256": "64a49d3bc8caa363176574f50ce67b959a2e36ea11e4cd4ec60a816d31c6a210",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-fantasy-queen-character-51afccac5a/model.glb",
+  "note": "角色 · 19,880 三角 · 1.32×1.90×1.28 m",
+  "downloadedAt": "2027-01-01T10:53:37.857385+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/e5c97c8db9a7ae1083f683badea18081476a4306cd42672fd0724c4b5036380a"
+}

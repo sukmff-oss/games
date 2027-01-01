@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-low-poly-owl",
+  "safeId": "mint-birds-low-poly-owl-aa0605ea50",
+  "name": "Low Poly Owl",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/718a025f245d5979a823e10bad7c0d54e8122a0bb9a3523b9a3663892457a0c7",
+  "bytes": 1229956,
+  "sha256": "a44dcb62f73d0ee919316feb450bd4f590bb7f3136fe5068b866837e967d305a",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-low-poly-owl-aa0605ea50/model.glb",
+  "note": "鳥類 · 19,534 三角 · 1.25×1.90×1.33 m",
+  "downloadedAt": "2027-01-01T11:24:27.140131+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/718a025f245d5979a823e10bad7c0d54e8122a0bb9a3523b9a3663892457a0c7"
+}

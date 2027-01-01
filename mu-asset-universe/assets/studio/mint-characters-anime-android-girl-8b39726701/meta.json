@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-anime-android-girl",
+  "safeId": "mint-characters-anime-android-girl-8b39726701",
+  "name": "Anime Android Girl",
+  "cat": "人物",
+  "sub": "human_robot",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/802c9c032ec6f312c82f5a2f36ab4f540331db7e29c3a664c36493b82c1c18f4",
+  "bytes": 1869684,
+  "sha256": "018543f52279eec9c2cac397f9d6b47d6cb4c3b713cf4e499f5803dea3e32345",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-anime-android-girl-8b39726701/model.glb",
+  "note": "角色 · 19,122 三角 · 0.93×1.90×0.57 m",
+  "downloadedAt": "2026-12-31T18:38:53.022919+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/802c9c032ec6f312c82f5a2f36ab4f540331db7e29c3a664c36493b82c1c18f4"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-aircraft-airplane-propeller",
+  "safeId": "mint-aircraft-airplane-propeller-3be24a1eb3",
+  "name": "Airplane Propeller",
+  "cat": "載具",
+  "sub": "vehicle_air",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/968e61a70a4ac8ad05aeed697bd0e120c710c7e630e9fb9df9ca8fe982ebd377",
+  "bytes": 1492716,
+  "sha256": "c3386ce3c40427e1862f4288e15a1078a986359424580b708229d2ae501ea04b",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-aircraft-airplane-propeller-3be24a1eb3/model.glb",
+  "note": "航空器 · 19,822 三角 · 1.90×1.90×0.44 m",
+  "downloadedAt": "2026-12-31T08:29:23.858205+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/968e61a70a4ac8ad05aeed697bd0e120c710c7e630e9fb9df9ca8fe982ebd377"
+}

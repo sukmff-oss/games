@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-butler-character",
+  "safeId": "mint-characters-butler-character-450ef3af36",
+  "name": "Butler Character",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/834c9679829696a395619356043ffc6e7440f1f7b9553b9a66931211c394e36b",
+  "bytes": 1274840,
+  "sha256": "0b1e2f12046493a693d5b2d1f38ef7b7c0c489b657f6804358b71cc112c45e17",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-butler-character-450ef3af36/model.glb",
+  "note": "角色 · 19,788 三角 · 1.01×1.91×0.74 m",
+  "downloadedAt": "2027-01-01T10:15:31.143119+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/834c9679829696a395619356043ffc6e7440f1f7b9553b9a66931211c394e36b"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-insects-luna-moth",
+  "safeId": "mint-insects-luna-moth-f856dc7bfa",
+  "name": "Luna Moth",
+  "cat": "動物",
+  "sub": "animal_insect",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/e0ff36668a2aa5493cbc29cd6af352efe290bf5efb3c33c10fbe9b707b7e8e0e",
+  "bytes": 1546524,
+  "sha256": "83977e4e4904be26f1f4bca8c3e59b847e9ba619ff7e649e43e27baadc9313ef",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-insects-luna-moth-f856dc7bfa/model.glb",
+  "note": "昆蟲 · 19,136 三角 · 1.89×1.26×0.39 m",
+  "downloadedAt": "2026-12-31T19:29:23.527543+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/e0ff36668a2aa5493cbc29cd6af352efe290bf5efb3c33c10fbe9b707b7e8e0e"
+}

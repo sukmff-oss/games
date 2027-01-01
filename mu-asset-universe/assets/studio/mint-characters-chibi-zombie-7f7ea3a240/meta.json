@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-chibi-zombie",
+  "safeId": "mint-characters-chibi-zombie-7f7ea3a240",
+  "name": "Chibi Zombie",
+  "cat": "怪物",
+  "sub": "mon_demon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/ff6350dceaf59f662389e230e2edafbb76764289d92d24cc4a8149986aeef910",
+  "bytes": 1420804,
+  "sha256": "c5a4377d85274658b8897a04ec014468482dd53c71468bfac244ecc1c4ecac8a",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-chibi-zombie-7f7ea3a240/model.glb",
+  "note": "角色 · 19,680 三角 · 1.25×1.90×1.24 m",
+  "downloadedAt": "2026-12-31T03:07:12.183029+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/ff6350dceaf59f662389e230e2edafbb76764289d92d24cc4a8149986aeef910"
+}

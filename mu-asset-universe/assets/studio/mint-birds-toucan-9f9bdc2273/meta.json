@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-toucan",
+  "safeId": "mint-birds-toucan-9f9bdc2273",
+  "name": "Toucan",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/55fe951981733621b2ca1a27835e16ac1de1e19f16c4c26010cf47fdc9738f80",
+  "bytes": 1163536,
+  "sha256": "41d8a2fa56aee323055b42ba8e68f97d463d58a29fe77b77b51a8cc510be92fc",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-toucan-9f9bdc2273/model.glb",
+  "note": "鳥類 · 19,274 三角 · 0.79×1.84×1.90 m",
+  "downloadedAt": "2027-01-01T11:26:23.585368+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/55fe951981733621b2ca1a27835e16ac1de1e19f16c4c26010cf47fdc9738f80"
+}

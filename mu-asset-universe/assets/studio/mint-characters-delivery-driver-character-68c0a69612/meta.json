@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-delivery-driver-character",
+  "safeId": "mint-characters-delivery-driver-character-68c0a69612",
+  "name": "Delivery Driver Character",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/1bfe02a3006ab85c14a9530a1c5543c1b4e4ea92fdd7f066491a470817c036e5",
+  "bytes": 1289236,
+  "sha256": "aac21c1e3dd6e60880441adfe3e137f36a5b50f48d76de5a1b26e5581220381d",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-delivery-driver-character-68c0a69612/model.glb",
+  "note": "角色 · 18,726 三角 · 0.68×1.91×0.53 m",
+  "downloadedAt": "2027-01-01T10:47:38.632959+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/1bfe02a3006ab85c14a9530a1c5543c1b4e4ea92fdd7f066491a470817c036e5"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rig-887954370494",
+  "safeId": "rig-887954370494-e13840174d",
+  "name": "貓 #494",
+  "cat": "環境",
+  "sub": "env_nature",
+  "source": "Khronos glTF Sample Assets",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/HEAD/Models/ScatterPlant/glTF-Binary/ScatterPlant.glb",
+  "bytes": 9409444,
+  "sha256": "4d6d44c61c8986706b56cfe41a96cd19b28389924507ea24e982a2f9d1cd4150",
+  "bones": 0,
+  "skins": 0,
+  "animations": 1,
+  "meshes": 9,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-887954370494-e13840174d/model.glb",
+  "note": "GitHub 開源模型庫 · 🎬 1 組動畫",
+  "downloadedAt": "2026-12-31T19:26:04.431340+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/HEAD/Models/ScatterPlant/glTF-Binary/ScatterPlant.glb"
+}

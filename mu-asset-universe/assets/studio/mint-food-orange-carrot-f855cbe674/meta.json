@@ -1,0 +1,21 @@
+{
+  "id": "mint-food-orange-carrot",
+  "safeId": "mint-food-orange-carrot-f855cbe674",
+  "name": "Orange Carrot",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/24f41c55fcb27ad2e754d27ce261b89c522e5b253e52aa11b1d34e01066123c9",
+  "bytes": 1371792,
+  "sha256": "872dc3f91f5dddc0d6652d59e3e6d968cfa66ac4c95766105e5f75442b04e300",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-food-orange-carrot-f855cbe674/model.glb",
+  "note": "食物 · 19,386 三角 · 0.62×1.91×0.63 m",
+  "downloadedAt": "2026-12-31T12:49:07.098633+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/24f41c55fcb27ad2e754d27ce261b89c522e5b253e52aa11b1d34e01066123c9"
+}

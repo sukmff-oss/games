@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-security-guard",
+  "safeId": "mint-characters-cartoon-security-guard-00ef6ca3f9",
+  "name": "Cartoon Security Guard",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/3fa70db525627123bc53293797fc45fbbc88b0eed7045fdf36fcfec31fcdda9a",
+  "bytes": 1283708,
+  "sha256": "81fa8eea4514ee8419fd4d03f21205854fd4328bb33eb9e7d860223edba5de6d",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-security-guard-00ef6ca3f9/model.glb",
+  "note": "角色 · 18,982 三角 · 1.19×1.90×1.12 m",
+  "downloadedAt": "2027-01-01T10:29:33.642811+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/3fa70db525627123bc53293797fc45fbbc88b0eed7045fdf36fcfec31fcdda9a"
+}

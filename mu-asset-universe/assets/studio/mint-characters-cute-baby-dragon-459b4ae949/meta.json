@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cute-baby-dragon",
+  "safeId": "mint-characters-cute-baby-dragon-459b4ae949",
+  "name": "Cute Baby Dragon",
+  "cat": "怪物",
+  "sub": "mon_dragon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/72dc06fd2c31ba4adb2818a9514e10e77e1b2cef740c9fe24c9be15b7d6070f9",
+  "bytes": 1322804,
+  "sha256": "06a5c2bcde4ed43d66fbd8e7221cadb1080fb0b954196e3e0fcac46614283fc7",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cute-baby-dragon-459b4ae949/model.glb",
+  "note": "角色 · 19,238 三角 · 1.50×1.90×1.42 m",
+  "downloadedAt": "2026-12-31T03:07:13.899475+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/72dc06fd2c31ba4adb2818a9514e10e77e1b2cef740c9fe24c9be15b7d6070f9"
+}

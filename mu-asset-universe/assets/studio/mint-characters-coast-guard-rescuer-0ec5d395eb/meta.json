@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-coast-guard-rescuer",
+  "safeId": "mint-characters-coast-guard-rescuer-0ec5d395eb",
+  "name": "Coast Guard Rescuer",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/efaf6e774692f7e6b630c3144e55df262d0e3e234672cf5196a14938f355f344",
+  "bytes": 1458732,
+  "sha256": "d6008c8710c203bb5ecb039598f3657860805ebb003549b8e47af8493657fd90",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-coast-guard-rescuer-0ec5d395eb/model.glb",
+  "note": "角色 · 19,326 三角 · 0.78×1.91×0.50 m",
+  "downloadedAt": "2027-01-01T10:42:15.228371+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/efaf6e774692f7e6b630c3144e55df262d0e3e234672cf5196a14938f355f344"
+}

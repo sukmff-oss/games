@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-chibi-boy-character",
+  "safeId": "mint-characters-chibi-boy-character-889ae54b7c",
+  "name": "Chibi Boy Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/a87dcd94b329e315d3ed20d67f856da571ed551f13c16b9e38bccb6bd32a7184",
+  "bytes": 1459384,
+  "sha256": "de861dbd0594f5723ed18b6e222f85676550b1a1a6b776f5e7c088d36909675e",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-chibi-boy-character-889ae54b7c/model.glb",
+  "note": "角色 · 19,798 三角 · 0.90×1.90×1.11 m",
+  "downloadedAt": "2027-01-01T10:37:22.214041+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/a87dcd94b329e315d3ed20d67f856da571ed551f13c16b9e38bccb6bd32a7184"
+}

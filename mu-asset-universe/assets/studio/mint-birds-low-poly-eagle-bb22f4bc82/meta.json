@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-low-poly-eagle",
+  "safeId": "mint-birds-low-poly-eagle-bb22f4bc82",
+  "name": "Low Poly Eagle",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/7b7cb7d2baef3b5c7ee5512586dfc97938e008cf0dbc915d4faf0fe30003e227",
+  "bytes": 1247660,
+  "sha256": "6f8a0c66f218ebf59e624622f9aac70926ae3b112ba7afdc6f5dcbd3fb56aa1e",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-low-poly-eagle-bb22f4bc82/model.glb",
+  "note": "鳥類 · 19,914 三角 · 1.90×1.10×0.90 m",
+  "downloadedAt": "2027-01-01T11:24:19.743411+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/7b7cb7d2baef3b5c7ee5512586dfc97938e008cf0dbc915d4faf0fe30003e227"
+}

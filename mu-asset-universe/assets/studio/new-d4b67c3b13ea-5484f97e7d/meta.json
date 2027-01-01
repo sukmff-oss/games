@@ -1,0 +1,21 @@
+{
+  "id": "new-d4b67c3b13ea",
+  "safeId": "new-d4b67c3b13ea-5484f97e7d",
+  "name": "toonshooter s pinkblob",
+  "cat": "怪物",
+  "sub": "mon_beast",
+  "source": "Touhid-HZ/shooter-asset-library",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/Touhid-HZ/shooter-asset-library/main/assets/enemies/q-toonshooter-s-pinkblob.glb",
+  "bytes": 68380,
+  "sha256": "7e321b1423dafd4ad08d0e333e79a35c5541b2113cb8f418119c77726f485ed9",
+  "bones": 4,
+  "skins": 2,
+  "animations": 5,
+  "meshes": 2,
+  "extensionsRequired": [],
+  "url": "../assets/studio/new-d4b67c3b13ea-5484f97e7d/model.glb",
+  "note": "有骨骼綁定 · 5 組動畫 · 1,030 三角面",
+  "downloadedAt": "2026-12-31T11:43:14.762236+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/Touhid-HZ/shooter-asset-library/main/assets/enemies/q-toonshooter-s-pinkblob.glb"
+}

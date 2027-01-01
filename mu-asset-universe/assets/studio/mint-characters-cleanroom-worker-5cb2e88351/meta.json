@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cleanroom-worker",
+  "safeId": "mint-characters-cleanroom-worker-5cb2e88351",
+  "name": "Cleanroom Worker",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/7c20c4df0fe7cc5be0dcbcac5396d506f7bb986b4e6cbb44b1a00b4b048ee08c",
+  "bytes": 1345140,
+  "sha256": "4491ebf135d508e69dc4ec6dc0fd4eceece07ddfd7792877ae63eea979a119da",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cleanroom-worker-5cb2e88351/model.glb",
+  "note": "角色 · 18,680 三角 · 0.71×1.90×0.36 m",
+  "downloadedAt": "2027-01-01T10:42:01.682187+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/7c20c4df0fe7cc5be0dcbcac5396d506f7bb986b4e6cbb44b1a00b4b048ee08c"
+}

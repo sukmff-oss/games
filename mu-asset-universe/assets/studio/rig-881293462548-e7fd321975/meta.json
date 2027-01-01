@@ -1,0 +1,21 @@
+{
+  "id": "rig-881293462548",
+  "safeId": "rig-881293462548-e7fd321975",
+  "name": "FlowerHorn",
+  "cat": "環境",
+  "sub": "env_nature",
+  "source": "Quaternius",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/cute_fish_pack/FlowerHorn.glb",
+  "bytes": 162276,
+  "sha256": "adefc7304787d2f23352be7c1ae819214effc51257a0d615618eee32d4a1f830",
+  "bones": 6,
+  "skins": 1,
+  "animations": 6,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-881293462548-e7fd321975/model.glb",
+  "note": "Quaternius 動畫包 · CC0 · 🦴 骨骼綁定（6 根骨骼） · 🎬 6 組動畫",
+  "downloadedAt": "2026-12-31T19:25:57.511603+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/cute_fish_pack/FlowerHorn.glb"
+}

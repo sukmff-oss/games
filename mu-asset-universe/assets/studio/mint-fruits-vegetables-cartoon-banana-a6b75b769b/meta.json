@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-cartoon-banana",
+  "safeId": "mint-fruits-vegetables-cartoon-banana-a6b75b769b",
+  "name": "Cartoon Banana",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/3346cdc98aab99fa46aebb72d8d275639fa2dd9ec21add34c69f42da2ba96465",
+  "bytes": 1056248,
+  "sha256": "4fe8efc106c2dd886b127da3115e1c4c9cc76929646176c15c835054c1e4240b",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-cartoon-banana-a6b75b769b/model.glb",
+  "note": "蔬果 · 19,450 三角 · 0.59×1.90×1.57 m",
+  "downloadedAt": "2026-12-31T12:49:41.732331+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/3346cdc98aab99fa46aebb72d8d275639fa2dd9ec21add34c69f42da2ba96465"
+}

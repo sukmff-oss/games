@@ -1,0 +1,21 @@
+{
+  "id": "mint-wild-animals-cartoon-hedgehog",
+  "safeId": "mint-wild-animals-cartoon-hedgehog-c670f49b7b",
+  "name": "Cartoon Hedgehog",
+  "cat": "BOSS",
+  "sub": "boss_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/b2d2ce25e779320d8b9f410357cf74aca32af5ac23930e94ea6434365a4f2fe3",
+  "bytes": 1257980,
+  "sha256": "749f3efbfa07ee84b058ed2a7022753822b603d2880a1ade59dadabad72bff95",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-wild-animals-cartoon-hedgehog-c670f49b7b/model.glb",
+  "note": "野生動物 · 19,208 三角 · 1.89×1.91×1.89 m",
+  "downloadedAt": "2026-12-31T10:20:08.842438+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/b2d2ce25e779320d8b9f410357cf74aca32af5ac23930e94ea6434365a4f2fe3"
+}

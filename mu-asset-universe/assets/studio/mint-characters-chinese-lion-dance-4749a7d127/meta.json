@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-chinese-lion-dance",
+  "safeId": "mint-characters-chinese-lion-dance-4749a7d127",
+  "name": "Chinese Lion Dance",
+  "cat": "座騎",
+  "sub": "mount_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/5f238352074cdf45d44c945ae7b8e53dea063377c9d1b4f97baa47b15f5c12ba",
+  "bytes": 2656444,
+  "sha256": "1f1ec7326706c5b9cb2441ce3ace19c98e8b4cb609b2a84cd19a87d243c3ad2f",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-chinese-lion-dance-4749a7d127/model.glb",
+  "note": "角色 · 19,532 三角 · 0.82×1.89×1.58 m",
+  "downloadedAt": "2027-01-01T10:39:44.188387+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/5f238352074cdf45d44c945ae7b8e53dea063377c9d1b4f97baa47b15f5c12ba"
+}

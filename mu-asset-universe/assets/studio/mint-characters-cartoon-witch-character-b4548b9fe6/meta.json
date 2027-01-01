@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-witch-character",
+  "safeId": "mint-characters-cartoon-witch-character-b4548b9fe6",
+  "name": "Cartoon Witch Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/8f2644fd2fdc0d78f4fce306d4ce061beb42ec38243b5f431d744d197527b832",
+  "bytes": 1387740,
+  "sha256": "f4c9905c16c1d18f2c6d22d18eb18411b69fda3cbd1d1b7e19f7f7b9d7153c87",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-witch-character-b4548b9fe6/model.glb",
+  "note": "角色 · 19,980 三角 · 1.14×1.89×0.92 m",
+  "downloadedAt": "2027-01-01T10:32:29.425629+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/8f2644fd2fdc0d78f4fce306d4ce061beb42ec38243b5f431d744d197527b832"
+}

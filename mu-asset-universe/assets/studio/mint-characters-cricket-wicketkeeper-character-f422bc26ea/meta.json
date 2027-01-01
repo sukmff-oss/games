@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cricket-wicketkeeper-character",
+  "safeId": "mint-characters-cricket-wicketkeeper-character-f422bc26ea",
+  "name": "Cricket Wicketkeeper Character",
+  "cat": "動物",
+  "sub": "animal_insect",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/af4f607832bbf9668572be3136e3c1d324d3d9220bd9828a2c9a9af2f379dcdc",
+  "bytes": 1661256,
+  "sha256": "f689234485d057075b49eba88c1185a759040101bec3a70326a3709f93749827",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cricket-wicketkeeper-character-f422bc26ea/model.glb",
+  "note": "角色 · 19,688 三角 · 1.08×1.90×1.07 m",
+  "downloadedAt": "2026-12-31T03:08:08.402190+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/af4f607832bbf9668572be3136e3c1d324d3d9220bd9828a2c9a9af2f379dcdc"
+}

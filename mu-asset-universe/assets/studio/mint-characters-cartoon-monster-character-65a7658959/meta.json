@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-monster-character",
+  "safeId": "mint-characters-cartoon-monster-character-65a7658959",
+  "name": "Cartoon Monster Character",
+  "cat": "怪物",
+  "sub": "mon_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/5a26fdee0c26dfb9bc2f44de8ce0ddbc577ad95d64b0f80ccb267b8dd6330c03",
+  "bytes": 1348656,
+  "sha256": "85a68f4a92a015d6d02734d533500725ebb4d195d79624687b5b93bff2c70471",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-monster-character-65a7658959/model.glb",
+  "note": "角色 · 19,142 三角 · 1.90×1.86×1.40 m",
+  "downloadedAt": "2026-12-31T08:26:30.783110+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/5a26fdee0c26dfb9bc2f44de8ce0ddbc577ad95d64b0f80ccb267b8dd6330c03"
+}

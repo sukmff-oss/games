@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-banana-peel",
+  "safeId": "mint-fruits-vegetables-banana-peel-366798f025",
+  "name": "Banana Peel",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/fd66d400442bfd986eec4664a5a68b2772157db80275da398fe84a9c7e7f82ff",
+  "bytes": 1228696,
+  "sha256": "bfb5781ab2a0ed3315f4fc4b962400b8f435ab52c0ff9655a6ca60f005622a06",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-banana-peel-366798f025/model.glb",
+  "note": "蔬果 · 18,834 三角 · 1.91×1.53×1.92 m",
+  "downloadedAt": "2026-12-31T12:49:47.212895+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/fd66d400442bfd986eec4664a5a68b2772157db80275da398fe84a9c7e7f82ff"
+}

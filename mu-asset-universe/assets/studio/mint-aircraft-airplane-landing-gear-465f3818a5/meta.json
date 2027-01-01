@@ -1,0 +1,21 @@
+{
+  "id": "mint-aircraft-airplane-landing-gear",
+  "safeId": "mint-aircraft-airplane-landing-gear-465f3818a5",
+  "name": "Airplane Landing Gear",
+  "cat": "載具",
+  "sub": "vehicle_misc",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/710736c749c2033e4ef86c8fd1f3befe53b604f05b837e8c4f634425de9e3fab",
+  "bytes": 2020700,
+  "sha256": "7ca7c2568e838742ab10fd5cab113168484222dee976691cb0622456a92b30c3",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-aircraft-airplane-landing-gear-465f3818a5/model.glb",
+  "note": "航空器 · 18,856 三角 · 1.46×1.90×1.20 m",
+  "downloadedAt": "2026-12-31T08:29:32.772800+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/710736c749c2033e4ef86c8fd1f3befe53b604f05b837e8c4f634425de9e3fab"
+}

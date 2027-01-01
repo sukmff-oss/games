@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-black-ninja-character",
+  "safeId": "mint-characters-black-ninja-character-c64f43987c",
+  "name": "Black Ninja Character",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/1d1a1e58b7521a38e38a5ec9d692576e1d1a8e3942d3a9abfdeda9510b8de024",
+  "bytes": 1160708,
+  "sha256": "d7ccb362a05ca904af6707b10b2bef3eeba3d2013bf19865f7da02142b622525",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-black-ninja-character-c64f43987c/model.glb",
+  "note": "角色 · 19,472 三角 · 1.02×1.91×0.54 m",
+  "downloadedAt": "2027-01-01T10:10:32.941489+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/1d1a1e58b7521a38e38a5ec9d692576e1d1a8e3942d3a9abfdeda9510b8de024"
+}

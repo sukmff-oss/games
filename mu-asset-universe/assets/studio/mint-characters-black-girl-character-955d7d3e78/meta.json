@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-black-girl-character",
+  "safeId": "mint-characters-black-girl-character-955d7d3e78",
+  "name": "Black Girl Character",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/28fb48fe4823ab00a551dc5c23d46876beb7ea53f9ad8c9c53fa91bd0774df4e",
+  "bytes": 1418724,
+  "sha256": "5028f55f51616aa46d67bdb7d877c35b73dd4d7f8b694fa7e510a51cd61e49b4",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-black-girl-character-955d7d3e78/model.glb",
+  "note": "角色 · 19,264 三角 · 0.69×1.91×0.42 m",
+  "downloadedAt": "2027-01-01T10:09:56.963904+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/28fb48fe4823ab00a551dc5c23d46876beb7ea53f9ad8c9c53fa91bd0774df4e"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rig-573079564170",
+  "safeId": "rig-573079564170-7d31304d96",
+  "name": "hair balding",
+  "cat": "裝備",
+  "sub": "equip_cloth",
+  "source": "NoLimitNexus/game-models",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/NoLimitNexus/game-models/HEAD/library/ours/parts/hair_balding.glb",
+  "bytes": 43464,
+  "sha256": "d90538b2cab0466dc03291c88f0ae855fc1bf9517f7789b88df3b7a6d5a52121",
+  "bones": 23,
+  "skins": 1,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-573079564170-7d31304d96/model.glb",
+  "note": "GitHub 開源模型庫 · 🦴 骨骼綁定（23 根骨骼）",
+  "downloadedAt": "2027-01-01T11:11:39.033758+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/NoLimitNexus/game-models/HEAD/library/ours/parts/hair_balding.glb"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-hacker-character",
+  "safeId": "mint-characters-cartoon-hacker-character-0e8d8f5283",
+  "name": "Cartoon Hacker Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/96f042a59c004ea6956df5374e860d347c8214572b0d3ec038db08e48cd3c7f5",
+  "bytes": 1236488,
+  "sha256": "02a5981872ebf99ba451867d620e814cc1187f6653ed4125a809cebe80b62c6a",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-hacker-character-0e8d8f5283/model.glb",
+  "note": "角色 · 19,952 三角 · 1.03×1.90×1.21 m",
+  "downloadedAt": "2027-01-01T10:24:32.987587+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/96f042a59c004ea6956df5374e860d347c8214572b0d3ec038db08e48cd3c7f5"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-female-field-hockey-player",
+  "safeId": "mint-characters-female-field-hockey-player-fe6495be19",
+  "name": "Female Field Hockey Player",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/d1c878ac96197b392ff5398bad80cd477525e4dc556ce30ef43726a3c7054274",
+  "bytes": 1443948,
+  "sha256": "b87a897f2ad59d49010f0451a51b2cfb0e67ac48c6a4fdb65a43635a7c822836",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-female-field-hockey-player-fe6495be19/model.glb",
+  "note": "角色 · 18,908 三角 · 1.04×1.90×0.44 m",
+  "downloadedAt": "2027-01-01T10:56:41.245982+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/d1c878ac96197b392ff5398bad80cd477525e4dc556ce30ef43726a3c7054274"
+}

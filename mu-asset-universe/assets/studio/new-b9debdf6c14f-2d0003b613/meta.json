@@ -1,0 +1,21 @@
+{
+  "id": "new-b9debdf6c14f",
+  "safeId": "new-b9debdf6c14f-2d0003b613",
+  "name": "toonshooter b ninja",
+  "cat": "怪物",
+  "sub": "mon_beast",
+  "source": "Touhid-HZ/shooter-asset-library",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/Touhid-HZ/shooter-asset-library/main/assets/enemies/q-toonshooter-b-ninja.glb",
+  "bytes": 642428,
+  "sha256": "c9371c77a55230ec2dee80e588a3db884f1077cf7be6a3f7da656fa0511e1035",
+  "bones": 43,
+  "skins": 1,
+  "animations": 7,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/new-b9debdf6c14f-2d0003b613/model.glb",
+  "note": "有骨骼綁定 · 7 組動畫 · 5,964 三角面",
+  "downloadedAt": "2026-12-31T11:43:15.045770+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/Touhid-HZ/shooter-asset-library/main/assets/enemies/q-toonshooter-b-ninja.glb"
+}

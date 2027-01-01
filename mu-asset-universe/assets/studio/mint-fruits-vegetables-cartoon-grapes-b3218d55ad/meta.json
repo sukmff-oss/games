@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-cartoon-grapes",
+  "safeId": "mint-fruits-vegetables-cartoon-grapes-b3218d55ad",
+  "name": "Cartoon Grapes",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/6c67be09df8c341603e2c0392bbcbb109c1d271537e5e6132c77fd9bbd16e116",
+  "bytes": 1444544,
+  "sha256": "a3fd7736ecce5475cb67f43ca546becdc81bf3c13bda12e13a670e44604e115e",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-cartoon-grapes-b3218d55ad/model.glb",
+  "note": "蔬果 · 18,564 三角 · 1.35×1.90×1.19 m",
+  "downloadedAt": "2026-12-31T12:49:39.388598+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/6c67be09df8c341603e2c0392bbcbb109c1d271537e5e6132c77fd9bbd16e116"
+}

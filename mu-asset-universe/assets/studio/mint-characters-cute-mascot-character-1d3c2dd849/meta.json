@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cute-mascot-character",
+  "safeId": "mint-characters-cute-mascot-character-1d3c2dd849",
+  "name": "Cute Mascot Character",
+  "cat": "人物",
+  "sub": "human_mascot",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/479d9c80ff179c2dd3551b73f49a67558eb4919ac0537dc833cb1171339ad2a9",
+  "bytes": 1319652,
+  "sha256": "f39f7fd67020513f9a1751d5ac88ea7417aade376ae23579f0bb2ce118c2922f",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cute-mascot-character-1d3c2dd849/model.glb",
+  "note": "角色 · 19,428 三角 · 1.91×1.52×1.27 m",
+  "downloadedAt": "2027-01-01T10:45:39.514456+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/479d9c80ff179c2dd3551b73f49a67558eb4919ac0537dc833cb1171339ad2a9"
+}

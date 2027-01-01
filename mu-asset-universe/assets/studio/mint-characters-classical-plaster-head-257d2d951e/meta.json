@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-classical-plaster-head",
+  "safeId": "mint-characters-classical-plaster-head-257d2d951e",
+  "name": "Classical Plaster Head",
+  "cat": "人物",
+  "sub": "human_head",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/6673466d5031f215d1d75c6579a9aa1ab5fd223cd682ea5fbf9070af83646fc4",
+  "bytes": 1349968,
+  "sha256": "79873ae04e67fc431cf9efac6ffb5734197581f787796a330530625a0afca57f",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-classical-plaster-head-257d2d951e/model.glb",
+  "note": "角色 · 19,224 三角 · 1.00×1.90×1.14 m",
+  "downloadedAt": "2027-01-01T10:41:35.360668+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/6673466d5031f215d1d75c6579a9aa1ab5fd223cd682ea5fbf9070af83646fc4"
+}

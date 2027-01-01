@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-green-robot",
+  "safeId": "mint-characters-cartoon-green-robot-6f7282110b",
+  "name": "Cartoon Green Robot",
+  "cat": "BOSS",
+  "sub": "boss_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/93e7ee5c16b678775a7818c4757fecf01650adc7699ca3c89539aab1d28008ab",
+  "bytes": 1473672,
+  "sha256": "01a84fb226e627769344c2eefec40f8a73aec7b57de2b507582e56ef23bae986",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-green-robot-6f7282110b/model.glb",
+  "note": "角色 · 19,190 三角 · 1.37×1.90×0.97 m",
+  "downloadedAt": "2026-12-31T10:18:57.426632+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/93e7ee5c16b678775a7818c4757fecf01650adc7699ca3c89539aab1d28008ab"
+}

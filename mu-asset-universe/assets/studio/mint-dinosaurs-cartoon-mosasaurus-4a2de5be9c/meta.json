@@ -1,0 +1,21 @@
+{
+  "id": "mint-dinosaurs-cartoon-mosasaurus",
+  "safeId": "mint-dinosaurs-cartoon-mosasaurus-4a2de5be9c",
+  "name": "Cartoon Mosasaurus",
+  "cat": "動物",
+  "sub": "animal_wild",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/ca99270e5005b69580d903d07d8de9032307ca16b3644a5a605d5d2820af6ccf",
+  "bytes": 1442204,
+  "sha256": "1534b6ee6e301778b08b1b27dd0c5f27096180fb2a5cadf1de26f5baa00e70b0",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-dinosaurs-cartoon-mosasaurus-4a2de5be9c/model.glb",
+  "note": "恐龍 · 19,508 三角 · 1.56×1.08×1.90 m",
+  "downloadedAt": "2027-01-01T11:31:08.042861+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/ca99270e5005b69580d903d07d8de9032307ca16b3644a5a605d5d2820af6ccf"
+}

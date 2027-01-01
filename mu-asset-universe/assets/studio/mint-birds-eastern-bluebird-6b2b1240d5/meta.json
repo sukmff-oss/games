@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-eastern-bluebird",
+  "safeId": "mint-birds-eastern-bluebird-6b2b1240d5",
+  "name": "Bluebird",
+  "cat": "動物",
+  "sub": "animal_wild",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/ffebc3e9987ad9bbe132f289280d648e363e79d4bfde2733e689c9f2ae97d1f6",
+  "bytes": 1660088,
+  "sha256": "f3e9004b149d8c6e4f7efdc927869fb4d75b48ba27229603822f7236036fa01c",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-eastern-bluebird-6b2b1240d5/model.glb",
+  "note": "鳥類 · 18,912 三角 · 1.03×1.83×1.91 m",
+  "downloadedAt": "2026-12-31T19:31:29.390171+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/ffebc3e9987ad9bbe132f289280d648e363e79d4bfde2733e689c9f2ae97d1f6"
+}

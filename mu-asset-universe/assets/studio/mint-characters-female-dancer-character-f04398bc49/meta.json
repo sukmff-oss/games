@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-female-dancer-character",
+  "safeId": "mint-characters-female-dancer-character-f04398bc49",
+  "name": "Female Dancer Character",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/332fa3c9a4fa6a77310144f2627257a7dec266f5ceafc4d77d6242ab599a70dd",
+  "bytes": 1297628,
+  "sha256": "1e0aaae5fbd70514fe6f4240a3eb443bf2b9a03a109e1377d9b5cd49f9b24c23",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-female-dancer-character-f04398bc49/model.glb",
+  "note": "角色 · 19,092 三角 · 1.70×1.90×0.95 m",
+  "downloadedAt": "2027-01-01T10:55:44.735019+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/332fa3c9a4fa6a77310144f2627257a7dec266f5ceafc4d77d6242ab599a70dd"
+}

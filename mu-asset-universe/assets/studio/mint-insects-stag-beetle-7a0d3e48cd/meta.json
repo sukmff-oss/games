@@ -1,0 +1,21 @@
+{
+  "id": "mint-insects-stag-beetle",
+  "safeId": "mint-insects-stag-beetle-7a0d3e48cd",
+  "name": "Stag Beetle",
+  "cat": "動物",
+  "sub": "animal_insect",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/01625efe61e470d834409c2816b2a4ebc82dec9b4267e7683b8c0f2c5bcb39a9",
+  "bytes": 1435392,
+  "sha256": "96e001cc802bf246b29838b5d98e55753a47003e0c8834e5b0e65e656963d6b0",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-insects-stag-beetle-7a0d3e48cd/model.glb",
+  "note": "昆蟲 · 19,668 三角 · 1.89×1.35×1.80 m",
+  "downloadedAt": "2026-12-31T19:29:16.715726+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/01625efe61e470d834409c2816b2a4ebc82dec9b4267e7683b8c0f2c5bcb39a9"
+}

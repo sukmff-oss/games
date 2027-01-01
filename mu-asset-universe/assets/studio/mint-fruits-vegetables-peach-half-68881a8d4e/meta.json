@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-peach-half",
+  "safeId": "mint-fruits-vegetables-peach-half-68881a8d4e",
+  "name": "Peach Half",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/764a2b02e53ee4e32d138826886ae27041b7e045908df0ea908b1da676824e97",
+  "bytes": 1248616,
+  "sha256": "2b0eaad16e1f27a74d3650e6f171782cdf5beed9e57188244f2bd3ac38557fd8",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-peach-half-68881a8d4e/model.glb",
+  "note": "蔬果 · 18,964 三角 · 1.90×1.77×0.96 m",
+  "downloadedAt": "2027-01-01T08:22:52.872309+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/764a2b02e53ee4e32d138826886ae27041b7e045908df0ea908b1da676824e97"
+}

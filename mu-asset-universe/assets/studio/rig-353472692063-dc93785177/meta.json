@@ -1,0 +1,21 @@
+{
+  "id": "rig-353472692063",
+  "safeId": "rig-353472692063-dc93785177",
+  "name": "Mannequin Medium",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "NoLimitNexus/game-models",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/NoLimitNexus/game-models/HEAD/tools/reference/Mannequin_Medium.glb",
+  "bytes": 420044,
+  "sha256": "368a4c0733280bc810c004b81f31408f43c00e307cf914061e80f192ba25685b",
+  "bones": 21,
+  "skins": 1,
+  "animations": 0,
+  "meshes": 6,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-353472692063-dc93785177/model.glb",
+  "note": "GitHub 開源模型庫 · 🦴 骨骼綁定（21 根骨骼）",
+  "downloadedAt": "2026-12-31T20:50:14.195454+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/NoLimitNexus/game-models/HEAD/tools/reference/Mannequin_Medium.glb"
+}

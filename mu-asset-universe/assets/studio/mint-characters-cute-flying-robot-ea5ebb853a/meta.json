@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cute-flying-robot",
+  "safeId": "mint-characters-cute-flying-robot-ea5ebb853a",
+  "name": "Cute Flying Robot",
+  "cat": "BOSS",
+  "sub": "boss_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/476fa148e4e19f206169326b5c2638f4dd7b5aae5c311cd77b6d1953a7a88785",
+  "bytes": 1525964,
+  "sha256": "b87c1a8f93789ff6803dbcbb3fe08f7beeed1c20278fb7d10820b24dd578bfaf",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cute-flying-robot-ea5ebb853a/model.glb",
+  "note": "角色 · 19,748 三角 · 1.90×1.80×1.35 m",
+  "downloadedAt": "2026-12-31T10:19:25.427661+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/476fa148e4e19f206169326b5c2638f4dd7b5aae5c311cd77b6d1953a7a88785"
+}

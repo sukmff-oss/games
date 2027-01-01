@@ -1,0 +1,21 @@
+{
+  "id": "mint-insects-orchid-mantis",
+  "safeId": "mint-insects-orchid-mantis-2932ff60b3",
+  "name": "Orchid Mantis",
+  "cat": "動物",
+  "sub": "animal_insect",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/38dc651de51faaf48f63582f09531f9014e8e477dd109fdeaaeb7576d3bc29ce",
+  "bytes": 1613112,
+  "sha256": "3fbbe0ece3b884e9cd3ca7f1d82b4b4e5862d28c4a1733d273814a880f40df64",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-insects-orchid-mantis-2932ff60b3/model.glb",
+  "note": "昆蟲 · 19,612 三角 · 1.58×1.90×1.54 m",
+  "downloadedAt": "2026-12-31T19:29:20.001496+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/38dc651de51faaf48f63582f09531f9014e8e477dd109fdeaaeb7576d3bc29ce"
+}

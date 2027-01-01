@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-low-poly-bird",
+  "safeId": "mint-birds-low-poly-bird-cc8133c9d2",
+  "name": "Low Poly Bird",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/36251f4eb6378800c87599bcb2c884eeb816f935a5c42f629a9342c5b1f22f37",
+  "bytes": 1319540,
+  "sha256": "354d690cfef90043f0b56afef8f5c4743bd870db422256a68e1bccb16bc053e2",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-low-poly-bird-cc8133c9d2/model.glb",
+  "note": "鳥類 · 19,804 三角 · 1.88×1.90×1.59 m",
+  "downloadedAt": "2027-01-01T11:24:19.776970+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/36251f4eb6378800c87599bcb2c884eeb816f935a5c42f629a9342c5b1f22f37"
+}

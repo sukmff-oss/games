@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-ripe-mango",
+  "safeId": "mint-fruits-vegetables-ripe-mango-40f57d441a",
+  "name": "Ripe Mango",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/dc5910a41b255ee857ac0d8ab0345c56187b2a0e5fd1580dfd1eed657da86c21",
+  "bytes": 1060288,
+  "sha256": "0320597a5675cbad4be8097d223b25c01f1dc2ed93a7b27350a93f869aa13568",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-ripe-mango-40f57d441a/model.glb",
+  "note": "蔬果 · 18,826 三角 · 1.62×1.73×1.90 m",
+  "downloadedAt": "2027-01-01T08:23:14.462446+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/dc5910a41b255ee857ac0d8ab0345c56187b2a0e5fd1580dfd1eed657da86c21"
+}

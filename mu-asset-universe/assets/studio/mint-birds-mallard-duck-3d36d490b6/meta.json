@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-mallard-duck",
+  "safeId": "mint-birds-mallard-duck-3d36d490b6",
+  "name": "Mallard Duck",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/6daa67ae2daaee499aa7382aa07ba885f2675a23a7c57d7ba099cbff20492f19",
+  "bytes": 1492700,
+  "sha256": "0415b1a016a9198413c677dcc372fa276d8d12dac2bb37dd7147d0d50acbd989",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-mallard-duck-3d36d490b6/model.glb",
+  "note": "鳥類 · 19,524 三角 · 0.87×1.80×1.89 m",
+  "downloadedAt": "2027-01-01T11:24:47.787448+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/6daa67ae2daaee499aa7382aa07ba885f2675a23a7c57d7ba099cbff20492f19"
+}

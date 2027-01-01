@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-large-orange-pumpkin",
+  "safeId": "mint-fruits-vegetables-large-orange-pumpkin-59f9e9cfcd",
+  "name": "Large Orange Pumpkin",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/27319329121ff99f7d362829c7cbfb5ad725c3c2bbad61208be5163a1f44abb8",
+  "bytes": 1262928,
+  "sha256": "ef18392cf68987626708d49f0b470c60a5bb95d64d02222a67748f3aa7961a65",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-large-orange-pumpkin-59f9e9cfcd/model.glb",
+  "note": "蔬果 · 18,878 三角 · 1.84×1.87×1.84 m",
+  "downloadedAt": "2027-01-01T08:22:34.610784+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/27319329121ff99f7d362829c7cbfb5ad725c3c2bbad61208be5163a1f44abb8"
+}

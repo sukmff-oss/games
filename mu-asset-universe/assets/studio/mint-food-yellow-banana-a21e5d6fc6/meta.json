@@ -1,0 +1,21 @@
+{
+  "id": "mint-food-yellow-banana",
+  "safeId": "mint-food-yellow-banana-a21e5d6fc6",
+  "name": "Yellow Banana",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/757603cc8ae1c63c83e83c029d883c4fe2f872f2440f554ec6a6b95e66fabe50",
+  "bytes": 1176128,
+  "sha256": "6b5c1506fcfe9a1c18de739e73b5abadaadd20764fffc609fcbd7b6fa3fd069a",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-food-yellow-banana-a21e5d6fc6/model.glb",
+  "note": "食物 · 18,866 三角 · 0.48×1.80×1.91 m",
+  "downloadedAt": "2026-12-31T12:49:51.184518+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/757603cc8ae1c63c83e83c029d883c4fe2f872f2440f554ec6a6b95e66fabe50"
+}

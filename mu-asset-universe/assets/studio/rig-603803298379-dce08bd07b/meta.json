@@ -1,0 +1,21 @@
+{
+  "id": "rig-603803298379",
+  "safeId": "rig-603803298379-dce08bd07b",
+  "name": "Lever",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "Quaternius",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/platformer_game_pack/Lever.glb",
+  "bytes": 21936,
+  "sha256": "8a0c1cb59a2e332f37dc23e2c8f5d2593cacc339467e1c60be190f9696dc7589",
+  "bones": 2,
+  "skins": 1,
+  "animations": 4,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-603803298379-dce08bd07b/model.glb",
+  "note": "Quaternius 動畫包 · CC0 · 🦴 骨骼綁定（2 根骨骼） · 🎬 4 組動畫",
+  "downloadedAt": "2026-12-31T20:50:15.201547+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/platformer_game_pack/Lever.glb"
+}

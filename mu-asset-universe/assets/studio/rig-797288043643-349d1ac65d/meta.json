@@ -1,0 +1,21 @@
+{
+  "id": "rig-797288043643",
+  "safeId": "rig-797288043643-349d1ac65d",
+  "name": "英雄",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "Quaternius",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/Vuena/free-game-assets-mega-starter-cc0/HEAD/Characters/GLB/blocky_01_hero.glb",
+  "bytes": 370184,
+  "sha256": "e3dab46732de9bd67258a4aae10c6268c64cfeea6583e93b35d4aad046847205",
+  "bones": 22,
+  "skins": 1,
+  "animations": 10,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-797288043643-349d1ac65d/model.glb",
+  "note": "Quaternius 低多邊形角色 · CC0 · 🦴 骨骼綁定（22 根骨骼） · 🎬 10 組動畫",
+  "downloadedAt": "2027-01-01T11:16:47.257858+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/Vuena/free-game-assets-mega-starter-cc0/HEAD/Characters/GLB/blocky_01_hero.glb"
+}

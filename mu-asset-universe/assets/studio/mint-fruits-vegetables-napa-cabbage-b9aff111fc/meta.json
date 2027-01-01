@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-napa-cabbage",
+  "safeId": "mint-fruits-vegetables-napa-cabbage-b9aff111fc",
+  "name": "Napa Cabbage",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/3125c35a36c9ce48daf5030658e6ad30e35c4a4f42f4648cfcd9f02c8d37996c",
+  "bytes": 1428732,
+  "sha256": "f43f27b34b3693b01f83c9d40258b6ea56634603bf5b28556ceb4c0fdc628e5a",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-napa-cabbage-b9aff111fc/model.glb",
+  "note": "蔬果 · 18,968 三角 · 0.97×1.89×0.96 m",
+  "downloadedAt": "2027-01-01T08:22:40.905391+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/3125c35a36c9ce48daf5030658e6ad30e35c4a4f42f4648cfcd9f02c8d37996c"
+}

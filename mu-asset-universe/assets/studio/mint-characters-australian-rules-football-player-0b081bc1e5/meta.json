@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-australian-rules-football-player",
+  "safeId": "mint-characters-australian-rules-football-player-0b081bc1e5",
+  "name": "Australian Rules Football Player",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/f4463caf0d8328535a6a27939ae40463c84ae2ed752ca0717b69b31e6c2ced1a",
+  "bytes": 1430192,
+  "sha256": "d09342e0edceb5a3b50414ffeccc0bb5ee53a4f6e476285327d082024d150764",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-australian-rules-football-player-0b081bc1e5/model.glb",
+  "note": "角色 · 19,148 三角 · 0.68×1.90×1.55 m",
+  "downloadedAt": "2027-01-01T10:02:23.827409+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/f4463caf0d8328535a6a27939ae40463c84ae2ed752ca0717b69b31e6c2ced1a"
+}

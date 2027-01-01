@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-chibi-anime-base-mesh",
+  "safeId": "mint-characters-chibi-anime-base-mesh-ef90f2b902",
+  "name": "Chibi Anime Base Mesh",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/758939e72e67e0a203d6e42f1032faf503b5faec4f77d4be35aba0dbe44aff68",
+  "bytes": 1330284,
+  "sha256": "e6b44997ac1ed146cdd280cec034e003430b20bd7aff0a38ac35615c1cae26cf",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-chibi-anime-base-mesh-ef90f2b902/model.glb",
+  "note": "角色 · 19,308 三角 · 1.58×1.90×1.57 m",
+  "downloadedAt": "2027-01-01T10:35:28.734780+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/758939e72e67e0a203d6e42f1032faf503b5faec4f77d4be35aba0dbe44aff68"
+}

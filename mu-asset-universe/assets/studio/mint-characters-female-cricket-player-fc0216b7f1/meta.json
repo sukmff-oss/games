@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-female-cricket-player",
+  "safeId": "mint-characters-female-cricket-player-fc0216b7f1",
+  "name": "Female Cricket Player",
+  "cat": "動物",
+  "sub": "animal_insect",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/2002f11bd3c7283f40acc4bfd2ad12a88c63668a043967f2b6df14396245e6cf",
+  "bytes": 1487728,
+  "sha256": "3fb665eaae30a4aef640e23bbf2980dbd4271371c5530ddb3820c6f47915234a",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-female-cricket-player-fc0216b7f1/model.glb",
+  "note": "角色 · 19,826 三角 · 0.73×1.91×0.72 m",
+  "downloadedAt": "2027-01-01T10:55:41.375729+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/2002f11bd3c7283f40acc4bfd2ad12a88c63668a043967f2b6df14396245e6cf"
+}

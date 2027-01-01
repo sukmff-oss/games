@@ -1,0 +1,21 @@
+{
+  "id": "rig-932427225624",
+  "safeId": "rig-932427225624-31bcf3fcf3",
+  "name": "Casual Bald",
+  "cat": "怪物",
+  "sub": "mon_beast",
+  "source": "Yametech12/ghostname-3d-assets",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/Yametech12/ghostname-3d-assets/HEAD/models/Casual_Bald.glb",
+  "bytes": 1004832,
+  "sha256": "ff38d3bac89769fbe1a15a8321b41d89c510174061c6c9ebda12ec92e566b7ee",
+  "bones": 23,
+  "skins": 1,
+  "animations": 16,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-932427225624-31bcf3fcf3/model.glb",
+  "note": "GitHub 開源模型庫 · 🦴 骨骼綁定（23 根骨骼） · 🎬 16 組動畫",
+  "downloadedAt": "2026-12-31T09:42:29.882665+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/Yametech12/ghostname-3d-assets/HEAD/models/Casual_Bald.glb"
+}

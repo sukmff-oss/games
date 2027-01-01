@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-black-boy-character",
+  "safeId": "mint-characters-cartoon-black-boy-character-0e894d726b",
+  "name": "Cartoon Black Boy Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/6592f8d53f39cafbe78fe4bedce998a9792b4eb5f586d4f390738b936ef67468",
+  "bytes": 1307888,
+  "sha256": "9c40a451790f11b23bf0e27de2ae58188f8d7afbebedfbcaef94a9a234d04ee4",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-black-boy-character-0e894d726b/model.glb",
+  "note": "角色 · 18,952 三角 · 0.67×1.91×0.68 m",
+  "downloadedAt": "2027-01-01T10:18:19.705296+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/6592f8d53f39cafbe78fe4bedce998a9792b4eb5f586d4f390738b936ef67468"
+}

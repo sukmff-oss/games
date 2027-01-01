@@ -1,0 +1,21 @@
+{
+  "id": "fox",
+  "safeId": "fox-776cb326ab",
+  "name": "Fox 狐狸",
+  "cat": "動物",
+  "sub": "animal_wild",
+  "source": "Khronos glTF Sample Assets",
+  "license": "各模型原始授權（詳見來源）",
+  "sourceUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/Fox/glTF-Binary/Fox.glb",
+  "bytes": 162852,
+  "sha256": "d97044e701822bac5a62696459b27d7b375aada5de8574ed4362edbba94771f7",
+  "bones": 24,
+  "skins": 1,
+  "animations": 3,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/fox-776cb326ab/model.glb",
+  "note": "低多邊風狐狸，3 組動畫：徘徊 / 行走 / 奔跑",
+  "downloadedAt": "2026-12-31T18:39:24.767441+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/Fox/glTF-Binary/Fox.glb"
+}

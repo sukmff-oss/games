@@ -1,0 +1,23 @@
+{
+  "id": "rig-mech-raetheredpanda-131",
+  "safeId": "rig-mech-raetheredpanda-131-461eb07f0c",
+  "name": "Mech RaeTheRedPanda",
+  "cat": "BOSS",
+  "sub": "boss_beast",
+  "source": "Quaternius",
+  "license": "依 Quaternius 原始授權",
+  "sourceUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/ultimate_space_pack/Mech_RaeTheRedPanda-transformed.glb",
+  "bytes": 175872,
+  "sha256": "2bd8357c8a87db4aa23f6bdd65d8d26ecbdd43be9feddecda908c44180c00507",
+  "bones": 13,
+  "skins": 1,
+  "animations": 17,
+  "meshes": 1,
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression"
+  ],
+  "url": "../assets/studio/rig-mech-raetheredpanda-131-461eb07f0c/model.glb",
+  "note": "真實 GLB · Dance / Death / Hello",
+  "downloadedAt": "2026-12-31T19:03:03.904588+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/ultimate_space_pack/Mech_RaeTheRedPanda-transformed.glb"
+}

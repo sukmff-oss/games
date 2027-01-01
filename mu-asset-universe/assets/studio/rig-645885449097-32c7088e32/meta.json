@@ -1,0 +1,21 @@
+{
+  "id": "rig-645885449097",
+  "safeId": "rig-645885449097-32c7088e32",
+  "name": "hat straw",
+  "cat": "裝備",
+  "sub": "equip_cloth",
+  "source": "NoLimitNexus/game-models",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/NoLimitNexus/game-models/HEAD/library/ours/parts/hat_straw.glb",
+  "bytes": 38428,
+  "sha256": "667f2fc4a198802b13a8a0b2b2a9a047b79e2acc17a320aed7c23bc5db1ecd77",
+  "bones": 23,
+  "skins": 1,
+  "animations": 0,
+  "meshes": 2,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-645885449097-32c7088e32/model.glb",
+  "note": "GitHub 開源模型庫 · 🦴 骨骼綁定（23 根骨骼）",
+  "downloadedAt": "2027-01-01T11:13:15.207441+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/NoLimitNexus/game-models/HEAD/library/ours/parts/hat_straw.glb"
+}

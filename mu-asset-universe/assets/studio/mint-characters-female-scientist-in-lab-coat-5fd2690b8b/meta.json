@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-female-scientist-in-lab-coat",
+  "safeId": "mint-characters-female-scientist-in-lab-coat-5fd2690b8b",
+  "name": "Female Scientist in Lab Coat",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/fcc3eacf227e360c25421fc8343f78e79aee4e7b2b5a3c0614e35798a0caa30f",
+  "bytes": 1443032,
+  "sha256": "6ade4f5e9139860ebb8ecd59210436969682dac1176f807e340c519385441b18",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-female-scientist-in-lab-coat-5fd2690b8b/model.glb",
+  "note": "角色 · 19,716 三角 · 0.68×1.91×0.52 m",
+  "downloadedAt": "2027-01-01T10:59:50.806452+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/fcc3eacf227e360c25421fc8343f78e79aee4e7b2b5a3c0614e35798a0caa30f"
+}

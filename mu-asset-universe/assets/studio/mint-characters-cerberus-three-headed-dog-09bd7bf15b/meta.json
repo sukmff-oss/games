@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cerberus-three-headed-dog",
+  "safeId": "mint-characters-cerberus-three-headed-dog-09bd7bf15b",
+  "name": "Cerberus Three-Headed Dog",
+  "cat": "動物",
+  "sub": "animal_wild",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/7bba67cd9ece04381c8ada61156741f8a1cd0349976b4ab7d9243c6381629359",
+  "bytes": 1627760,
+  "sha256": "907849f32ce8cd9c446fadca183c83bc98191b2500346da5ddf6beef225464f1",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cerberus-three-headed-dog-09bd7bf15b/model.glb",
+  "note": "角色 · 19,480 三角 · 1.65×1.71×1.90 m",
+  "downloadedAt": "2027-01-01T10:34:36.696505+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/7bba67cd9ece04381c8ada61156741f8a1cd0349976b4ab7d9243c6381629359"
+}

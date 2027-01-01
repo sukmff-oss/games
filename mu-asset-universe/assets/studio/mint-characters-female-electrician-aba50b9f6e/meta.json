@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-female-electrician",
+  "safeId": "mint-characters-female-electrician-aba50b9f6e",
+  "name": "Female Electrician",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/32232ff7f4724b129eba2f1ad79118c70203a1cac20e12f6dce555d676dac05d",
+  "bytes": 1399436,
+  "sha256": "6ca0e545ce866413eeaa2115cadc5aee5467f0ae1c8e397386564a3576bd2474",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-female-electrician-aba50b9f6e/model.glb",
+  "note": "角色 · 19,556 三角 · 0.78×1.91×0.63 m",
+  "downloadedAt": "2027-01-01T10:56:14.247538+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/32232ff7f4724b129eba2f1ad79118c70203a1cac20e12f6dce555d676dac05d"
+}

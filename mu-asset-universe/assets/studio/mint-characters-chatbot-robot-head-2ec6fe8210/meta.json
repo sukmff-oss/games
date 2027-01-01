@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-chatbot-robot-head",
+  "safeId": "mint-characters-chatbot-robot-head-2ec6fe8210",
+  "name": "Chatbot Robot Head",
+  "cat": "BOSS",
+  "sub": "boss_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/ec25ceb84417725968bfc3209b55e82a36e9ae845f28dd5ba476a72ec783e4f0",
+  "bytes": 1290024,
+  "sha256": "3aa0c2e9e3b107c87bd83435723c9aa8b9c58c657cde58a6e833f15673030d9a",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-chatbot-robot-head-2ec6fe8210/model.glb",
+  "note": "角色 · 19,240 三角 · 1.94×1.61×1.64 m",
+  "downloadedAt": "2026-12-31T12:27:18.056967+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/ec25ceb84417725968bfc3209b55e82a36e9ae845f28dd5ba476a72ec783e4f0"
+}

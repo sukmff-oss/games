@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-red-pear",
+  "safeId": "mint-fruits-vegetables-red-pear-c841d5d9e6",
+  "name": "Red Pear",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/c7b8c33464e71f372d8cf3973a9e6e8741040420440118a623dabfcceb92f732",
+  "bytes": 1125788,
+  "sha256": "eb72cb322fc36a75ef55f0ce02a7b3b040b3ff86c600d0ae3d121000056e218c",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-red-pear-c841d5d9e6/model.glb",
+  "note": "蔬果 · 18,540 三角 · 1.27×1.90×1.28 m",
+  "downloadedAt": "2027-01-01T08:23:09.386290+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/c7b8c33464e71f372d8cf3973a9e6e8741040420440118a623dabfcceb92f732"
+}

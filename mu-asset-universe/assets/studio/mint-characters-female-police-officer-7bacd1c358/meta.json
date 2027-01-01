@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-female-police-officer",
+  "safeId": "mint-characters-female-police-officer-7bacd1c358",
+  "name": "Female Police Officer",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/e72cd86f15b85a0dcbb53dff1d01efadd9b061857da324838792e13b22bbccb1",
+  "bytes": 1239380,
+  "sha256": "e15c00a31ed80df91b445b92aba07781a0a5a7d6a0af1798ad3887f1347477b0",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-female-police-officer-7bacd1c358/model.glb",
+  "note": "角色 · 19,864 三角 · 0.79×1.91×0.35 m",
+  "downloadedAt": "2027-01-01T10:59:27.544721+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/e72cd86f15b85a0dcbb53dff1d01efadd9b061857da324838792e13b22bbccb1"
+}

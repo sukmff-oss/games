@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-blocky-girl-character",
+  "safeId": "mint-characters-blocky-girl-character-cd16a90d7d",
+  "name": "Blocky Girl Character",
+  "cat": "人物",
+  "sub": "human_blocky",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/3d9d86bbee0bf73e9d0629289b4cf4dce873455e4644c9014456c9674ffb7f25",
+  "bytes": 1168576,
+  "sha256": "21eb84b99f7215acc8134dc60d53aa40b2118b2106c937b233059a4ab4d5a07a",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-blocky-girl-character-cd16a90d7d/model.glb",
+  "note": "角色 · 19,958 三角 · 1.23×1.91×0.82 m",
+  "downloadedAt": "2027-01-01T10:11:35.949546+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/3d9d86bbee0bf73e9d0629289b4cf4dce873455e4644c9014456c9674ffb7f25"
+}

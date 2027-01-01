@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-sliced-tomato-half",
+  "safeId": "mint-fruits-vegetables-sliced-tomato-half-6e7a04c3c3",
+  "name": "Sliced Tomato Half",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/0420badb24cb21a26da68edf7c0e6f6cae257081901fabe45cd85f48bafb7d72",
+  "bytes": 1170824,
+  "sha256": "9e77478c8261bfda699964e6ff9eb40cf2cb47141d1afa5c415b9b72da8d7246",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-sliced-tomato-half-6e7a04c3c3/model.glb",
+  "note": "蔬果 · 19,318 三角 · 1.90×1.70×0.35 m",
+  "downloadedAt": "2027-01-01T08:24:20.109045+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/0420badb24cb21a26da68edf7c0e6f6cae257081901fabe45cd85f48bafb7d72"
+}

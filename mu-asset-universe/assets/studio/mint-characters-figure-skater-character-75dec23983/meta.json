@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-figure-skater-character",
+  "safeId": "mint-characters-figure-skater-character-75dec23983",
+  "name": "Figure Skater Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/66548164d139d8fe3f7f151ca0b7d459233283139ca96102a68fefabdb1fb03b",
+  "bytes": 1440484,
+  "sha256": "bca2fb0ccde17db2a30c06949faf10d703aef5d44d8f3d363b09c72214a81cb3",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-figure-skater-character-75dec23983/model.glb",
+  "note": "角色 · 18,980 三角 · 1.83×1.90×0.89 m",
+  "downloadedAt": "2027-01-01T11:04:05.484535+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/66548164d139d8fe3f7f151ca0b7d459233283139ca96102a68fefabdb1fb03b"
+}

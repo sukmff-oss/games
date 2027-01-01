@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-honeydew-melon",
+  "safeId": "mint-fruits-vegetables-honeydew-melon-6ef7561690",
+  "name": "Honeydew Melon",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/4b63f28dbd015bce433fdba0e89ae022206bb36a7dc8960a809be9ac95fe7144",
+  "bytes": 1046280,
+  "sha256": "19a484df38787feb37a2a05311cde08355b26c028fb7037c6bdc0f4e58988e67",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-honeydew-melon-6ef7561690/model.glb",
+  "note": "蔬果 · 18,752 三角 · 1.90×1.79×1.90 m",
+  "downloadedAt": "2027-01-01T08:22:32.835368+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/4b63f28dbd015bce433fdba0e89ae022206bb36a7dc8960a809be9ac95fe7144"
+}

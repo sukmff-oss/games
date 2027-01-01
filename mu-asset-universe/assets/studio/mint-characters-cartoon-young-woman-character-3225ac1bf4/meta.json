@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-young-woman-character",
+  "safeId": "mint-characters-cartoon-young-woman-character-3225ac1bf4",
+  "name": "Cartoon Young Woman Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/d22de429aaa7eb80047e714af87a6d0c5a9216f7ec32571c8f1629e92c9c6865",
+  "bytes": 1352916,
+  "sha256": "504e341c33e07d49c29dfaa9ad33bcf972f52405bb36a1bd50efff2660a339f9",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-young-woman-character-3225ac1bf4/model.glb",
+  "note": "角色 · 18,800 三角 · 0.70×1.91×0.61 m",
+  "downloadedAt": "2027-01-01T10:33:32.425580+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/d22de429aaa7eb80047e714af87a6d0c5a9216f7ec32571c8f1629e92c9c6865"
+}

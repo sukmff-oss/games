@@ -1,0 +1,21 @@
+{
+  "id": "mint-sea-life-cartoon-narwhal",
+  "safeId": "mint-sea-life-cartoon-narwhal-b0302b60c7",
+  "name": "Cartoon Narwhal",
+  "cat": "BOSS",
+  "sub": "boss_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/e032964e7c122c078601f92c42b29bd1ab284c16de874b59a724bb715a7f6aeb",
+  "bytes": 1154080,
+  "sha256": "34fdddfbae0b3dc9b919e42e62fca92e8c2c0b39d347d0e5122d510464c6972d",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-sea-life-cartoon-narwhal-b0302b60c7/model.glb",
+  "note": "海洋生物 · 18,742 三角 · 1.43×1.55×1.91 m",
+  "downloadedAt": "2026-12-31T10:20:03.902818+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/e032964e7c122c078601f92c42b29bd1ab284c16de874b59a724bb715a7f6aeb"
+}

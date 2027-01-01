@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-painter-artist",
+  "safeId": "mint-characters-cartoon-painter-artist-c61fdecb10",
+  "name": "Cartoon Painter Artist",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/1cf6b112867d159278107e2af595866680a191b414e0da03d02ab8dfa5b3d25d",
+  "bytes": 1417820,
+  "sha256": "b69b9dd2176d38261a81571cf468623babb6142090c92c15219a1b8a5b94244d",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-painter-artist-c61fdecb10/model.glb",
+  "note": "角色 · 19,490 三角 · 1.14×1.90×0.86 m",
+  "downloadedAt": "2027-01-01T10:27:42.412016+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/1cf6b112867d159278107e2af595866680a191b414e0da03d02ab8dfa5b3d25d"
+}

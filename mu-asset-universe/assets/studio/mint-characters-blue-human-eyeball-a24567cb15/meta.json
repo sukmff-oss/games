@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-blue-human-eyeball",
+  "safeId": "mint-characters-blue-human-eyeball-a24567cb15",
+  "name": "Blue Human Eyeball",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/abffe0a19bc0265ea27a2d5230611c662e1cb146e45c4a1b788b2f3b0aa1c14b",
+  "bytes": 1230188,
+  "sha256": "a1619dd6d6f5784ee08f6df1098592e63e960b7da70d3cce701816dc1f23b4ce",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-blue-human-eyeball-a24567cb15/model.glb",
+  "note": "角色 · 18,600 三角 · 1.89×1.90×1.89 m",
+  "downloadedAt": "2027-01-01T10:11:58.581158+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/abffe0a19bc0265ea27a2d5230611c662e1cb146e45c4a1b788b2f3b0aa1c14b"
+}

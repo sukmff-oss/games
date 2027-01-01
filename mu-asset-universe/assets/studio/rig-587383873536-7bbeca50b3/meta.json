@@ -1,0 +1,21 @@
+{
+  "id": "rig-587383873536",
+  "safeId": "rig-587383873536-7bbeca50b3",
+  "name": "騎士 #536",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "Quaternius",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/single_knight_pack/KnightCharacter.glb",
+  "bytes": 393060,
+  "sha256": "b5da53738f593def15014a1c070d05b517e2145b494147c1d5b10eabcb9ad9c9",
+  "bones": 31,
+  "skins": 1,
+  "animations": 12,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-587383873536-7bbeca50b3/model.glb",
+  "note": "Quaternius 動畫包 · CC0 · 🦴 骨骼綁定（31 根骨骼） · 🎬 12 組動畫",
+  "downloadedAt": "2027-01-01T11:19:56.628452+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/single_knight_pack/KnightCharacter.glb"
+}

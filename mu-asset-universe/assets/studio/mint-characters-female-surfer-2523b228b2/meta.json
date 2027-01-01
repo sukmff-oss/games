@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-female-surfer",
+  "safeId": "mint-characters-female-surfer-2523b228b2",
+  "name": "Female Surfer",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/acac3503ee59c3bc52ddb9e6ed974bd4f3df0007a0f071eb3b21a710d3d36851",
+  "bytes": 1334544,
+  "sha256": "ed89cabd8bbaed162cc84d718442c95abcdf1445391c3c8e89791d76e39b69e8",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-female-surfer-2523b228b2/model.glb",
+  "note": "角色 · 19,886 三角 · 1.02×1.91×1.07 m",
+  "downloadedAt": "2027-01-01T11:02:23.916822+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/acac3503ee59c3bc52ddb9e6ed974bd4f3df0007a0f071eb3b21a710d3d36851"
+}

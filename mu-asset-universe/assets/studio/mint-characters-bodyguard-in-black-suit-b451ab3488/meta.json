@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-bodyguard-in-black-suit",
+  "safeId": "mint-characters-bodyguard-in-black-suit-b451ab3488",
+  "name": "Bodyguard in Black Suit",
+  "cat": "裝備",
+  "sub": "equip_cloth",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/dacfa479eb2f579206e18cd217d2cd0f0d4491bcecdae46aff57a5f0549ee636",
+  "bytes": 1123124,
+  "sha256": "b2c00dd6d070875bc571591dddee3d374bd37a3970fd86a14d24e2b5073aea2b",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-bodyguard-in-black-suit-b451ab3488/model.glb",
+  "note": "角色 · 19,096 三角 · 0.64×1.91×0.43 m",
+  "downloadedAt": "2027-01-01T10:12:41.755893+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/dacfa479eb2f579206e18cd217d2cd0f0d4491bcecdae46aff57a5f0549ee636"
+}

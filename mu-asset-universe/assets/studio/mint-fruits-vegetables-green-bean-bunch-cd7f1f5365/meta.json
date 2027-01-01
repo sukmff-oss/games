@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-green-bean-bunch",
+  "safeId": "mint-fruits-vegetables-green-bean-bunch-cd7f1f5365",
+  "name": "Green Bean Bunch",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/21a3f2b5c1cdd9e376e580b88021842906f56f1cdbfed23b0ec0ad3fd23947df",
+  "bytes": 1390028,
+  "sha256": "ed6ecf60e396b3d4f3e8f0984b4fdea12759e61642bca78726f6555e03eb48c3",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-green-bean-bunch-cd7f1f5365/model.glb",
+  "note": "蔬果 · 19,252 三角 · 0.76×1.87×0.78 m",
+  "downloadedAt": "2027-01-01T08:22:08.067384+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/21a3f2b5c1cdd9e376e580b88021842906f56f1cdbfed23b0ec0ad3fd23947df"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-fitness-woman-in-sportswear",
+  "safeId": "mint-characters-fitness-woman-in-sportswear-df4ee1abfb",
+  "name": "Fitness Woman in Sportswear",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/3005782fbd3b8a82caa77246b4b5503e586e8bd9889636141958e35dc05c17d8",
+  "bytes": 1283964,
+  "sha256": "b51e4191a7b40e39769ba19216a8c79aaf71e5642a187b3143fb24211f7cbfc5",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-fitness-woman-in-sportswear-df4ee1abfb/model.glb",
+  "note": "角色 · 19,384 三角 · 0.83×1.91×0.36 m",
+  "downloadedAt": "2027-01-01T11:05:23.068704+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/3005782fbd3b8a82caa77246b4b5503e586e8bd9889636141958e35dc05c17d8"
+}

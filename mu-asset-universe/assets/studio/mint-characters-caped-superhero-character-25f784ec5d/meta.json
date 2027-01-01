@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-caped-superhero-character",
+  "safeId": "mint-characters-caped-superhero-character-25f784ec5d",
+  "name": "Caped Superhero Character",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/d906abb751a11110d2f8df7a060520e387b34de16951bc59bdd8f9aa91860a1d",
+  "bytes": 1424364,
+  "sha256": "7342de39ea589295fedbc9a0fc66e5e6e9213f3c7ca68d063e60b84f59d55151",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-caped-superhero-character-25f784ec5d/model.glb",
+  "note": "角色 · 19,290 三角 · 0.94×1.91×0.50 m",
+  "downloadedAt": "2027-01-01T10:15:56.628847+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/d906abb751a11110d2f8df7a060520e387b34de16951bc59bdd8f9aa91860a1d"
+}

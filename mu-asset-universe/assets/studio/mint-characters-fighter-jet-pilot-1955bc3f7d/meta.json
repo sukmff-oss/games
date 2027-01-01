@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-fighter-jet-pilot",
+  "safeId": "mint-characters-fighter-jet-pilot-1955bc3f7d",
+  "name": "Fighter Jet Pilot",
+  "cat": "載具",
+  "sub": "vehicle_misc",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/22436fb0f47c8d4f889c90d360bc8594f2026867c0892bc4b2b9c7ca417efb41",
+  "bytes": 1530148,
+  "sha256": "66181db50d2718411471337a4bdeb8233a2fb1cd854192c12fd93ed400dfd6eb",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-fighter-jet-pilot-1955bc3f7d/model.glb",
+  "note": "角色 · 18,944 三角 · 0.84×1.91×0.55 m",
+  "downloadedAt": "2026-12-31T08:31:13.582079+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/22436fb0f47c8d4f889c90d360bc8594f2026867c0892bc4b2b9c7ca417efb41"
+}

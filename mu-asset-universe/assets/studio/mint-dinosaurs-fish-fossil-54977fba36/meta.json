@@ -1,0 +1,21 @@
+{
+  "id": "mint-dinosaurs-fish-fossil",
+  "safeId": "mint-dinosaurs-fish-fossil-54977fba36",
+  "name": "Fish Fossil",
+  "cat": "動物",
+  "sub": "animal_fish",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/9620f82fae66009218cf6a5b0cbb62ae8894356e09be7980a3fbd025ecdc4829",
+  "bytes": 1930380,
+  "sha256": "fa4dbc8434b5c050e5964fc27bb7b3683ee1a1b330df00152e6adc8eb4c07755",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-dinosaurs-fish-fossil-54977fba36/model.glb",
+  "note": "恐龍 · 18,862 三角 · 1.90×0.92×1.10 m",
+  "downloadedAt": "2026-12-31T09:13:41.978804+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/9620f82fae66009218cf6a5b0cbb62ae8894356e09be7980a3fbd025ecdc4829"
+}

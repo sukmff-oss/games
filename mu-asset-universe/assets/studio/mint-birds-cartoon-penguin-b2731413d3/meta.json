@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-cartoon-penguin",
+  "safeId": "mint-birds-cartoon-penguin-b2731413d3",
+  "name": "Cartoon Penguin",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/55b5950a8d58fc4b1a1ad39d8916b552360157b3163f2c0b0d1159cb2e0aab44",
+  "bytes": 1098720,
+  "sha256": "0f5322f23c8f4a6f26c5ccd81bc43705f2b1c543958387ed61dfa63c616588c5",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-cartoon-penguin-b2731413d3/model.glb",
+  "note": "鳥類 · 18,728 三角 · 1.90×1.68×1.36 m",
+  "downloadedAt": "2027-01-01T11:21:54.240729+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/55b5950a8d58fc4b1a1ad39d8916b552360157b3163f2c0b0d1159cb2e0aab44"
+}

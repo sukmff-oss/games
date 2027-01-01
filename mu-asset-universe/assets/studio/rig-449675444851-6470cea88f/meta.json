@@ -1,0 +1,21 @@
+{
+  "id": "rig-449675444851",
+  "safeId": "rig-449675444851-6470cea88f",
+  "name": "劍魚",
+  "cat": "武器",
+  "sub": "wpn_blade",
+  "source": "Quaternius",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/cute_fish_pack/Swordfish.glb",
+  "bytes": 150640,
+  "sha256": "db7771638680c54c012fda0de84e2ab264bcb5a50e06d8b811ffcc30b75c19fa",
+  "bones": 6,
+  "skins": 1,
+  "animations": 6,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-449675444851-6470cea88f/model.glb",
+  "note": "Quaternius 動畫包 · CC0 · 🦴 骨骼綁定（6 根骨骼） · 🎬 6 組動畫",
+  "downloadedAt": "2026-12-31T20:40:55.424411+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/cute_fish_pack/Swordfish.glb"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-insects-low-poly-snail",
+  "safeId": "mint-insects-low-poly-snail-47df48c0fb",
+  "name": "Low Poly Snail",
+  "cat": "動物",
+  "sub": "animal_fish",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/9053c64e4981a84cf859bd09cc6ed0d94c3bab90d5b943f46f67adeee32270ed",
+  "bytes": 1122436,
+  "sha256": "d61d7f6e4e5c9c8a1fcc25d521e13dd33e895fcd8793b937e93b8fd99eb525ef",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-insects-low-poly-snail-47df48c0fb/model.glb",
+  "note": "昆蟲 · 19,558 三角 · 1.06×1.28×1.89 m",
+  "downloadedAt": "2026-12-31T09:13:52.833718+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/9053c64e4981a84cf859bd09cc6ed0d94c3bab90d5b943f46f67adeee32270ed"
+}

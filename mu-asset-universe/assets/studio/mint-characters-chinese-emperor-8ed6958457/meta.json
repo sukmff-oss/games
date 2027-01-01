@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-chinese-emperor",
+  "safeId": "mint-characters-chinese-emperor-8ed6958457",
+  "name": "Chinese Emperor",
+  "cat": "BOSS",
+  "sub": "boss_human",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/85f2f47cce23349762d3ce9ec3f3b04c37117939b2b522db7ef8988e96b6caa6",
+  "bytes": 2215388,
+  "sha256": "03417e710e36388476c4e2002f3bccfb7718f50c4a188f2677cf58eb59231865",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-chinese-emperor-8ed6958457/model.glb",
+  "note": "角色 · 19,196 三角 · 1.26×1.90×0.51 m",
+  "downloadedAt": "2026-12-31T12:40:42.051004+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/85f2f47cce23349762d3ce9ec3f3b04c37117939b2b522db7ef8988e96b6caa6"
+}

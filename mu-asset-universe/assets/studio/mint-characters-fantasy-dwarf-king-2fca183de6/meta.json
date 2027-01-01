@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-fantasy-dwarf-king",
+  "safeId": "mint-characters-fantasy-dwarf-king-2fca183de6",
+  "name": "Fantasy Dwarf King",
+  "cat": "BOSS",
+  "sub": "boss_human",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/614ad38d74142cbc80ea2bbca7d900094ac4719ae99b4997a8c182675a845ec9",
+  "bytes": 2312372,
+  "sha256": "d9e394393d283f46c0ac801f86f31943da9f51115ae956d470192dd0b5b4f355",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-fantasy-dwarf-king-2fca183de6/model.glb",
+  "note": "角色 · 18,640 三角 · 1.15×1.91×1.32 m",
+  "downloadedAt": "2027-01-01T10:52:49.742974+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/614ad38d74142cbc80ea2bbca7d900094ac4719ae99b4997a8c182675a845ec9"
+}

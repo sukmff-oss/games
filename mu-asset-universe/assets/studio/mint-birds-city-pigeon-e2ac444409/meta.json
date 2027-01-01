@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-city-pigeon",
+  "safeId": "mint-birds-city-pigeon-e2ac444409",
+  "name": "City Pigeon",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/14fad58789cba8054fb6346aa0735b4d01f60f1ba9045c472f7bda57d5217bbd",
+  "bytes": 1708712,
+  "sha256": "ff78202f081544e9cdef495c6abb71f2f9942e5cf2f017c50ae665633a6feff1",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-city-pigeon-e2ac444409/model.glb",
+  "note": "鳥類 · 19,914 三角 · 0.83×1.76×1.91 m",
+  "downloadedAt": "2027-01-01T11:22:00.126065+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/14fad58789cba8054fb6346aa0735b4d01f60f1ba9045c472f7bda57d5217bbd"
+}

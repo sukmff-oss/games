@@ -1,0 +1,21 @@
+{
+  "id": "mint-dinosaurs-cartoon-allosaurus",
+  "safeId": "mint-dinosaurs-cartoon-allosaurus-5af1894e94",
+  "name": "Cartoon Allosaurus",
+  "cat": "動物",
+  "sub": "animal_wild",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/c21e014ee072cbbb1623e3b3467670a7ff344646cf941b6197ab42edf63c3ece",
+  "bytes": 1270580,
+  "sha256": "9d957595e0c75b0e4a58d5d8e0a6026b1f62bd6ce7ba5db2c8e48a9bdc792326",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-dinosaurs-cartoon-allosaurus-5af1894e94/model.glb",
+  "note": "恐龍 · 19,840 三角 · 1.21×1.73×1.90 m",
+  "downloadedAt": "2027-01-01T11:30:31.304505+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/c21e014ee072cbbb1623e3b3467670a7ff344646cf941b6197ab42edf63c3ece"
+}

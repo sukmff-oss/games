@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-plumber-character",
+  "safeId": "mint-characters-cartoon-plumber-character-3dac067bc3",
+  "name": "Cartoon Plumber Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/f504c7e22411cb377771433a9324cc23f12b2a6fa295219e6db03b0caa11ec18",
+  "bytes": 1437820,
+  "sha256": "ec0c59963a09d8a4f1e3a84815dc5cfc53eba72ecdd046233d6b8e69d6a2a6ad",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-plumber-character-3dac067bc3/model.glb",
+  "note": "角色 · 18,622 三角 · 1.34×1.90×0.91 m",
+  "downloadedAt": "2027-01-01T10:28:03.354803+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/f504c7e22411cb377771433a9324cc23f12b2a6fa295219e6db03b0caa11ec18"
+}

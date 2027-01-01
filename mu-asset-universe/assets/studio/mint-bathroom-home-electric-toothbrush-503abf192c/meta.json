@@ -1,0 +1,21 @@
+{
+  "id": "mint-bathroom-home-electric-toothbrush",
+  "safeId": "mint-bathroom-home-electric-toothbrush-503abf192c",
+  "name": "Electric Toothbrush",
+  "cat": "裝備",
+  "sub": "equip_cloth",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/8077559518500add5c7cb6465496fa65d20d64dfa0c0489b412c359448d06586",
+  "bytes": 1490028,
+  "sha256": "fe5f285b49c422093c22de0a0972b8686f03e880ebcc98de3c2e66b153f178f0",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-bathroom-home-electric-toothbrush-503abf192c/model.glb",
+  "note": "居家 · 19,048 三角 · 0.51×1.90×0.51 m",
+  "downloadedAt": "2026-12-31T19:17:15.993102+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/8077559518500add5c7cb6465496fa65d20d64dfa0c0489b412c359448d06586"
+}

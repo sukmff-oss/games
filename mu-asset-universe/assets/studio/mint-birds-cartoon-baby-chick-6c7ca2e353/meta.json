@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-cartoon-baby-chick",
+  "safeId": "mint-birds-cartoon-baby-chick-6c7ca2e353",
+  "name": "Cartoon Chick",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/d2ddbfd2985ab78fd7ae6d6eff61270f21ee135f159c355da85f475bf6646631",
+  "bytes": 1154712,
+  "sha256": "30bf0084c8995528852d410cfe9d990fb120dda1a320109832ed62bd23dea957",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-cartoon-baby-chick-6c7ca2e353/model.glb",
+  "note": "鳥類 · 19,026 三角 · 1.90×1.86×1.69 m",
+  "downloadedAt": "2027-01-01T11:21:26.815730+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/d2ddbfd2985ab78fd7ae6d6eff61270f21ee135f159c355da85f475bf6646631"
+}

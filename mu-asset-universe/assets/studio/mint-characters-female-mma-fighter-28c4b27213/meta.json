@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-female-mma-fighter",
+  "safeId": "mint-characters-female-mma-fighter-28c4b27213",
+  "name": "Female MMA Fighter",
+  "cat": "載具",
+  "sub": "vehicle_air",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/de1b3c9e1509bded3846f232003fc147ec105c55a51694dedb05a65b1b2e2ff1",
+  "bytes": 1373272,
+  "sha256": "a972ca6c8ae45d705db774853a3b0447a4b67eaf6b468b6be05509b44465b25e",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-female-mma-fighter-28c4b27213/model.glb",
+  "note": "角色 · 19,298 三角 · 0.62×1.91×0.82 m",
+  "downloadedAt": "2026-12-31T08:31:22.625691+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/de1b3c9e1509bded3846f232003fc147ec105c55a51694dedb05a65b1b2e2ff1"
+}

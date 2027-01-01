@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-asian-pear",
+  "safeId": "mint-fruits-vegetables-asian-pear-403b461cb0",
+  "name": "Asian Pear",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/47787913a44f9d534c65bf7d56a0d93a504b979050c02c8546b30fa2363d071d",
+  "bytes": 1141800,
+  "sha256": "95a3024f774c951938f50b52e55af20c9e4b9bab183d857a69585d34813e9cd7",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-asian-pear-403b461cb0/model.glb",
+  "note": "蔬果 · 18,638 三角 · 1.82×1.90×1.82 m",
+  "downloadedAt": "2026-12-31T12:49:48.817827+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/47787913a44f9d534c65bf7d56a0d93a504b979050c02c8546b30fa2363d071d"
+}

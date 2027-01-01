@@ -1,0 +1,21 @@
+{
+  "id": "mint-dinosaurs-helicoprion",
+  "safeId": "mint-dinosaurs-helicoprion-c6f8436886",
+  "name": "Helicoprion",
+  "cat": "動物",
+  "sub": "animal_wild",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/cbd664851b4ec5c1e3684ac0118de87fd5a81870d9df50a7105565e805d5fe23",
+  "bytes": 1430696,
+  "sha256": "c8b726370e52caf2d420f4dadfd96612d349de96f85ed428572a8168f5e65e49",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-dinosaurs-helicoprion-c6f8436886/model.glb",
+  "note": "恐龍 · 19,274 三角 · 1.83×1.20×1.90 m",
+  "downloadedAt": "2027-01-01T11:36:44.134536+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/cbd664851b4ec5c1e3684ac0118de87fd5a81870d9df50a7105565e805d5fe23"
+}

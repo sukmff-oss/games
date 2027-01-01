@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cute-green-slime",
+  "safeId": "mint-characters-cute-green-slime-7be27ab250",
+  "name": "Cute Green Slime",
+  "cat": "怪物",
+  "sub": "mon_ooze",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/fc695d8580f7ca544ad1f3c38fbc199f1f51623b9237098077f6456755ed2110",
+  "bytes": 1146008,
+  "sha256": "b78968be9a28859c0aa8c47ffc9d1b0da960adccf0ad38c6fb104c4733ed3119",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cute-green-slime-7be27ab250/model.glb",
+  "note": "角色 · 19,636 三角 · 1.58×1.90×1.36 m",
+  "downloadedAt": "2026-12-31T03:07:16.097196+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/fc695d8580f7ca544ad1f3c38fbc199f1f51623b9237098077f6456755ed2110"
+}

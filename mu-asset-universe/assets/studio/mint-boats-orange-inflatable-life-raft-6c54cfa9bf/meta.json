@@ -1,0 +1,21 @@
+{
+  "id": "mint-boats-orange-inflatable-life-raft",
+  "safeId": "mint-boats-orange-inflatable-life-raft-6c54cfa9bf",
+  "name": "Orange Inflatable Life Raft",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/0d3c01cfa299f8c47a47edb44d8483891300199c1ebe42421c2065090c298079",
+  "bytes": 1507980,
+  "sha256": "8b7bec284df76f5df42448827339d74d3580ac56d1dc38ad87342acc8fce5a4f",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-boats-orange-inflatable-life-raft-6c54cfa9bf/model.glb",
+  "note": "船隻 · 18,492 三角 · 1.86×1.00×1.88 m",
+  "downloadedAt": "2026-12-31T19:17:12.875035+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/0d3c01cfa299f8c47a47edb44d8483891300199c1ebe42421c2065090c298079"
+}

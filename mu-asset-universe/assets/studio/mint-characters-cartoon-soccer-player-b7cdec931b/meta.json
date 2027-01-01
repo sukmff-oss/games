@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-soccer-player",
+  "safeId": "mint-characters-cartoon-soccer-player-b7cdec931b",
+  "name": "Cartoon Soccer Player",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/e2b46dd039bd8fecba46d6e29c6b26e7e89bf860335cddd0687a82d14b740674",
+  "bytes": 1441856,
+  "sha256": "5132e19505c64e0b989393db2f0dcb186497c02194ce0f6c1a456870596a0a93",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-soccer-player-b7cdec931b/model.glb",
+  "note": "角色 · 19,264 三角 · 0.91×1.90×0.91 m",
+  "downloadedAt": "2027-01-01T10:30:19.501188+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/e2b46dd039bd8fecba46d6e29c6b26e7e89bf860335cddd0687a82d14b740674"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-hawk",
+  "safeId": "mint-birds-hawk-077fad302f",
+  "name": "Hawk",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/01acd674eb4ff98051d67c0db833fa6a072cfee3a8e3cdd0005f3bf30b39e5f2",
+  "bytes": 1677760,
+  "sha256": "fae0dab6fbdbeb3b012a8a157afe374c13c166805cdd930ace6703139a2ce57c",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-hawk-077fad302f/model.glb",
+  "note": "鳥類 · 19,632 三角 · 0.83×1.90×1.88 m",
+  "downloadedAt": "2027-01-01T11:23:35.875902+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/01acd674eb4ff98051d67c0db833fa6a072cfee3a8e3cdd0005f3bf30b39e5f2"
+}

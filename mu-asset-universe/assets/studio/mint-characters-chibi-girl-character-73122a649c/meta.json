@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-chibi-girl-character",
+  "safeId": "mint-characters-chibi-girl-character-73122a649c",
+  "name": "Chibi Girl Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/9cfa5f71f826d171a05ae19d85b4b52e3c9fb5b5873e213c6fd2f0d7c34edbe7",
+  "bytes": 1324476,
+  "sha256": "7a8339076e4ee7fb058c039ff5a82c7c3b3a010666d7427f267eedd708699a62",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-chibi-girl-character-73122a649c/model.glb",
+  "note": "角色 · 18,684 三角 · 1.18×1.90×0.95 m",
+  "downloadedAt": "2027-01-01T10:37:38.085411+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/9cfa5f71f826d171a05ae19d85b4b52e3c9fb5b5873e213c6fd2f0d7c34edbe7"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-dinosaurs-ichthyosaurus",
+  "safeId": "mint-dinosaurs-ichthyosaurus-7feb2ecc75",
+  "name": "Ichthyosaurus",
+  "cat": "動物",
+  "sub": "animal_wild",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/39911adaa6d1d828d64abef052f2c136181c06478d50dcb13bcee539c07e38e4",
+  "bytes": 1376080,
+  "sha256": "0d2581015f7efb487a10b6c1cb391a0dac3ee5fedc18e33529477f856c39ec8b",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-dinosaurs-ichthyosaurus-7feb2ecc75/model.glb",
+  "note": "恐龍 · 19,790 三角 · 1.02×0.80×1.91 m",
+  "downloadedAt": "2027-01-01T11:37:08.363032+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/39911adaa6d1d828d64abef052f2c136181c06478d50dcb13bcee539c07e38e4"
+}

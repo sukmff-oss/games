@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-auto-mechanic-character",
+  "safeId": "mint-characters-auto-mechanic-character-8e8cf5db27",
+  "name": "Auto Mechanic Character",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/7c51d29f645306b2ca4e3b736fb069bd54c650873c0419fb5510ba631ecf1237",
+  "bytes": 1300344,
+  "sha256": "495819858bf5cd6d3ac16af52a83c98fa35736d38869d46924edbe960116ca58",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-auto-mechanic-character-8e8cf5db27/model.glb",
+  "note": "角色 · 19,144 三角 · 0.90×1.91×0.40 m",
+  "downloadedAt": "2027-01-01T10:02:33.168449+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/7c51d29f645306b2ca4e3b736fb069bd54c650873c0419fb5510ba631ecf1237"
+}

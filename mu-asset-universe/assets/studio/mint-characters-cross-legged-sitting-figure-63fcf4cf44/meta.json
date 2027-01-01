@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cross-legged-sitting-figure",
+  "safeId": "mint-characters-cross-legged-sitting-figure-63fcf4cf44",
+  "name": "Cross-Legged Sitting Figure",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/eab85238e858bf590f88ec1a988c3ccd8e72ce7b316d4be6cc955e9fe95d4e95",
+  "bytes": 1230588,
+  "sha256": "e81169929e501a40e22060e67204a311f96beb806526646eba5d9a5ef949f27a",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cross-legged-sitting-figure-63fcf4cf44/model.glb",
+  "note": "角色 · 19,334 三角 · 1.62×1.90×1.03 m",
+  "downloadedAt": "2027-01-01T10:44:15.672430+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/eab85238e858bf590f88ec1a988c3ccd8e72ce7b316d4be6cc955e9fe95d4e95"
+}

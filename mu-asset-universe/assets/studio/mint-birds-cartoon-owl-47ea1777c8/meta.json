@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-cartoon-owl",
+  "safeId": "mint-birds-cartoon-owl-47ea1777c8",
+  "name": "Cartoon Owl",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/6a4b16428869e6a8b92aeaee39b3156a6d4d6f87f46fd0546749d1d2da312127",
+  "bytes": 1337348,
+  "sha256": "3424f94040e11aa2bed9e0d30cc4d11cc625f72a72066692f2f85c094b232c0f",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-cartoon-owl-47ea1777c8/model.glb",
+  "note": "鳥類 · 19,648 三角 · 1.79×1.89×1.37 m",
+  "downloadedAt": "2027-01-01T11:21:44.309287+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/6a4b16428869e6a8b92aeaee39b3156a6d4d6f87f46fd0546749d1d2da312127"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-woman-character",
+  "safeId": "mint-characters-cartoon-woman-character-623e5fa415",
+  "name": "Cartoon Woman Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/f0638c45dff96496ecc044d8f048cd6f0a21a331bb7cfbb0fb7cdd41b9675eae",
+  "bytes": 1220724,
+  "sha256": "6ab2555e65849cd130020210065edb91e2690cc0bd943dca032fb6160cbcd3ec",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-woman-character-623e5fa415/model.glb",
+  "note": "角色 · 19,312 三角 · 0.76×1.90×0.54 m",
+  "downloadedAt": "2027-01-01T10:32:35.575147+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/f0638c45dff96496ecc044d8f048cd6f0a21a331bb7cfbb0fb7cdd41b9675eae"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-chibi-adventurer-character",
+  "safeId": "mint-characters-chibi-adventurer-character-644288b68a",
+  "name": "Chibi Adventurer Character",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/0e26f9c5a062fba68603d19dfd3fe584408dfb5d8c8c591a0d4ef799483b9e05",
+  "bytes": 1422228,
+  "sha256": "ab68b9b39920b5a91d11540b8cbab7aef91524c5b0d98031c68bd09c196de6b3",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-chibi-adventurer-character-644288b68a/model.glb",
+  "note": "角色 · 18,582 三角 · 1.03×1.90×0.95 m",
+  "downloadedAt": "2027-01-01T10:35:05.577012+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/0e26f9c5a062fba68603d19dfd3fe584408dfb5d8c8c591a0d4ef799483b9e05"
+}

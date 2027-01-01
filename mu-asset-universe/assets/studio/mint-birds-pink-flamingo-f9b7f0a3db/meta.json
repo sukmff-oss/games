@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-pink-flamingo",
+  "safeId": "mint-birds-pink-flamingo-f9b7f0a3db",
+  "name": "Pink Flamingo",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/9feec925ceee9fe5d60e863b138b13ce99ae531ea2b4887ea3d0c67522518bf2",
+  "bytes": 1538856,
+  "sha256": "d094367bbfdc6d0f04a97be8126f329badfeb01f89170613d36889b4219f14a9",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-pink-flamingo-f9b7f0a3db/model.glb",
+  "note": "鳥類 · 19,602 三角 · 0.46×1.90×1.06 m",
+  "downloadedAt": "2027-01-01T11:25:15.317279+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/9feec925ceee9fe5d60e863b138b13ce99ae531ea2b4887ea3d0c67522518bf2"
+}

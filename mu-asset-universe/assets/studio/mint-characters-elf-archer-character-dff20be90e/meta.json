@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-elf-archer-character",
+  "safeId": "mint-characters-elf-archer-character-dff20be90e",
+  "name": "Elf Archer Character",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/e5b4ec5e6a21467165dd8bfff60f2b234514a5fdf68db37b1fa136c71898c941",
+  "bytes": 1461976,
+  "sha256": "e9ba5703a9dd138c1f430cd19bfb7114ea58f84a30c7bbf7f09a30cf31279250",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-elf-archer-character-dff20be90e/model.glb",
+  "note": "角色 · 18,594 三角 · 1.73×1.89×1.28 m",
+  "downloadedAt": "2027-01-01T10:51:13.084124+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/e5b4ec5e6a21467165dd8bfff60f2b234514a5fdf68db37b1fa136c71898c941"
+}

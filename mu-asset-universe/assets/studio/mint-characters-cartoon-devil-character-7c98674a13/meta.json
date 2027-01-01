@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-devil-character",
+  "safeId": "mint-characters-cartoon-devil-character-7c98674a13",
+  "name": "Cartoon Devil Character",
+  "cat": "怪物",
+  "sub": "mon_demon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/6b8c43d6a6cc214d98a3d9d01f7a2550c02c574870d6bf270b7059d33d25143f",
+  "bytes": 1416840,
+  "sha256": "0bfca47c7b878a6818caf40045c379d41e416bf3c6c2cb565c342e2248d47e67",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-devil-character-7c98674a13/model.glb",
+  "note": "角色 · 19,906 三角 · 1.67×1.87×1.23 m",
+  "downloadedAt": "2026-12-31T08:26:30.831865+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/6b8c43d6a6cc214d98a3d9d01f7a2550c02c574870d6bf270b7059d33d25143f"
+}

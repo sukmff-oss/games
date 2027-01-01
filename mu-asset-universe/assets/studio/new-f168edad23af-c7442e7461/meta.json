@@ -1,0 +1,21 @@
+{
+  "id": "new-f168edad23af",
+  "safeId": "new-f168edad23af-c7442e7461",
+  "name": "toonshooter b demon",
+  "cat": "怪物",
+  "sub": "mon_demon",
+  "source": "Touhid-HZ/shooter-asset-library",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/Touhid-HZ/shooter-asset-library/main/assets/enemies/q-toonshooter-b-demon.glb",
+  "bytes": 674060,
+  "sha256": "64d0c5fe42070de33afc5c92188ad3d77989d1d2b625c8f69f1da60c3872ffad",
+  "bones": 43,
+  "skins": 2,
+  "animations": 7,
+  "meshes": 2,
+  "extensionsRequired": [],
+  "url": "../assets/studio/new-f168edad23af-c7442e7461/model.glb",
+  "note": "有骨骼綁定 · 7 組動畫 · 6,712 三角面",
+  "downloadedAt": "2026-12-31T11:43:00.909220+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/Touhid-HZ/shooter-asset-library/main/assets/enemies/q-toonshooter-b-demon.glb"
+}

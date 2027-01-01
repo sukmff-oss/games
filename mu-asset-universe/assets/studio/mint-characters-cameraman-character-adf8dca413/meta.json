@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cameraman-character",
+  "safeId": "mint-characters-cameraman-character-adf8dca413",
+  "name": "Cameraman Character",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/dee60c1c4eb7dec35b55e9390f1d7b5ba921539ba40783f2282c4bfef1a03e1d",
+  "bytes": 1340916,
+  "sha256": "273badc9ffff30e42170af69a914beb6832783424c2ec263e4df16fd5bd4ed5d",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cameraman-character-adf8dca413/model.glb",
+  "note": "角色 · 18,742 三角 · 0.73×1.89×0.50 m",
+  "downloadedAt": "2027-01-01T10:15:55.073345+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/dee60c1c4eb7dec35b55e9390f1d7b5ba921539ba40783f2282c4bfef1a03e1d"
+}

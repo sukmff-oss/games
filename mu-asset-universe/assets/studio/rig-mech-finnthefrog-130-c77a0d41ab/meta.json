@@ -1,0 +1,23 @@
+{
+  "id": "rig-mech-finnthefrog-130",
+  "safeId": "rig-mech-finnthefrog-130-c77a0d41ab",
+  "name": "Mech FinnTheFrog",
+  "cat": "BOSS",
+  "sub": "boss_beast",
+  "source": "Quaternius",
+  "license": "依 Quaternius 原始授權",
+  "sourceUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/ultimate_space_pack/Mech_FinnTheFrog-transformed.glb",
+  "bytes": 185608,
+  "sha256": "048badda8aa430f019ada6814bfbed4a7b96fb97cd5aee778ee300a0fcd085a5",
+  "bones": 13,
+  "skins": 1,
+  "animations": 17,
+  "meshes": 1,
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression"
+  ],
+  "url": "../assets/studio/rig-mech-finnthefrog-130-c77a0d41ab/model.glb",
+  "note": "真實 GLB · Dance / Death / Hello",
+  "downloadedAt": "2026-12-31T19:03:04.797174+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/ultimate_space_pack/Mech_FinnTheFrog-transformed.glb"
+}

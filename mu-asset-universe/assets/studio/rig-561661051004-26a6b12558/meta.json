@@ -1,0 +1,21 @@
+{
+  "id": "rig-561661051004",
+  "safeId": "rig-561661051004-26a6b12558",
+  "name": "Enemy Flying Gun",
+  "cat": "BOSS",
+  "sub": "boss_beast",
+  "source": "Quaternius",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/cyberpunk_pack/Enemy_Flying_Gun.glb",
+  "bytes": 324204,
+  "sha256": "af82b5b458530b31ce9694cf0461649839e1e822a922203faa16f4c32c21e595",
+  "bones": 12,
+  "skins": 2,
+  "animations": 6,
+  "meshes": 2,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-561661051004-26a6b12558/model.glb",
+  "note": "Quaternius 動畫包 · CC0 · 🦴 骨骼綁定（24 根骨骼） · 🎬 6 組動畫",
+  "downloadedAt": "2026-12-31T18:58:35.225961+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/cyberpunk_pack/Enemy_Flying_Gun.glb"
+}

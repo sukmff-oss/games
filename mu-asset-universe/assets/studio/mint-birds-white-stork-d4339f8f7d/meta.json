@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-white-stork",
+  "safeId": "mint-birds-white-stork-d4339f8f7d",
+  "name": "Stork",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/867a4e0e018569fca2120704e168258946929ad3feb1da9bdf59201fc24e02c7",
+  "bytes": 1691972,
+  "sha256": "75fb83c5d6ded77d3f7d71f71f67ff946da54a6aae0ab4ead601f8ac98d4445f",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-white-stork-d4339f8f7d/model.glb",
+  "note": "鳥類 · 19,212 三角 · 0.54×1.90×1.32 m",
+  "downloadedAt": "2027-01-01T11:25:51.585013+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/867a4e0e018569fca2120704e168258946929ad3feb1da9bdf59201fc24e02c7"
+}

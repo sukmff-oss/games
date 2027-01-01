@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-firefighter-character",
+  "safeId": "mint-characters-cartoon-firefighter-character-d690381106",
+  "name": "Cartoon Firefighter Character",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/0df43e215f2fe624d22265293a261b607a5f823545ae25483757d0fd2b02f258",
+  "bytes": 1317952,
+  "sha256": "cdec24c698af74b130af0d464e53301d05d6f204aad8ceea39eaf7be35d32ea7",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-firefighter-character-d690381106/model.glb",
+  "note": "角色 · 19,376 三角 · 1.24×1.90×1.24 m",
+  "downloadedAt": "2027-01-01T10:23:22.956711+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/0df43e215f2fe624d22265293a261b607a5f823545ae25483757d0fd2b02f258"
+}

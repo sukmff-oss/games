@@ -1,0 +1,23 @@
+{
+  "id": "rig-mech-barbarathebee-128",
+  "safeId": "rig-mech-barbarathebee-128-8674026c3b",
+  "name": "Mech BarbaraTheBee",
+  "cat": "BOSS",
+  "sub": "boss_beast",
+  "source": "Quaternius",
+  "license": "依 Quaternius 原始授權",
+  "sourceUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/ultimate_space_pack/Mech_BarbaraTheBee-transformed.glb",
+  "bytes": 183332,
+  "sha256": "8bdaa0faf38c4ac874f923b525b3dcf039de88e3a9ea5a61b0305260d77b8b6e",
+  "bones": 13,
+  "skins": 1,
+  "animations": 17,
+  "meshes": 1,
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression"
+  ],
+  "url": "../assets/studio/rig-mech-barbarathebee-128-8674026c3b/model.glb",
+  "note": "真實 GLB · Dance / Death / Hello",
+  "downloadedAt": "2026-12-31T19:02:59.387950+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/ultimate_space_pack/Mech_BarbaraTheBee-transformed.glb"
+}

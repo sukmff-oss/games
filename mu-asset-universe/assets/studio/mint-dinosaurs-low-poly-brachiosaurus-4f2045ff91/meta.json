@@ -1,0 +1,21 @@
+{
+  "id": "mint-dinosaurs-low-poly-brachiosaurus",
+  "safeId": "mint-dinosaurs-low-poly-brachiosaurus-4f2045ff91",
+  "name": "Low Poly Brachiosaurus",
+  "cat": "動物",
+  "sub": "animal_wild",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/e3336f8abf985bdca2aa52232aa03030135a471316b2c2b8e4bfeacb26abcbf5",
+  "bytes": 1168008,
+  "sha256": "d7a3c8f2c8eb8604902d71bd8fd58ec59a2a2700e9078eaa72cf64bf12b5be2c",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-dinosaurs-low-poly-brachiosaurus-4f2045ff91/model.glb",
+  "note": "恐龍 · 18,704 三角 · 0.45×1.89×1.90 m",
+  "downloadedAt": "2027-01-01T11:38:25.176574+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/e3336f8abf985bdca2aa52232aa03030135a471316b2c2b8e4bfeacb26abcbf5"
+}

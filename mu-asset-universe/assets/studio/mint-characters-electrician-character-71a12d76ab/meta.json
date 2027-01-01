@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-electrician-character",
+  "safeId": "mint-characters-electrician-character-71a12d76ab",
+  "name": "Electrician Character",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/9be3c8b702ce401b80a2b68414eb4e96c2285c595dae87447b4f95ec41ce33c6",
+  "bytes": 1473024,
+  "sha256": "0d86b262f2ba7ef2d48baad89d4ddfcbbbf0bf45e0ea7bcca8439d79c28ca469",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-electrician-character-71a12d76ab/model.glb",
+  "note": "角色 · 18,982 三角 · 0.77×1.91×0.39 m",
+  "downloadedAt": "2027-01-01T10:51:05.589652+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/9be3c8b702ce401b80a2b68414eb4e96c2285c595dae87447b4f95ec41ce33c6"
+}

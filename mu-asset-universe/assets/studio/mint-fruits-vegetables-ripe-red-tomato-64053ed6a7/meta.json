@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-ripe-red-tomato",
+  "safeId": "mint-fruits-vegetables-ripe-red-tomato-64053ed6a7",
+  "name": "Ripe Red Tomato",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/67598ee108f43bd5884349a38de970159edca15f620cf918a22b93263e0b9d23",
+  "bytes": 1151456,
+  "sha256": "63c49e1a32831db5d17ff6e818d2beedab40d17f048a4b514665e824d285ff97",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-ripe-red-tomato-64053ed6a7/model.glb",
+  "note": "蔬果 · 19,368 三角 · 1.90×1.75×1.90 m",
+  "downloadedAt": "2027-01-01T08:23:17.099863+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/67598ee108f43bd5884349a38de970159edca15f620cf918a22b93263e0b9d23"
+}

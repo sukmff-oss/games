@@ -1,0 +1,21 @@
+{
+  "id": "rig-183195803362",
+  "safeId": "rig-183195803362-80183001d6",
+  "name": "機器人 #362",
+  "cat": "BOSS",
+  "sub": "boss_beast",
+  "source": "godotengine/godot-demo-projects",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/godotengine/godot-demo-projects/master/viewport/3d_in_2d/robot.glb",
+  "bytes": 392244,
+  "sha256": "2c7e11f0d7e84bac8a45d724eab05d664a0a4ba41360ff2641e73635e2b5acf6",
+  "bones": 27,
+  "skins": 1,
+  "animations": 8,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-183195803362-80183001d6/model.glb",
+  "note": "GitHub 開源模型庫 · 🦴 骨骼綁定（27 根骨骼） · 🎬 8 組動畫",
+  "downloadedAt": "2026-12-31T19:02:08.471164+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/godotengine/godot-demo-projects/master/viewport/3d_in_2d/robot.glb"
+}

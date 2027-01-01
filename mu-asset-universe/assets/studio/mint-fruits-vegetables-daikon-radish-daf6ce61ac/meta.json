@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-daikon-radish",
+  "safeId": "mint-fruits-vegetables-daikon-radish-daf6ce61ac",
+  "name": "Daikon Radish",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/173050266248396e8beb81fa17b8a9e49642a46be8e449fbe2caf3a3f78533b8",
+  "bytes": 1460612,
+  "sha256": "6afd9e5999cd55e05f71bd4daaaa3ccdfee4331bdd9e01fa698bde446dd87f4f",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-daikon-radish-daf6ce61ac/model.glb",
+  "note": "蔬果 · 18,860 三角 · 0.40×1.89×0.40 m",
+  "downloadedAt": "2027-01-01T08:22:07.229799+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/173050266248396e8beb81fa17b8a9e49642a46be8e449fbe2caf3a3f78533b8"
+}

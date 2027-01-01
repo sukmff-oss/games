@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-pilot-character",
+  "safeId": "mint-characters-cartoon-pilot-character-efd63ff3f3",
+  "name": "Cartoon Pilot Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/b380ef4ccd46f0fc9490c7529018d2b39920d33662e1f77499b39bd12d5a2435",
+  "bytes": 1406612,
+  "sha256": "b3ce0444ac6208546fbfab2573fe5be4392205cfed87d9960550b5d69e5cbfb0",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-pilot-character-efd63ff3f3/model.glb",
+  "note": "角色 · 19,344 三角 · 1.18×1.90×0.78 m",
+  "downloadedAt": "2027-01-01T10:27:42.697292+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/b380ef4ccd46f0fc9490c7529018d2b39920d33662e1f77499b39bd12d5a2435"
+}

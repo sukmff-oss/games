@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-dad-character",
+  "safeId": "mint-characters-cartoon-dad-character-c21c82a12e",
+  "name": "Cartoon Dad Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/cb5a1289ad128e08e535ad9259c5b9a605668faea5fe4178bf137d8c21e756ab",
+  "bytes": 1372484,
+  "sha256": "18c969b493186f2e847c36f4d264f31b5757b7b140520ed11a0ca9a79a348ef7",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-dad-character-c21c82a12e/model.glb",
+  "note": "角色 · 19,144 三角 · 0.92×1.90×0.85 m",
+  "downloadedAt": "2027-01-01T10:21:36.419594+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/cb5a1289ad128e08e535ad9259c5b9a605668faea5fe4178bf137d8c21e756ab"
+}

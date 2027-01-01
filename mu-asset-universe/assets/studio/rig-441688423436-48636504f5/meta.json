@@ -1,0 +1,21 @@
+{
+  "id": "rig-441688423436",
+  "safeId": "rig-441688423436-48636504f5",
+  "name": "Character",
+  "cat": "BOSS",
+  "sub": "boss_beast",
+  "source": "Quaternius",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/cyberpunk_pack/Character.glb",
+  "bytes": 870232,
+  "sha256": "006e28f474c8fc20f010ed19c761856a07fbeb967c87e3f5b14474ef745ae844",
+  "bones": 25,
+  "skins": 4,
+  "animations": 22,
+  "meshes": 4,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-441688423436-48636504f5/model.glb",
+  "note": "Quaternius 動畫包 · CC0 · 🦴 骨骼綁定（100 根骨骼） · 🎬 22 組動畫",
+  "downloadedAt": "2026-12-31T12:29:10.206959+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/cyberpunk_pack/Character.glb"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-food-red-apple",
+  "safeId": "mint-food-red-apple-a9f6bb7157",
+  "name": "Red Apple",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/e5731f4e0cae6210cc6c4d8d6141c6e3d0880dbb52b33daa52eeffe1b3073c53",
+  "bytes": 1226060,
+  "sha256": "3017b39664593a2ded10c436a177c0e750dc15ca102fbb77ac2465ada5a6b217",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-food-red-apple-a9f6bb7157/model.glb",
+  "note": "食物 · 19,520 三角 · 1.68×1.89×1.63 m",
+  "downloadedAt": "2026-12-31T12:49:16.878694+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/e5731f4e0cae6210cc6c4d8d6141c6e3d0880dbb52b33daa52eeffe1b3073c53"
+}

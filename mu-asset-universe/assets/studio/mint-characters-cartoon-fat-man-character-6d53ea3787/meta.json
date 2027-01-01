@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-fat-man-character",
+  "safeId": "mint-characters-cartoon-fat-man-character-6d53ea3787",
+  "name": "Cartoon Fat Man Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/17378f4ecd7ae88aa7b2a31c19261e9c43134e8a5cce169b9bdadce0260eb879",
+  "bytes": 1430072,
+  "sha256": "b906dab4d0ce075b2530daccabf7644dbde93a7debdc1ddbddd4ad2b0021fe5e",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-fat-man-character-6d53ea3787/model.glb",
+  "note": "角色 · 19,708 三角 · 1.32×1.90×1.11 m",
+  "downloadedAt": "2027-01-01T10:22:31.510874+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/17378f4ecd7ae88aa7b2a31c19261e9c43134e8a5cce169b9bdadce0260eb879"
+}

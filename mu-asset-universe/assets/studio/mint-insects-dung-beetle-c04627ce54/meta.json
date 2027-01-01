@@ -1,0 +1,21 @@
+{
+  "id": "mint-insects-dung-beetle",
+  "safeId": "mint-insects-dung-beetle-c04627ce54",
+  "name": "Dung Beetle",
+  "cat": "動物",
+  "sub": "animal_insect",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/89b105e2387ab56faf90d822b867f9b47dec87bb5bb9973639f6d6cba9179f71",
+  "bytes": 1422932,
+  "sha256": "8255cf8d211eaa73daf5723a7cb1685907063e14c1571a077a2afa0cd126ff17",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-insects-dung-beetle-c04627ce54/model.glb",
+  "note": "昆蟲 · 19,960 三角 · 1.72×0.84×1.90 m",
+  "downloadedAt": "2026-12-31T09:43:35.841109+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/89b105e2387ab56faf90d822b867f9b47dec87bb5bb9973639f6d6cba9179f71"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-mechanic-character",
+  "safeId": "mint-characters-cartoon-mechanic-character-cce60ef6a9",
+  "name": "Cartoon Mechanic Character",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/25b4abe672e58f6de1c12bc131e4d7da99406e4bbaf0f52aae742c7ba1322fb2",
+  "bytes": 1390760,
+  "sha256": "92fcf2a57d9f3dd31ad7c75b18f0e840647f1b0234c423f9f56804cbcaed0a7a",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-mechanic-character-cce60ef6a9/model.glb",
+  "note": "角色 · 18,390 三角 · 1.21×1.90×0.75 m",
+  "downloadedAt": "2027-01-01T10:26:49.703147+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/25b4abe672e58f6de1c12bc131e4d7da99406e4bbaf0f52aae742c7ba1322fb2"
+}

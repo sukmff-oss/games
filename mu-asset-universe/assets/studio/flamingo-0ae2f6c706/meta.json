@@ -1,0 +1,21 @@
+{
+  "id": "flamingo",
+  "safeId": "flamingo-0ae2f6c706",
+  "name": "Flamingo 火烈鳥",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "Three.js examples",
+  "license": "各模型原始授權（詳見來源）",
+  "sourceUrl": "https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/models/gltf/Flamingo.glb",
+  "bytes": 77428,
+  "sha256": "9eabeb58587e4e0d11d5e23b30a26b73e4b8e6e8c83f2c36b3c5c3fe04dcf19f",
+  "bones": 0,
+  "skins": 0,
+  "animations": 1,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/flamingo-0ae2f6c706/model.glb",
+  "note": "程序化生成的真實鳥類模型，含飛行循環動畫",
+  "downloadedAt": "2026-12-31T20:40:41.672296+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/models/gltf/Flamingo.glb"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-black-dragon",
+  "safeId": "mint-characters-black-dragon-b38fddee8c",
+  "name": "Black Dragon",
+  "cat": "怪物",
+  "sub": "mon_dragon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/5dae7637e179d0c865150008bbb59e64bdd92f03f2a0a114689c535790e79ea3",
+  "bytes": 1712580,
+  "sha256": "bb46b62d3276170ae7eba417c258dd8771ad28f07e9b2fce8a45f3298b232e46",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-black-dragon-b38fddee8c/model.glb",
+  "note": "角色 · 18,984 三角 · 1.90×1.40×1.68 m",
+  "downloadedAt": "2026-12-31T09:40:13.740337+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/5dae7637e179d0c865150008bbb59e64bdd92f03f2a0a114689c535790e79ea3"
+}

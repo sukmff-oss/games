@@ -1,0 +1,21 @@
+{
+  "id": "mint-aircraft-attack-helicopter",
+  "safeId": "mint-aircraft-attack-helicopter-38bc0cbd6a",
+  "name": "Attack Helicopter",
+  "cat": "載具",
+  "sub": "vehicle_air",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/d540d36d969713cfbfc93b22de1e4875ae8a220c0b328d7a08e710c9144a09d8",
+  "bytes": 2044588,
+  "sha256": "a5873530d2aef0fc725c82d85e9bcbcf6a93df6cfe38b6e71a68dfddc143e6dd",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-aircraft-attack-helicopter-38bc0cbd6a/model.glb",
+  "note": "航空器 · 19,600 三角 · 1.87×1.13×1.90 m",
+  "downloadedAt": "2026-12-31T08:29:06.397049+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/d540d36d969713cfbfc93b22de1e4875ae8a220c0b328d7a08e710c9144a09d8"
+}

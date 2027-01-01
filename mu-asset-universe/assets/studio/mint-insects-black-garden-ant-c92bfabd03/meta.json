@@ -1,0 +1,21 @@
+{
+  "id": "mint-insects-black-garden-ant",
+  "safeId": "mint-insects-black-garden-ant-c92bfabd03",
+  "name": "Black Garden Ant",
+  "cat": "動物",
+  "sub": "animal_insect",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/6e4b9bfc2d79e580200f4560d7dcd8d34343803e426eba27e7705bef230ab0e8",
+  "bytes": 1533964,
+  "sha256": "22ade9d304ee2e4c9394c93ba9b8a9de3d8a00fc99fa11c742c1aae64efce4d7",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-insects-black-garden-ant-c92bfabd03/model.glb",
+  "note": "昆蟲 · 19,508 三角 · 1.36×0.76×1.90 m",
+  "downloadedAt": "2026-12-31T09:14:05.213164+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/6e4b9bfc2d79e580200f4560d7dcd8d34343803e426eba27e7705bef230ab0e8"
+}

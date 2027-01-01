@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-bartender-character",
+  "safeId": "mint-characters-bartender-character-6f43e15310",
+  "name": "Bartender Character",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/79afc5b26548127276d03bb407f651555a16b99c4bc46517e9d3f5bd9cf60c4f",
+  "bytes": 1259880,
+  "sha256": "c51af52ede3f92f7efdda770b989cf57cc73f63229835dd34cf8b9cdd8dbbf0c",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-bartender-character-6f43e15310/model.glb",
+  "note": "角色 · 19,258 三角 · 0.72×1.90×0.47 m",
+  "downloadedAt": "2027-01-01T10:06:07.847373+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/79afc5b26548127276d03bb407f651555a16b99c4bc46517e9d3f5bd9cf60c4f"
+}

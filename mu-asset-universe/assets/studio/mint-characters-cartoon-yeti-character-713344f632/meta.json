@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-yeti-character",
+  "safeId": "mint-characters-cartoon-yeti-character-713344f632",
+  "name": "Cartoon Yeti Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/88e34ea047d3550ec2cbbf001d915c4360beaae960f4a6e4d3f1bc9a49b8d381",
+  "bytes": 1357464,
+  "sha256": "0b691a6fc9648928dbd9214ac3cd0c51d2e8e8a02cf45be086ebbd6702093d54",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-yeti-character-713344f632/model.glb",
+  "note": "角色 · 19,148 三角 · 1.76×1.91×1.05 m",
+  "downloadedAt": "2027-01-01T10:33:08.791289+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/88e34ea047d3550ec2cbbf001d915c4360beaae960f4a6e4d3f1bc9a49b8d381"
+}

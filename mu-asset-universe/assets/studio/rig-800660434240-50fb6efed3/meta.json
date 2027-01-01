@@ -1,0 +1,21 @@
+{
+  "id": "rig-800660434240",
+  "safeId": "rig-800660434240-50fb6efed3",
+  "name": "Bouncer",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "Quaternius",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/platformer_game_pack/Bouncer.glb",
+  "bytes": 38064,
+  "sha256": "5ac89d36b8d748e6b2fe6974d4d8cc19b04682835b38c8b6dd90496e367184e5",
+  "bones": 2,
+  "skins": 1,
+  "animations": 4,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-800660434240-50fb6efed3/model.glb",
+  "note": "Quaternius 動畫包 · CC0 · 🦴 骨骼綁定（2 根骨骼） · 🎬 4 組動畫",
+  "downloadedAt": "2026-12-31T12:30:06.338362+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/platformer_game_pack/Bouncer.glb"
+}

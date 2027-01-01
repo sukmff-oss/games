@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-businesswoman-character",
+  "safeId": "mint-characters-businesswoman-character-db049afe90",
+  "name": "Businesswoman Character",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/d52d6615009fe29fe71967b71bbe933560bf6237cddb1cb72d70c677aff75ec0",
+  "bytes": 1361328,
+  "sha256": "e2800d137c3932709ae16f2a7ee9ba240e43ab22410327ce1153b6690ea5d2eb",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-businesswoman-character-db049afe90/model.glb",
+  "note": "角色 · 19,368 三角 · 0.61×1.90×0.39 m",
+  "downloadedAt": "2027-01-01T10:15:24.906866+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/d52d6615009fe29fe71967b71bbe933560bf6237cddb1cb72d70c677aff75ec0"
+}

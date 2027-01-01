@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-female-skateboarder",
+  "safeId": "mint-characters-female-skateboarder-48c9862cdd",
+  "name": "Female Skateboarder",
+  "cat": "環境",
+  "sub": "env_nature",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/cfdf1b98414862454f147fc50d81c0536dd2598780a9b7c4b90130121dcef904",
+  "bytes": 1468852,
+  "sha256": "0ebeb6558f5313c62de9ac200ae8e4a2fdd1f6b76913ea36c3d65699265edf6f",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-female-skateboarder-48c9862cdd/model.glb",
+  "note": "角色 · 18,666 三角 · 0.81×1.92×0.47 m",
+  "downloadedAt": "2026-12-31T19:25:21.370769+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/cfdf1b98414862454f147fc50d81c0536dd2598780a9b7c4b90130121dcef904"
+}

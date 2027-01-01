@@ -1,0 +1,21 @@
+{
+  "id": "mint-aircraft-airplane-passenger-seat-row",
+  "safeId": "mint-aircraft-airplane-passenger-seat-row-f34d321708",
+  "name": "Airplane Passenger Seat Row",
+  "cat": "載具",
+  "sub": "vehicle_air",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/6277568c6b78ff1e5f664776fbeb281e8c400505d01bbcf599a16c45e3417698",
+  "bytes": 2369492,
+  "sha256": "d7169df7e8514a9b4588e140264fa98597d66c470f0b04a86936541223e4a581",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-aircraft-airplane-passenger-seat-row-f34d321708/model.glb",
+  "note": "航空器 · 19,250 三角 · 1.89×1.30×0.78 m",
+  "downloadedAt": "2026-12-31T08:29:25.478812+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/6277568c6b78ff1e5f664776fbeb281e8c400505d01bbcf599a16c45e3417698"
+}

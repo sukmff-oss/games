@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-banana-bunch",
+  "safeId": "mint-fruits-vegetables-banana-bunch-6f61a5cc43",
+  "name": "Banana Bunch",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/d7653e9e835108ead1df3c94d3d64a1a95f253c23927bb002978e047741e4435",
+  "bytes": 1305704,
+  "sha256": "3a879a26ae6f2ee6e3c4142559f2dbfb2ae4be4d09c512dcfb9d3e72ac66234f",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-banana-bunch-6f61a5cc43/model.glb",
+  "note": "蔬果 · 19,214 三角 · 1.46×1.90×1.73 m",
+  "downloadedAt": "2026-12-31T12:49:48.039687+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/d7653e9e835108ead1df3c94d3d64a1a95f253c23927bb002978e047741e4435"
+}

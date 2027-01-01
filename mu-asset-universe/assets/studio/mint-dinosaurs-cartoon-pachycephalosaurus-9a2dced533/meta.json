@@ -1,0 +1,21 @@
+{
+  "id": "mint-dinosaurs-cartoon-pachycephalosaurus",
+  "safeId": "mint-dinosaurs-cartoon-pachycephalosaurus-9a2dced533",
+  "name": "Cartoon Pachycephalosaurus",
+  "cat": "動物",
+  "sub": "animal_wild",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/484991bd0945acc6784e3628edc439bd7c42da838ccc3ec6d82dfeb53c8ddf53",
+  "bytes": 1287668,
+  "sha256": "73f0ebe187d25b881af73185dbc0d3d9152d37e63a519f868dd65239adf84ea2",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-dinosaurs-cartoon-pachycephalosaurus-9a2dced533/model.glb",
+  "note": "恐龍 · 19,766 三角 · 1.15×1.77×1.90 m",
+  "downloadedAt": "2027-01-01T11:31:22.635895+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/484991bd0945acc6784e3628edc439bd7c42da838ccc3ec6d82dfeb53c8ddf53"
+}

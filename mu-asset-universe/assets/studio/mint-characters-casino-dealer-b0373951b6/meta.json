@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-casino-dealer",
+  "safeId": "mint-characters-casino-dealer-b0373951b6",
+  "name": "Casino Dealer",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/3c5fa0db3540b42e58ec6a1fd8cb8c7b389d567c9a966f3a16e5d89a2ba055bc",
+  "bytes": 1333100,
+  "sha256": "d13d77cc9bd77bfce993ac4d470b0f190eb1661697ced73080f197d4d1877b2d",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-casino-dealer-b0373951b6/model.glb",
+  "note": "角色 · 19,370 三角 · 0.65×1.91×0.46 m",
+  "downloadedAt": "2027-01-01T10:33:57.590523+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/3c5fa0db3540b42e58ec6a1fd8cb8c7b389d567c9a966f3a16e5d89a2ba055bc"
+}

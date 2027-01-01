@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-bear-mascot-character",
+  "safeId": "mint-characters-bear-mascot-character-9799345957",
+  "name": "Bear Mascot Character",
+  "cat": "人物",
+  "sub": "human_mascot",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/1bb82d4d38434222bc33d3e897bf1399464c1a34dbc097905f479d1738b1c332",
+  "bytes": 1184328,
+  "sha256": "429f9585faa6c1d1d09551012f489717dc60325d8da5d58423bfec8a3934f4a7",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-bear-mascot-character-9799345957/model.glb",
+  "note": "角色 · 19,476 三角 · 1.39×1.90×1.11 m",
+  "downloadedAt": "2027-01-01T10:07:50.310954+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/1bb82d4d38434222bc33d3e897bf1399464c1a34dbc097905f479d1738b1c332"
+}

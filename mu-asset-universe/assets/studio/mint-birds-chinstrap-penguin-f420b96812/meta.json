@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-chinstrap-penguin",
+  "safeId": "mint-birds-chinstrap-penguin-f420b96812",
+  "name": "Chinstrap Penguin",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/e26721b2e3d196b3b103f79482457633d89ebee0c537c0e5d0b664c6caa54203",
+  "bytes": 1353432,
+  "sha256": "8e1f7288b72a6714df2f8e7ca2e61ab4fd65565ec934679d0d38727b9c435f6a",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-chinstrap-penguin-f420b96812/model.glb",
+  "note": "鳥類 · 19,626 三角 · 1.12×1.91×1.31 m",
+  "downloadedAt": "2027-01-01T11:21:59.930849+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/e26721b2e3d196b3b103f79482457633d89ebee0c537c0e5d0b664c6caa54203"
+}

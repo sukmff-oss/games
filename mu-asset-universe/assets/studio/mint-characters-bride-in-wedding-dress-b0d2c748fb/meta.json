@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-bride-in-wedding-dress",
+  "safeId": "mint-characters-bride-in-wedding-dress-b0d2c748fb",
+  "name": "Bride in Wedding Dress",
+  "cat": "裝備",
+  "sub": "equip_cloth",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/850b682e6ea633ae55151a26f77ea1fee0ec09fc77e153da38390232235f243f",
+  "bytes": 1635356,
+  "sha256": "38a5cdf10e8bd8228dc1cf0af4bcfad6c2cf198cdb4ed071f1e4d96e18cfeaf3",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-bride-in-wedding-dress-b0d2c748fb/model.glb",
+  "note": "角色 · 19,124 三角 · 1.06×1.89×0.70 m",
+  "downloadedAt": "2027-01-01T10:13:57.516714+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/850b682e6ea633ae55151a26f77ea1fee0ec09fc77e153da38390232235f243f"
+}

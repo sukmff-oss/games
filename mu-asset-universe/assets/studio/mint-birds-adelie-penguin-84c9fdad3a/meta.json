@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-adelie-penguin",
+  "safeId": "mint-birds-adelie-penguin-84c9fdad3a",
+  "name": "Adelie Penguin",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/c83f616459424d5f2c267b1aef2abc23d0b0c7dd0553c0af0a14d66f416c0dea",
+  "bytes": 1332860,
+  "sha256": "a892035730b653b40f2dada5d8cdb2e8ded1bcd9d1f25b7361f7ab583547cc95",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-adelie-penguin-84c9fdad3a/model.glb",
+  "note": "鳥類 · 19,466 三角 · 1.90×1.87×1.27 m",
+  "downloadedAt": "2026-12-31T19:30:51.593927+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/c83f616459424d5f2c267b1aef2abc23d0b0c7dd0553c0af0a14d66f416c0dea"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-budgie-parakeet",
+  "safeId": "mint-birds-budgie-parakeet-258a713b31",
+  "name": "Budgie Parakeet",
+  "cat": "動物",
+  "sub": "animal_pet",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/1795ad9a5a12ffa83e38b298bb8c3ff2fe56f2fe0f7444c0fe1c60866fedbf1d",
+  "bytes": 1644316,
+  "sha256": "682d7fd5c3250817283e54bce67918a73a8566b464827af112b44ded4cfb389c",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-budgie-parakeet-258a713b31/model.glb",
+  "note": "鳥類 · 19,358 三角 · 0.90×1.89×1.69 m",
+  "downloadedAt": "2026-12-31T19:31:30.046493+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/1795ad9a5a12ffa83e38b298bb8c3ff2fe56f2fe0f7444c0fe1c60866fedbf1d"
+}

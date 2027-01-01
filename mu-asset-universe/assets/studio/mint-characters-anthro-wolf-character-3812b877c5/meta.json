@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-anthro-wolf-character",
+  "safeId": "mint-characters-anthro-wolf-character-3812b877c5",
+  "name": "Anthro Wolf Character",
+  "cat": "人物",
+  "sub": "human_animal",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/6c203de42d1fa6609d9bb40b5c988a9abafb08054de50f197e533b44002f53fa",
+  "bytes": 1508144,
+  "sha256": "c282f110ff03ed6e2a0b16abf500b6779bcdd85f596a0459e239840e9bb85d26",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-anthro-wolf-character-3812b877c5/model.glb",
+  "note": "角色 · 19,196 三角 · 1.02×1.91×0.92 m",
+  "downloadedAt": "2027-01-01T09:58:16.788557+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/6c203de42d1fa6609d9bb40b5c988a9abafb08054de50f197e533b44002f53fa"
+}

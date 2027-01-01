@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-ripe-peach",
+  "safeId": "mint-fruits-vegetables-ripe-peach-b2dfa1a137",
+  "name": "Ripe Peach",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/cb33eab040f17edc9590afafa50d8ee12465f49907c77efaea0b2f6d08e9f369",
+  "bytes": 1133260,
+  "sha256": "b0bf0faa2c7ffe1810038d254901bf88959e4529fd7519c5b6bc81edb038f607",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-ripe-peach-b2dfa1a137/model.glb",
+  "note": "蔬果 · 19,784 三角 · 1.72×1.91×1.71 m",
+  "downloadedAt": "2027-01-01T08:23:16.011815+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/cb33eab040f17edc9590afafa50d8ee12465f49907c77efaea0b2f6d08e9f369"
+}

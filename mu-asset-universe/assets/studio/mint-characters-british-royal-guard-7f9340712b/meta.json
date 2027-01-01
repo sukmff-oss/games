@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-british-royal-guard",
+  "safeId": "mint-characters-british-royal-guard-7f9340712b",
+  "name": "British Royal Guard",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/701c9e69685bffaa00488f03ad88d225b725c2da7c9e8755115ca763286e4a46",
+  "bytes": 1469232,
+  "sha256": "c0a1b3199152961a4cd3b2b98d57c4efa61a993df03d4e14e9bb3cc30b523cc0",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-british-royal-guard-7f9340712b/model.glb",
+  "note": "角色 · 19,374 三角 · 0.58×1.91×0.41 m",
+  "downloadedAt": "2027-01-01T10:14:22.078130+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/701c9e69685bffaa00488f03ad88d225b725c2da7c9e8755115ca763286e4a46"
+}

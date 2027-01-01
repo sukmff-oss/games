@@ -1,0 +1,21 @@
+{
+  "id": "mint-insects-green-grasshopper",
+  "safeId": "mint-insects-green-grasshopper-8806fbb58d",
+  "name": "Green Grasshopper",
+  "cat": "環境",
+  "sub": "env_nature",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/2ae4e3e1a435330b45234db119ad8c9929141c82764224aef7aa1cbaf186acef",
+  "bytes": 2372004,
+  "sha256": "d4b04a5bd1c1176cd436398003a3439d68713ca54107e379b062632caaec6498",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-insects-green-grasshopper-8806fbb58d/model.glb",
+  "note": "昆蟲 · 18,736 三角 · 1.62×1.24×1.90 m",
+  "downloadedAt": "2026-12-31T19:29:36.755168+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/2ae4e3e1a435330b45234db119ad8c9929141c82764224aef7aa1cbaf186acef"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-female-paramedic",
+  "safeId": "mint-characters-female-paramedic-2e88924fe8",
+  "name": "Female Paramedic",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/42aa713cd2e5e8b6b503b7b965f0f820da4137b730d11ccf7d0f24bc66c1d5c8",
+  "bytes": 1347916,
+  "sha256": "31c319eef68b9cf61c7be31d86461b1f534131ef704d7dc768f7e42fc7d4c561",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-female-paramedic-2e88924fe8/model.glb",
+  "note": "角色 · 19,828 三角 · 0.82×1.90×0.44 m",
+  "downloadedAt": "2027-01-01T10:59:13.089402+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/42aa713cd2e5e8b6b503b7b965f0f820da4137b730d11ccf7d0f24bc66c1d5c8"
+}

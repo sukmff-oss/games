@@ -1,0 +1,21 @@
+{
+  "id": "mint-insects-brown-cockroach",
+  "safeId": "mint-insects-brown-cockroach-6c69526416",
+  "name": "Brown Cockroach",
+  "cat": "怪物",
+  "sub": "mon_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/fe0e42c96415e0490d438f11e653ef341298e7816eb6a5a380658b6a5293390d",
+  "bytes": 1643912,
+  "sha256": "97384b6954ddde090a94d363fd17f6c2c7d2b9e326ae5bcad2d4145ef4071f63",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-insects-brown-cockroach-6c69526416/model.glb",
+  "note": "昆蟲 · 19,426 三角 · 1.32×1.89×1.15 m",
+  "downloadedAt": "2026-12-31T12:43:30.836984+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/fe0e42c96415e0490d438f11e653ef341298e7816eb6a5a380658b6a5293390d"
+}

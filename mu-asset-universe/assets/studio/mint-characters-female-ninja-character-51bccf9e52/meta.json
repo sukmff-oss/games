@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-female-ninja-character",
+  "safeId": "mint-characters-female-ninja-character-51bccf9e52",
+  "name": "Female Ninja Character",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/cd10dc66704afa1d38c11bec019aa084729029d6e494fb2b9afd17a5b7dcc318",
+  "bytes": 1227680,
+  "sha256": "e20b8c8a110fa8f367685e9d08d85466da87f53b5edc7d19daad1787e4646ac0",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-female-ninja-character-51bccf9e52/model.glb",
+  "note": "角色 · 19,130 三角 · 0.84×1.91×0.43 m",
+  "downloadedAt": "2027-01-01T10:58:59.331120+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/cd10dc66704afa1d38c11bec019aa084729029d6e494fb2b9afd17a5b7dcc318"
+}

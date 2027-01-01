@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-anime-man-character",
+  "safeId": "mint-characters-anime-man-character-3ebf44b30c",
+  "name": "Anime Man Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/d91c55a3795b07d37871c08bd5799e5041ab38eea356367545c1194bf545a603",
+  "bytes": 1247620,
+  "sha256": "620d5bd0874c15eb77c0c2b5cc1058265f94673faaf0c4c9710e95605718d93f",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-anime-man-character-3ebf44b30c/model.glb",
+  "note": "角色 · 19,466 三角 · 0.72×1.90×0.37 m",
+  "downloadedAt": "2027-01-01T09:50:55.810919+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/d91c55a3795b07d37871c08bd5799e5041ab38eea356367545c1194bf545a603"
+}

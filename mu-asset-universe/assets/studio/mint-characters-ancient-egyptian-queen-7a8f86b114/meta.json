@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-ancient-egyptian-queen",
+  "safeId": "mint-characters-ancient-egyptian-queen-7a8f86b114",
+  "name": "Ancient Egyptian Queen",
+  "cat": "BOSS",
+  "sub": "boss_human",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/ff08ddb3eed0e8b8476edbbef992fb845712d9113ddf930ff7f6964d6d88dd5a",
+  "bytes": 1995700,
+  "sha256": "58d0577821869d248f853f7131511ad9f508a3e9341791267f9b34c32587ce0c",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-ancient-egyptian-queen-7a8f86b114/model.glb",
+  "note": "角色 · 19,090 三角 · 0.79×1.90×0.32 m",
+  "downloadedAt": "2026-12-31T09:14:15.219771+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/ff08ddb3eed0e8b8476edbbef992fb845712d9113ddf930ff7f6964d6d88dd5a"
+}

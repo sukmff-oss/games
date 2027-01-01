@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-cartoon-apple",
+  "safeId": "mint-fruits-vegetables-cartoon-apple-7a875622c9",
+  "name": "Cartoon Apple",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/aa2ae7c93f3d80f1a0ac2114dd511998573668f435959f9dc7e4a0c43bcc904e",
+  "bytes": 1058124,
+  "sha256": "c3f173eb78049e01cbcd860f2f1ade0a7bfb157ec8a09d36133bb80d7cf2e8d1",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-cartoon-apple-7a875622c9/model.glb",
+  "note": "蔬果 · 19,040 三角 · 1.57×1.90×1.56 m",
+  "downloadedAt": "2026-12-31T12:49:42.553583+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/aa2ae7c93f3d80f1a0ac2114dd511998573668f435959f9dc7e4a0c43bcc904e"
+}

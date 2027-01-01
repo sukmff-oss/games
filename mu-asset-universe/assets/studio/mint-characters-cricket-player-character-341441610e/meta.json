@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cricket-player-character",
+  "safeId": "mint-characters-cricket-player-character-341441610e",
+  "name": "Cricket Player Character",
+  "cat": "動物",
+  "sub": "animal_insect",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/f8f6283957d5f734fdc84ab9ebd9c46961d15e2f64e1cfba06ff6e372af5b0e3",
+  "bytes": 1562596,
+  "sha256": "765a283927ced3edc0e025d4f113c472f43378a0f6d5f43c5df98fabb9d78459",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cricket-player-character-341441610e/model.glb",
+  "note": "角色 · 18,784 三角 · 0.95×1.91×0.38 m",
+  "downloadedAt": "2026-12-31T03:08:03.920399+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/f8f6283957d5f734fdc84ab9ebd9c46961d15e2f64e1cfba06ff6e372af5b0e3"
+}

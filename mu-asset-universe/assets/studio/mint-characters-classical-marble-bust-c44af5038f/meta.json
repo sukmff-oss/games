@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-classical-marble-bust",
+  "safeId": "mint-characters-classical-marble-bust-c44af5038f",
+  "name": "Classical Marble Bust",
+  "cat": "人物",
+  "sub": "human_head",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/4cd2e53549286fb502c72d0f327215a2abbc44b82d0bdcc2a65cb2b6e12c47df",
+  "bytes": 1439472,
+  "sha256": "4b183e6cbdb2a2b5edf2b224a9b5d8039a7b20cfa979c2865c4453c62a359574",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-classical-marble-bust-c44af5038f/model.glb",
+  "note": "角色 · 19,128 三角 · 1.33×1.90×0.84 m",
+  "downloadedAt": "2027-01-01T10:41:17.317293+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/4cd2e53549286fb502c72d0f327215a2abbc44b82d0bdcc2a65cb2b6e12c47df"
+}

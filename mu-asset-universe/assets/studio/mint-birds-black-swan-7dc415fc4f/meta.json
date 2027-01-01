@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-black-swan",
+  "safeId": "mint-birds-black-swan-7dc415fc4f",
+  "name": "Black Swan",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/a6b0f0847511ee49feaede5682154360888e081a76f2bd0ad28ddcc2ed01ea9e",
+  "bytes": 1433044,
+  "sha256": "aab4ea5f7e742fd015dcee6d25cd7a48b4d337572ed93a95e3295d90c865263c",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-black-swan-7dc415fc4f/model.glb",
+  "note": "鳥類 · 19,834 三角 · 0.82×1.74×1.90 m",
+  "downloadedAt": "2026-12-31T19:31:24.272247+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/a6b0f0847511ee49feaede5682154360888e081a76f2bd0ad28ddcc2ed01ea9e"
+}

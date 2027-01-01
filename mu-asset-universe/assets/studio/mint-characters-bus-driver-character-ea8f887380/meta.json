@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-bus-driver-character",
+  "safeId": "mint-characters-bus-driver-character-ea8f887380",
+  "name": "Bus Driver Character",
+  "cat": "載具",
+  "sub": "vehicle_car",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/85e56a61892f83236879d6a7f4ae7987fc717bde3c36ede7c6796bb03d358536",
+  "bytes": 1282356,
+  "sha256": "2870dda802dab99c489bb89dfb2072aa43ae14512822d39ee1353f0e875d48d8",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-bus-driver-character-ea8f887380/model.glb",
+  "note": "角色 · 19,794 三角 · 0.69×1.90×0.40 m",
+  "downloadedAt": "2026-12-31T08:32:48.724767+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/85e56a61892f83236879d6a7f4ae7987fc717bde3c36ede7c6796bb03d358536"
+}

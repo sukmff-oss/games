@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-anime-boy-with-black-hair",
+  "safeId": "mint-characters-anime-boy-with-black-hair-377cbe6ae0",
+  "name": "Anime Boy with Black Hair",
+  "cat": "人物",
+  "sub": "human_body",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/a8d976de1fb7252a14389ae112dbe56a9cc02539443a5362dfa78d1f70292837",
+  "bytes": 1350216,
+  "sha256": "ec2d41ac02c78ecbe6317c9bae9fd1ceb7ef0cc7547548baa5a482984a0674ea",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-anime-boy-with-black-hair-377cbe6ae0/model.glb",
+  "note": "角色 · 19,932 三角 · 0.66×1.91×0.38 m",
+  "downloadedAt": "2026-12-31T12:24:21.674781+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/a8d976de1fb7252a14389ae112dbe56a9cc02539443a5362dfa78d1f70292837"
+}

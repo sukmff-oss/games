@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-electric-scooter-rider",
+  "safeId": "mint-characters-electric-scooter-rider-148d673ec1",
+  "name": "Electric Scooter Rider",
+  "cat": "載具",
+  "sub": "vehicle_car",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/e903f2254ba4883fb9c6135d2782da37f5fddcf9ef5c3fe7b85263e42a56882a",
+  "bytes": 1556344,
+  "sha256": "225cf68abd9d1d0c9eb3a7b6acbcf9f282a331e6291710ba972009ee56464aef",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-electric-scooter-rider-148d673ec1/model.glb",
+  "note": "角色 · 19,470 三角 · 0.62×1.90×0.80 m",
+  "downloadedAt": "2026-12-31T08:31:53.479504+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/e903f2254ba4883fb9c6135d2782da37f5fddcf9ef5c3fe7b85263e42a56882a"
+}

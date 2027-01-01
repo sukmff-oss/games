@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-emperor-penguin",
+  "safeId": "mint-birds-emperor-penguin-ca43035616",
+  "name": "Emperor Penguin",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/bf1c563d2316b1c70b88a45502ed9c9d2f60680bc3877b937036757c7b73f672",
+  "bytes": 1197516,
+  "sha256": "3f572a148e4449e031c1c4b4ba5b79bd4bd8d6b7986a34da991dce0f568aef49",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-emperor-penguin-ca43035616/model.glb",
+  "note": "鳥類 · 18,888 三角 · 1.24×1.92×1.24 m",
+  "downloadedAt": "2027-01-01T11:23:05.730041+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/bf1c563d2316b1c70b88a45502ed9c9d2f60680bc3877b937036757c7b73f672"
+}

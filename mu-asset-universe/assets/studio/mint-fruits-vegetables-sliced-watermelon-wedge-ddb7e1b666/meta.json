@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-sliced-watermelon-wedge",
+  "safeId": "mint-fruits-vegetables-sliced-watermelon-wedge-ddb7e1b666",
+  "name": "Sliced Watermelon Wedge",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/cd6df835cf4e3f2ea78cbd2653026d7c77fba2b9dac40c174935552c1224137b",
+  "bytes": 1296492,
+  "sha256": "bdf8db845b4f180861fa09f8921860579453f9a3f0980bf768f8ab944307f902",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-sliced-watermelon-wedge-ddb7e1b666/model.glb",
+  "note": "蔬果 · 19,680 三角 · 1.69×1.89×1.41 m",
+  "downloadedAt": "2027-01-01T08:24:20.498937+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/cd6df835cf4e3f2ea78cbd2653026d7c77fba2b9dac40c174935552c1224137b"
+}

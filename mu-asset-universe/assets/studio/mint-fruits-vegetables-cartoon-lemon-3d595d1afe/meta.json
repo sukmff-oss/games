@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-cartoon-lemon",
+  "safeId": "mint-fruits-vegetables-cartoon-lemon-3d595d1afe",
+  "name": "Cartoon Lemon",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/3687a3e8b0e7c288ccfd2940fc648a24615414f297eba9538581391982acf406",
+  "bytes": 1074176,
+  "sha256": "4124d74ff407211195f7b872afb971fee86bfd575d76e016a8bab7a676acf1e9",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-cartoon-lemon-3d595d1afe/model.glb",
+  "note": "蔬果 · 18,618 三角 · 1.90×1.63×1.34 m",
+  "downloadedAt": "2026-12-31T12:49:38.640553+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/3687a3e8b0e7c288ccfd2940fc648a24615414f297eba9538581391982acf406"
+}

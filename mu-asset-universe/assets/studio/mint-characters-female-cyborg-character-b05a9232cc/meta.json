@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-female-cyborg-character",
+  "safeId": "mint-characters-female-cyborg-character-b05a9232cc",
+  "name": "Female Cyborg Character",
+  "cat": "人物",
+  "sub": "human_robot",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/0db13174300fbc737fcb17550f8793b2e7e0930a6a4937386f190600b234e30d",
+  "bytes": 1884856,
+  "sha256": "00a36460044ba324e01a65de99f9c06ff2dc56e128da49ec97a31adb1ce6f552",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-female-cyborg-character-b05a9232cc/model.glb",
+  "note": "角色 · 19,302 三角 · 1.00×1.91×0.33 m",
+  "downloadedAt": "2026-12-31T18:47:39.064939+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/0db13174300fbc737fcb17550f8793b2e7e0930a6a4937386f190600b234e30d"
+}

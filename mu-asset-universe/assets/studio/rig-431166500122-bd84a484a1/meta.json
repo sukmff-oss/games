@@ -1,0 +1,21 @@
+{
+  "id": "rig-431166500122",
+  "safeId": "rig-431166500122-bd84a484a1",
+  "name": "Chest",
+  "cat": "道具",
+  "sub": "prop_container",
+  "source": "Quaternius",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/platformer_game_pack/Chest.glb",
+  "bytes": 398908,
+  "sha256": "bfb28f12b4e8bfddf998294d50609d4e2b773b7ababf3adbb682893f21039517",
+  "bones": 3,
+  "skins": 2,
+  "animations": 4,
+  "meshes": 2,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-431166500122-bd84a484a1/model.glb",
+  "note": "Quaternius 動畫包 · CC0 · 🦴 骨骼綁定（6 根骨骼） · 🎬 4 組動畫",
+  "downloadedAt": "2026-12-31T18:57:54.355982+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/platformer_game_pack/Chest.glb"
+}

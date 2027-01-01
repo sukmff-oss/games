@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-businessman-character",
+  "safeId": "mint-characters-cartoon-businessman-character-dd2836f1e8",
+  "name": "Cartoon Businessman Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/6e22c56dfe3f4fd6942b3b9298aa4947c86910f1b1268b4dbe5dd790fb37473d",
+  "bytes": 1262276,
+  "sha256": "944ab0f66865b91d1079cef412e00f275dce7dc759ff6ab6d724932536c14730",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-businessman-character-dd2836f1e8/model.glb",
+  "note": "角色 · 19,372 三角 · 0.79×1.91×0.71 m",
+  "downloadedAt": "2027-01-01T10:19:34.433450+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/6e22c56dfe3f4fd6942b3b9298aa4947c86910f1b1268b4dbe5dd790fb37473d"
+}

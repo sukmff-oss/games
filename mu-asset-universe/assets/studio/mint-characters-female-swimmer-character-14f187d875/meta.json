@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-female-swimmer-character",
+  "safeId": "mint-characters-female-swimmer-character-14f187d875",
+  "name": "Female Swimmer Character",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/87cee41f3b1fcc4a7519f50c9f94cb8e2c8b0911b87fca2f4e82a6699a1b5007",
+  "bytes": 1205980,
+  "sha256": "d0acb8527d0975c537e82d71454850b981d1d752ca63c437fc29f8a59d9a4f47",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-female-swimmer-character-14f187d875/model.glb",
+  "note": "角色 · 19,136 三角 · 0.81×1.90×0.33 m",
+  "downloadedAt": "2027-01-01T11:02:35.806545+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/87cee41f3b1fcc4a7519f50c9f94cb8e2c8b0911b87fca2f4e82a6699a1b5007"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-fencer-character",
+  "safeId": "mint-characters-fencer-character-6ff1d9c30d",
+  "name": "Fencer Character",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/a466f69e679e419a5787a2867b7bba6c0e63bbcd01f2192948d6ec2a57f00883",
+  "bytes": 1482368,
+  "sha256": "9bb32f79beceea6dc940fabf998fad9ca4c1a873f7a79eefb27fa9025d0a2c73",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-fencer-character-6ff1d9c30d/model.glb",
+  "note": "角色 · 19,082 三角 · 1.57×1.90×0.97 m",
+  "downloadedAt": "2027-01-01T11:03:45.190319+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/a466f69e679e419a5787a2867b7bba6c0e63bbcd01f2192948d6ec2a57f00883"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-orange-habanero-pepper",
+  "safeId": "mint-fruits-vegetables-orange-habanero-pepper-71603f3add",
+  "name": "Orange Habanero Pepper",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/088b0417d50d2e868a1cb55dce031204b9d91b59c6c349361c7da286f36120ab",
+  "bytes": 1163420,
+  "sha256": "97b24f00361321427b4e1def6d1dbedfa56a4ab4e02cee11a533dbf1fcf31850",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-orange-habanero-pepper-71603f3add/model.glb",
+  "note": "蔬果 · 19,960 三角 · 1.13×1.90×1.09 m",
+  "downloadedAt": "2027-01-01T08:22:46.628593+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/088b0417d50d2e868a1cb55dce031204b9d91b59c6c349361c7da286f36120ab"
+}

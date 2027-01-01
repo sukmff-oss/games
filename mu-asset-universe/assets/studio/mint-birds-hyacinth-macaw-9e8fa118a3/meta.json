@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-hyacinth-macaw",
+  "safeId": "mint-birds-hyacinth-macaw-9e8fa118a3",
+  "name": "Hyacinth Macaw",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/9eb342043fd591be0be1c95c6287b49bb6f2be5572f7d90d48f981fc58c2a8a1",
+  "bytes": 1542464,
+  "sha256": "a07b3df27b27476a1d92dee35e7c10e5879b3373fb07ca1df762517c6cdfe496",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-hyacinth-macaw-9e8fa118a3/model.glb",
+  "note": "鳥類 · 19,472 三角 · 0.76×1.89×1.76 m",
+  "downloadedAt": "2027-01-01T11:23:47.645346+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/9eb342043fd591be0be1c95c6287b49bb6f2be5572f7d90d48f981fc58c2a8a1"
+}

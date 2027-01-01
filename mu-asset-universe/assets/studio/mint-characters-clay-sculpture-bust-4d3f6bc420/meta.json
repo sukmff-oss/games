@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-clay-sculpture-bust",
+  "safeId": "mint-characters-clay-sculpture-bust-4d3f6bc420",
+  "name": "Clay Sculpture Bust",
+  "cat": "人物",
+  "sub": "human_head",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/1bcdc2c799414c147c99f4be3ee89a48549102e33f356db83d923ffee913d7ea",
+  "bytes": 1677156,
+  "sha256": "86ef37c180d807cd56711efa0a949609189d137c65676f5dc418e7893933fc23",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-clay-sculpture-bust-4d3f6bc420/model.glb",
+  "note": "角色 · 19,806 三角 · 0.87×1.90×0.90 m",
+  "downloadedAt": "2027-01-01T10:41:55.442480+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/1bcdc2c799414c147c99f4be3ee89a48549102e33f356db83d923ffee913d7ea"
+}

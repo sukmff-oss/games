@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-clarinet-player",
+  "safeId": "mint-characters-clarinet-player-37220421ee",
+  "name": "Clarinet Player",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/400faed7ea17d7056bd240a4d001f63afe9f039884e0bb22d605a557e9f0c5d1",
+  "bytes": 1195028,
+  "sha256": "62e475ddee1b1344e45cc8d43a65e8a04da897e20b795f38c5af60eb3b945301",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-clarinet-player-37220421ee/model.glb",
+  "note": "角色 · 18,852 三角 · 0.63×1.90×0.60 m",
+  "downloadedAt": "2027-01-01T10:41:11.540878+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/400faed7ea17d7056bd240a4d001f63afe9f039884e0bb22d605a557e9f0c5d1"
+}

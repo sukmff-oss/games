@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-female-chef-character",
+  "safeId": "mint-characters-female-chef-character-ba54b84e23",
+  "name": "Female Chef Character",
+  "cat": "道具",
+  "sub": "prop_food",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/f9eb84c08db9ba74f9f3ba9def98c1820a873c75dcc9be324d2a78636bbd4366",
+  "bytes": 2028312,
+  "sha256": "17d88a07e3b2a207c39b8a86fa7b44b6becea5038b8b97866a780cf2241b7c33",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-female-chef-character-ba54b84e23/model.glb",
+  "note": "角色 · 18,800 三角 · 0.76×1.90×0.45 m",
+  "downloadedAt": "2027-01-01T10:55:27.020482+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/f9eb84c08db9ba74f9f3ba9def98c1820a873c75dcc9be324d2a78636bbd4366"
+}

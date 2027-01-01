@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-anime-boy-figurine",
+  "safeId": "mint-characters-anime-boy-figurine-8e937e1e36",
+  "name": "Anime Boy Figurine",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/3311db4b82f5c4d5fe2362f700cee65f20478ce20359829bd4f23924ee956479",
+  "bytes": 1304316,
+  "sha256": "8a525d2ce7a66152819eea795e26aaf42a8a35ef8188b85c323e92adc890bf5e",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-anime-boy-figurine-8e937e1e36/model.glb",
+  "note": "角色 · 19,168 三角 · 1.05×1.89×1.05 m",
+  "downloadedAt": "2026-12-31T11:49:20.973348+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/3311db4b82f5c4d5fe2362f700cee65f20478ce20359829bd4f23924ee956479"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-chibi-soccer-player",
+  "safeId": "mint-characters-chibi-soccer-player-10072f40d8",
+  "name": "Chibi Soccer Player",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/c8c2bf6041d120272e782ed0e0cd971a50ae380331c23a87a0119dd76e0bbfe6",
+  "bytes": 1390340,
+  "sha256": "d52eb8e77d4196a20cbd7a9f6ee8695af144ade1409e8cda099c137fffced9f4",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-chibi-soccer-player-10072f40d8/model.glb",
+  "note": "角色 · 19,804 三角 · 1.29×1.91×1.20 m",
+  "downloadedAt": "2027-01-01T10:38:42.358100+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/c8c2bf6041d120272e782ed0e0cd971a50ae380331c23a87a0119dd76e0bbfe6"
+}

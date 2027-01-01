@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-anime-demon-girl",
+  "safeId": "mint-characters-anime-demon-girl-94ac29f902",
+  "name": "Anime Demon Girl",
+  "cat": "怪物",
+  "sub": "mon_demon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/0b7edc94f35f8186ff4205f2775d143cdcc8c82103b82ee908d1b79bc255b42e",
+  "bytes": 1416496,
+  "sha256": "3a1ee4bfb28efd98a14dd4983bf934279df3c553db8d842045fe0fd34e48cc05",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-anime-demon-girl-94ac29f902/model.glb",
+  "note": "角色 · 19,580 三角 · 0.67×1.90×0.46 m",
+  "downloadedAt": "2026-12-31T09:39:33.109040+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/0b7edc94f35f8186ff4205f2775d143cdcc8c82103b82ee908d1b79bc255b42e"
+}

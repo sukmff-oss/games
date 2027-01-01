@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-sulphur-crested-cockatoo",
+  "safeId": "mint-birds-sulphur-crested-cockatoo-a0be49d283",
+  "name": "Cockatoo",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/6d4cef58f965b4016a633ce686ebc5528077d4a215e02a64ba287f3d52287783",
+  "bytes": 1581920,
+  "sha256": "a4635537dca71071142842d71e5fe6d016c5ba73863076ff68031b4c07a8dfd0",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-sulphur-crested-cockatoo-a0be49d283/model.glb",
+  "note": "鳥類 · 19,260 三角 · 1.07×1.90×1.22 m",
+  "downloadedAt": "2027-01-01T11:22:20.802222+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/6d4cef58f965b4016a633ce686ebc5528077d4a215e02a64ba287f3d52287783"
+}

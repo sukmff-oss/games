@@ -1,0 +1,21 @@
+{
+  "id": "new-629a5562bcec",
+  "safeId": "new-629a5562bcec-2375c0544b",
+  "name": "toonshooter b yeti",
+  "cat": "怪物",
+  "sub": "mon_beast",
+  "source": "Touhid-HZ/shooter-asset-library",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/Touhid-HZ/shooter-asset-library/main/assets/enemies/q-toonshooter-b-yeti.glb",
+  "bytes": 646720,
+  "sha256": "aea65008b1ae902b1c04d3a56a2d828bbcec342dab3cec424d5327980474a012",
+  "bones": 43,
+  "skins": 1,
+  "animations": 7,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/new-629a5562bcec-2375c0544b/model.glb",
+  "note": "有骨骼綁定 · 7 組動畫 · 6,094 三角面",
+  "downloadedAt": "2026-12-31T11:43:00.931221+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/Touhid-HZ/shooter-asset-library/main/assets/enemies/q-toonshooter-b-yeti.glb"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "avocado",
+  "safeId": "avocado-f9c9baac90",
+  "name": "Avocado 酪梨",
+  "cat": "裝備",
+  "sub": "equip_cloth",
+  "source": "Khronos glTF Sample Assets",
+  "license": "各模型原始授權（詳見來源）",
+  "sourceUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/Avocado/glTF-Binary/Avocado.glb",
+  "bytes": 8110040,
+  "sha256": "ccc9c3ce56423720b09399c2351537207cd5a65f859f9e6e2f30922762f3abd4",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/avocado-f9c9baac90/model.glb",
+  "downloadedAt": "2026-12-31T00:15:49.753223+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/Avocado/glTF-Binary/Avocado.glb"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-magellanic-penguin",
+  "safeId": "mint-birds-magellanic-penguin-ee91cf66f0",
+  "name": "Magellanic Penguin",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/6042ea89bc92169a27e8827e06f6ed54a411a913deffafe2d015594fd130672f",
+  "bytes": 1441656,
+  "sha256": "63620f9f8d0ece2c64b5b31273ed298c483bb28a3201eb74a57ade3eac3e93b6",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-magellanic-penguin-ee91cf66f0/model.glb",
+  "note": "鳥類 · 19,582 三角 · 1.16×1.90×1.36 m",
+  "downloadedAt": "2027-01-01T11:24:45.622564+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/6042ea89bc92169a27e8827e06f6ed54a411a913deffafe2d015594fd130672f"
+}

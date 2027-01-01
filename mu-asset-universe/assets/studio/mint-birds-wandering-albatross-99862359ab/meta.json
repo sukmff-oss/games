@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-wandering-albatross",
+  "safeId": "mint-birds-wandering-albatross-99862359ab",
+  "name": "Wandering Albatross",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/1e0e8767a7bf11e57fab29e6064c95803624340284be9d27cf8fef235feb3770",
+  "bytes": 1609848,
+  "sha256": "62170ffe707f82a3afeb5c159b867e49433eb0812a9de0757b2b5e92638af30e",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-wandering-albatross-99862359ab/model.glb",
+  "note": "鳥類 · 18,642 三角 · 1.91×0.51×0.89 m",
+  "downloadedAt": "2027-01-01T11:26:28.206428+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/1e0e8767a7bf11e57fab29e6064c95803624340284be9d27cf8fef235feb3770"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-female-karate-fighter",
+  "safeId": "mint-characters-female-karate-fighter-735e37893f",
+  "name": "Female Karate Fighter",
+  "cat": "載具",
+  "sub": "vehicle_air",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/48c6828cea4939d657946bf6db073c06acab09bc64e1e78fac18b7fb92730a89",
+  "bytes": 1644664,
+  "sha256": "9e0bc747dfc71d5488b90f3570bc2c5a0682b9014187c1fed15ba15232703b10",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-female-karate-fighter-735e37893f/model.glb",
+  "note": "角色 · 19,260 三角 · 1.12×1.91×1.12 m",
+  "downloadedAt": "2026-12-31T08:31:24.690950+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/48c6828cea4939d657946bf6db073c06acab09bc64e1e78fac18b7fb92730a89"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-esports-gamer-character",
+  "safeId": "mint-characters-esports-gamer-character-94ec857413",
+  "name": "Esports Gamer Character",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/f85c0807913496fce8b37f4b8bd6da7b6ab4320f2a01a63cbbe29b7475842eca",
+  "bytes": 1263392,
+  "sha256": "cb7b92245f3691437639dee71b7cdeff30df7866bc28dd06cb82bc5a09cfc88a",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-esports-gamer-character-94ec857413/model.glb",
+  "note": "角色 · 19,530 三角 · 0.65×1.89×0.46 m",
+  "downloadedAt": "2027-01-01T10:51:41.951913+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/f85c0807913496fce8b37f4b8bd6da7b6ab4320f2a01a63cbbe29b7475842eca"
+}

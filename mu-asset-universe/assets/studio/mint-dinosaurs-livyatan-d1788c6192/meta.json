@@ -1,0 +1,21 @@
+{
+  "id": "mint-dinosaurs-livyatan",
+  "safeId": "mint-dinosaurs-livyatan-d1788c6192",
+  "name": "Livyatan",
+  "cat": "動物",
+  "sub": "animal_wild",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/08869465f4483fe32539f7ac644da08053e53bc715d26987d8194e6fe3be53e2",
+  "bytes": 1488608,
+  "sha256": "5ab328d0277eb0af527c129431bdba0e8749e38376d9e6572a51b97f0f926b9b",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-dinosaurs-livyatan-d1788c6192/model.glb",
+  "note": "恐龍 · 19,140 三角 · 0.96×0.63×1.90 m",
+  "downloadedAt": "2027-01-01T11:38:25.093046+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/08869465f4483fe32539f7ac644da08053e53bc715d26987d8194e6fe3be53e2"
+}

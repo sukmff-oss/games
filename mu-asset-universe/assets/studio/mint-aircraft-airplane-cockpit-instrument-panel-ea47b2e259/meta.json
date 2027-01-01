@@ -1,0 +1,21 @@
+{
+  "id": "mint-aircraft-airplane-cockpit-instrument-panel",
+  "safeId": "mint-aircraft-airplane-cockpit-instrument-panel-ea47b2e259",
+  "name": "Airplane Cockpit Instrument Panel",
+  "cat": "載具",
+  "sub": "vehicle_air",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/fef243ff8c6a6ea9d4664f84b8f5cdf6f5890de0badfde3a72678ba5e5950dde",
+  "bytes": 1626532,
+  "sha256": "0bea44b8cb52ac2f43a23b5f241d94eca19ed3ed104c4d00511292f1600745f9",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-aircraft-airplane-cockpit-instrument-panel-ea47b2e259/model.glb",
+  "note": "航空器 · 18,896 三角 · 1.87×1.84×1.90 m",
+  "downloadedAt": "2026-12-31T08:29:36.465334+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/fef243ff8c6a6ea9d4664f84b8f5cdf6f5890de0badfde3a72678ba5e5950dde"
+}

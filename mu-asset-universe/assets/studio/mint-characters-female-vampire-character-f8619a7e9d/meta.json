@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-female-vampire-character",
+  "safeId": "mint-characters-female-vampire-character-f8619a7e9d",
+  "name": "Female Vampire Character",
+  "cat": "怪物",
+  "sub": "mon_demon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/b0ea092ec0a026d1150bf808a88754156a9850be1865088cc3f1924e719dd096",
+  "bytes": 1280004,
+  "sha256": "7155d4ca0adee46eec990a4b070616ef52c68be2b35090dec3b0aa6284f41e31",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-female-vampire-character-f8619a7e9d/model.glb",
+  "note": "角色 · 19,968 三角 · 1.28×1.88×1.22 m",
+  "downloadedAt": "2026-12-31T08:28:35.141774+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/b0ea092ec0a026d1150bf808a88754156a9850be1865088cc3f1924e719dd096"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-osprey-bird",
+  "safeId": "mint-birds-osprey-bird-46e5708582",
+  "name": "Osprey Bird",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/24c8ffe4bd1d4c8a3ef8bcee8906a1fe279d9dbf323113eb16992e689819aefb",
+  "bytes": 1618252,
+  "sha256": "39518300717b0f66ec03559cd8fbad6f6d8340274ade30891d21802e6788dad4",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-osprey-bird-46e5708582/model.glb",
+  "note": "鳥類 · 19,072 三角 · 0.92×1.90×1.79 m",
+  "downloadedAt": "2027-01-01T11:24:53.626722+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/24c8ffe4bd1d4c8a3ef8bcee8906a1fe279d9dbf323113eb16992e689819aefb"
+}

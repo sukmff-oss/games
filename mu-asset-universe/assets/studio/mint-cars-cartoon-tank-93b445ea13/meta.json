@@ -1,0 +1,21 @@
+{
+  "id": "mint-cars-cartoon-tank",
+  "safeId": "mint-cars-cartoon-tank-93b445ea13",
+  "name": "Cartoon Tank",
+  "cat": "載具",
+  "sub": "vehicle_car",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/89e7cba3043ac09f5348c5ce5cd51ba354af73478a8631fd75eea4de915237c7",
+  "bytes": 1285020,
+  "sha256": "e16f8e10ca02ae7d57cda065709102b7d5ced255123e01d1015d32ba695b7931",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-cars-cartoon-tank-93b445ea13/model.glb",
+  "note": "汽車 · 19,254 三角 · 1.75×1.91×1.90 m",
+  "downloadedAt": "2026-12-31T09:35:34.840470+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/89e7cba3043ac09f5348c5ce5cd51ba354af73478a8631fd75eea4de915237c7"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-ghost",
+  "safeId": "mint-characters-cartoon-ghost-e177cdfaa5",
+  "name": "Cartoon Ghost",
+  "cat": "怪物",
+  "sub": "mon_demon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/8deef4ec731809e0961ee456b58d5b837071e46d4865ef710c523c12757fc7a7",
+  "bytes": 1238612,
+  "sha256": "9e9cbb35440026abc8db1c2e37eed634ca01e015a9989f6ab79231c8a7cb2936",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-ghost-e177cdfaa5/model.glb",
+  "note": "角色 · 19,984 三角 · 1.89×1.90×1.46 m",
+  "downloadedAt": "2026-12-31T08:26:30.872090+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/8deef4ec731809e0961ee456b58d5b837071e46d4865ef710c523c12757fc7a7"
+}

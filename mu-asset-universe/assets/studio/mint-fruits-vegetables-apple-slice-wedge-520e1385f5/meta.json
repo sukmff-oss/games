@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-apple-slice-wedge",
+  "safeId": "mint-fruits-vegetables-apple-slice-wedge-520e1385f5",
+  "name": "Apple Slice Wedge",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/78d548939bc297eaf264ee0a12ac625535afe6b59e54812866e5ddafd7e0ec84",
+  "bytes": 1173068,
+  "sha256": "d398a590238166e09af6770d1089ab614a5fc549a13c751938f9a27962896b76",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-apple-slice-wedge-520e1385f5/model.glb",
+  "note": "蔬果 · 19,298 三角 · 1.90×1.28×1.20 m",
+  "downloadedAt": "2026-12-31T12:49:49.714856+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/78d548939bc297eaf264ee0a12ac625535afe6b59e54812866e5ddafd7e0ec84"
+}

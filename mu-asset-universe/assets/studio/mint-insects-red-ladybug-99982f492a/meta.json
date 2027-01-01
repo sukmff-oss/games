@@ -1,0 +1,21 @@
+{
+  "id": "mint-insects-red-ladybug",
+  "safeId": "mint-insects-red-ladybug-99982f492a",
+  "name": "Red Ladybug",
+  "cat": "怪物",
+  "sub": "mon_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/a387d16fe3a1219ca3c0a1f0bb0de141f791e17532da92041ebe8574bc8b7be9",
+  "bytes": 1287032,
+  "sha256": "0740c0c4bfba2cf8693da3f9aeaf46391f8fe3b73f7d04190548dfa94a7faeaf",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-insects-red-ladybug-99982f492a/model.glb",
+  "note": "昆蟲 · 19,726 三角 · 1.71×1.10×1.90 m",
+  "downloadedAt": "2026-12-31T19:29:17.709291+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/a387d16fe3a1219ca3c0a1f0bb0de141f791e17532da92041ebe8574bc8b7be9"
+}

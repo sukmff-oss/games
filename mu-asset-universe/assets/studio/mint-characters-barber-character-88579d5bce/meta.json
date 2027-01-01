@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-barber-character",
+  "safeId": "mint-characters-barber-character-88579d5bce",
+  "name": "Barber Character",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/d63478c448c476c4e39a16fc5b542e2498669509029ed7050e6f83d8089c16ad",
+  "bytes": 1358404,
+  "sha256": "409a84dfdc83450b8aec8ff0de924a097b7cba6fa1402f035ebdebf6e3793c2e",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-barber-character-88579d5bce/model.glb",
+  "note": "角色 · 18,894 三角 · 0.91×1.91×0.49 m",
+  "downloadedAt": "2027-01-01T10:05:53.566391+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/d63478c448c476c4e39a16fc5b542e2498669509029ed7050e6f83d8089c16ad"
+}

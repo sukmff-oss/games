@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-female-soccer-player",
+  "safeId": "mint-characters-cartoon-female-soccer-player-001cb3638d",
+  "name": "Cartoon Female Soccer Player",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/3c0cb3a0b34856001597c73b06ff686300b9dea7e8f25e89cde26653e8b86812",
+  "bytes": 1396140,
+  "sha256": "6bde804fc8344f4d0be1a8c9e68f420fbf37ca65fc4631c8ac2918e096f1599e",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-female-soccer-player-001cb3638d/model.glb",
+  "note": "角色 · 19,818 三角 · 0.80×1.90×0.86 m",
+  "downloadedAt": "2027-01-01T10:23:08.421781+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/3c0cb3a0b34856001597c73b06ff686300b9dea7e8f25e89cde26653e8b86812"
+}

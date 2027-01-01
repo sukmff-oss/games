@@ -1,0 +1,21 @@
+{
+  "id": "mint-clothing-orange-ski-helmet",
+  "safeId": "mint-clothing-orange-ski-helmet-c7731e1506",
+  "name": "Orange Ski Helmet",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/b9ec253f96764bf176927a86b8fd1f95bceacbf2368a8fbaf998a56c6b266377",
+  "bytes": 1364864,
+  "sha256": "bff2e50d6eed69697b043892f8167185186e56fbcabe5270a3e8776db6434a92",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-clothing-orange-ski-helmet-c7731e1506/model.glb",
+  "note": "服飾 · 18,838 三角 · 1.34×1.90×1.72 m",
+  "downloadedAt": "2026-12-31T12:47:54.415529+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/b9ec253f96764bf176927a86b8fd1f95bceacbf2368a8fbaf998a56c6b266377"
+}

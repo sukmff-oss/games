@@ -1,0 +1,21 @@
+{
+  "id": "mint-dinosaurs-cartoon-plesiosaur",
+  "safeId": "mint-dinosaurs-cartoon-plesiosaur-816b806041",
+  "name": "Cartoon Plesiosaur",
+  "cat": "BOSS",
+  "sub": "boss_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/e56041b11594202cba4ce23b0dbeb7fe438137c9065874358c3f465056ee70bc",
+  "bytes": 1190016,
+  "sha256": "a23aaaad08f6e66bdfb23ef2d3e310fea824e585ddd4674b0bcb932fd1c859c8",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-dinosaurs-cartoon-plesiosaur-816b806041/model.glb",
+  "note": "恐龍 · 19,690 三角 · 1.89×1.78×1.75 m",
+  "downloadedAt": "2026-12-31T10:19:49.455555+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/e56041b11594202cba4ce23b0dbeb7fe438137c9065874358c3f465056ee70bc"
+}

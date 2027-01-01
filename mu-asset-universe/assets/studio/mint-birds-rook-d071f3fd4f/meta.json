@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-rook",
+  "safeId": "mint-birds-rook-d071f3fd4f",
+  "name": "Rook",
+  "cat": "動物",
+  "sub": "animal_wild",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/f22bbb015a7ac49dcaaeed86d5df133e34d918087086fc2b63f0dc824a183a57",
+  "bytes": 1632896,
+  "sha256": "d853a4f217ee8ac6707f9f0ea66e3559c11ddb1255368b1be12f0f7359add1e4",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-rook-d071f3fd4f/model.glb",
+  "note": "鳥類 · 19,236 三角 · 0.73×1.90×1.77 m",
+  "downloadedAt": "2027-01-01T11:25:30.266090+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/f22bbb015a7ac49dcaaeed86d5df133e34d918087086fc2b63f0dc824a183a57"
+}

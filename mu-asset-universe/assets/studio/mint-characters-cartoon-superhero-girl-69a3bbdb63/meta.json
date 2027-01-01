@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-superhero-girl",
+  "safeId": "mint-characters-cartoon-superhero-girl-69a3bbdb63",
+  "name": "Cartoon Superhero Girl",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/bfb3b69a3eb9c5df5faf2f3c1a9d6fdaea079d31f1a6ec878da4064abbf26778",
+  "bytes": 1291228,
+  "sha256": "a83fe6906d9803a89a225abc23afb7bd0944867cba4df1d58d524d251ba6fb9c",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-superhero-girl-69a3bbdb63/model.glb",
+  "note": "角色 · 19,336 三角 · 0.86×1.90×0.98 m",
+  "downloadedAt": "2027-01-01T10:30:57.987273+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/bfb3b69a3eb9c5df5faf2f3c1a9d6fdaea079d31f1a6ec878da4064abbf26778"
+}

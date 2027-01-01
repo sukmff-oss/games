@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cute-robot-character",
+  "safeId": "mint-characters-cute-robot-character-3534c1ddc3",
+  "name": "Cute Robot Character",
+  "cat": "人物",
+  "sub": "human_robot",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/3004ed85050451eea4b337e6012ba27c724e25f5541c8d2f5b34d1c487dfe6b4",
+  "bytes": 1654168,
+  "sha256": "ab8f60aba7337c8d468f14be9eca3f71ebbf45f0fd5ac250150310b912245f3a",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cute-robot-character-3534c1ddc3/model.glb",
+  "note": "角色 · 19,582 三角 · 1.34×1.91×0.82 m",
+  "downloadedAt": "2026-12-31T18:43:29.431306+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/3004ed85050451eea4b337e6012ba27c724e25f5541c8d2f5b34d1c487dfe6b4"
+}

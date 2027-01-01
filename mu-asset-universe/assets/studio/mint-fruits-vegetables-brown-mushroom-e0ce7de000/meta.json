@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-brown-mushroom",
+  "safeId": "mint-fruits-vegetables-brown-mushroom-e0ce7de000",
+  "name": "Brown Mushroom",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/bd0a207b177f43c31314ffda65d10166625ee0599a87c4445f65460f01dc127e",
+  "bytes": 1203800,
+  "sha256": "70e4292fff61514a9253243b6f882a76f03b4f11a252297eb826db6fd46be55e",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-brown-mushroom-e0ce7de000/model.glb",
+  "note": "蔬果 · 19,900 三角 · 1.85×1.90×1.85 m",
+  "downloadedAt": "2026-12-31T12:49:45.640550+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/bd0a207b177f43c31314ffda65d10166625ee0599a87c4445f65460f01dc127e"
+}

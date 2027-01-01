@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-carnivorous-plant-monster",
+  "safeId": "mint-characters-carnivorous-plant-monster-d350250882",
+  "name": "Carnivorous Plant Monster",
+  "cat": "環境",
+  "sub": "env_plant",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/f020b5082c1dee574e1b4d9a5034fb42985186d0ce9f6fbbba733a8820d4686b",
+  "bytes": 1394372,
+  "sha256": "6037ee55066ad81118fb9b56fc72b8332512f91b3b6e403446c1f53b8188f33c",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-carnivorous-plant-monster-d350250882/model.glb",
+  "note": "角色 · 19,622 三角 · 1.60×1.91×1.45 m",
+  "downloadedAt": "2026-12-31T19:17:14.264510+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/f020b5082c1dee574e1b4d9a5034fb42985186d0ce9f6fbbba733a8820d4686b"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-mini-pumpkin",
+  "safeId": "mint-fruits-vegetables-mini-pumpkin-c85cc5df81",
+  "name": "Mini Pumpkin",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/847a34087dd33d6b4edb8357bf227b841b43a7adf1c0f80b7b95721dd99618f0",
+  "bytes": 1327700,
+  "sha256": "b5826615b4fa63707e6b34697259ecd2583276473e1fbb7418050d7c91dfcb5b",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-mini-pumpkin-c85cc5df81/model.glb",
+  "note": "蔬果 · 19,140 三角 · 1.67×1.81×1.68 m",
+  "downloadedAt": "2027-01-01T08:22:39.499277+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/847a34087dd33d6b4edb8357bf227b841b43a7adf1c0f80b7b95721dd99618f0"
+}

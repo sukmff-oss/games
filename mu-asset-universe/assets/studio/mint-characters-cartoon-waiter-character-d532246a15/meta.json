@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-waiter-character",
+  "safeId": "mint-characters-cartoon-waiter-character-d532246a15",
+  "name": "Cartoon Waiter Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/fdb93b332f6616afc66be989b4969a0ca5129643d62e475f2521c4990f8aea60",
+  "bytes": 1430840,
+  "sha256": "1bf1abc81c17197fdae4ec725d05d938435edc2ececce4b2f5197b2380d6e08c",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-waiter-character-d532246a15/model.glb",
+  "note": "角色 · 19,750 三角 · 1.24×1.91×0.79 m",
+  "downloadedAt": "2027-01-01T10:32:17.340511+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/fdb93b332f6616afc66be989b4969a0ca5129643d62e475f2521c4990f8aea60"
+}

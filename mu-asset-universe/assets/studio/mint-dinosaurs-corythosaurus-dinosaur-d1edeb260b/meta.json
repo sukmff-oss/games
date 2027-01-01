@@ -1,0 +1,21 @@
+{
+  "id": "mint-dinosaurs-corythosaurus-dinosaur",
+  "safeId": "mint-dinosaurs-corythosaurus-dinosaur-d1edeb260b",
+  "name": "Corythosaurus Dinosaur",
+  "cat": "動物",
+  "sub": "animal_wild",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/7d6097b0bb88d36cf7028c7a404f1858dc66ea2b291bd472d4730239f97d8bc8",
+  "bytes": 1689784,
+  "sha256": "99259c5de7a25022c70b2ca117f96c95443e3abcecc46d3db7e407227541e441",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-dinosaurs-corythosaurus-dinosaur-d1edeb260b/model.glb",
+  "note": "恐龍 · 19,306 三角 · 0.70×1.74×1.89 m",
+  "downloadedAt": "2027-01-01T11:32:37.048867+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/7d6097b0bb88d36cf7028c7a404f1858dc66ea2b291bd472d4730239f97d8bc8"
+}

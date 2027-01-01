@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-canada-goose",
+  "safeId": "mint-birds-canada-goose-650833e65d",
+  "name": "Canada Goose",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/0ab8d77176d2fa4a377df1e3b690adc39c1366e4a61d135279b6a3c364695dbe",
+  "bytes": 1398248,
+  "sha256": "fcc412c6f89c6ad4145db5a8b4fdda01ea8c3a2190757302a02e12aebf61bae5",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-canada-goose-650833e65d/model.glb",
+  "note": "鳥類 · 19,472 三角 · 0.84×1.88×1.90 m",
+  "downloadedAt": "2026-12-31T19:31:30.743789+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/0ab8d77176d2fa4a377df1e3b690adc39c1366e4a61d135279b6a3c364695dbe"
+}

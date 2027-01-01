@@ -1,0 +1,21 @@
+{
+  "id": "mint-dinosaurs-basilosaurus",
+  "safeId": "mint-dinosaurs-basilosaurus-0697cf3cfe",
+  "name": "Basilosaurus",
+  "cat": "動物",
+  "sub": "animal_wild",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/44e4901d02c75e77d8782157289674901a7690eded34a4787c80440a0d69bc7b",
+  "bytes": 1584484,
+  "sha256": "281629efa3218dc79481f15b97e28ff60951114b7bb067a02e9f948e42af5751",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-dinosaurs-basilosaurus-0697cf3cfe/model.glb",
+  "note": "恐龍 · 19,132 三角 · 1.81×0.51×1.91 m",
+  "downloadedAt": "2027-01-01T11:29:25.907821+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/44e4901d02c75e77d8782157289674901a7690eded34a4787c80440a0d69bc7b"
+}

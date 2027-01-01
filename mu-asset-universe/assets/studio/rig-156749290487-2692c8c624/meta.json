@@ -1,0 +1,21 @@
+{
+  "id": "rig-156749290487",
+  "safeId": "rig-156749290487-2692c8c624",
+  "name": "CoralGrouper",
+  "cat": "座騎",
+  "sub": "mount_beast",
+  "source": "Quaternius",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/cute_fish_pack/CoralGrouper.glb",
+  "bytes": 170948,
+  "sha256": "b569df4b15d5a7444888b57718a653ada9f5c5e00c80f8879ec7669d2adf8c60",
+  "bones": 6,
+  "skins": 1,
+  "animations": 6,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-156749290487-2692c8c624/model.glb",
+  "note": "Quaternius 動畫包 · CC0 · 🦴 骨骼綁定（6 根骨骼） · 🎬 6 組動畫",
+  "downloadedAt": "2026-12-31T12:44:34.758809+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/cute_fish_pack/CoralGrouper.glb"
+}

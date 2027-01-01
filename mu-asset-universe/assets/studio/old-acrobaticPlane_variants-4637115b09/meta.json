@@ -1,0 +1,21 @@
+{
+  "id": "old-acrobaticPlane_variants",
+  "safeId": "old-acrobaticPlane_variants-4637115b09",
+  "name": "acrobaticPlane variants",
+  "cat": "環境",
+  "sub": "env_nature",
+  "source": "Babylon.js",
+  "license": "各模型原始授權（詳見來源）",
+  "sourceUrl": "https://raw.githubusercontent.com/BabylonJS/Assets/master/meshes/Demos/optimized/acrobaticPlane_variants.glb",
+  "bytes": 5115556,
+  "sha256": "e61cd295563d9dd4479dba432f719833a73d9ead62576ccb9063815141dc65f1",
+  "bones": 6,
+  "skins": 1,
+  "animations": 4,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/old-acrobaticPlane_variants-4637115b09/model.glb",
+  "note": "",
+  "downloadedAt": "2026-12-31T20:40:53.805138+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/BabylonJS/Assets/master/meshes/Demos/optimized/acrobaticPlane_variants.glb"
+}

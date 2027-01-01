@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-blocky-cube-character",
+  "safeId": "mint-characters-blocky-cube-character-1de7fd42f1",
+  "name": "Blocky Cube Character",
+  "cat": "人物",
+  "sub": "human_blocky",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/02ae782727397250149528e6ca4bb9a8bff49462d93a9702a1d1259004840e74",
+  "bytes": 1020336,
+  "sha256": "4608655b19a16aede92d9fef631eb240864936826bbe42b72bef9b31242b7884",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-blocky-cube-character-1de7fd42f1/model.glb",
+  "note": "角色 · 18,900 三角 · 1.26×1.90×0.63 m",
+  "downloadedAt": "2027-01-01T10:10:59.963511+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/02ae782727397250149528e6ca4bb9a8bff49462d93a9702a1d1259004840e74"
+}

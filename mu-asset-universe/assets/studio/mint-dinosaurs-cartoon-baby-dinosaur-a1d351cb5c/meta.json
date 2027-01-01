@@ -1,0 +1,21 @@
+{
+  "id": "mint-dinosaurs-cartoon-baby-dinosaur",
+  "safeId": "mint-dinosaurs-cartoon-baby-dinosaur-a1d351cb5c",
+  "name": "Cartoon Baby Dinosaur",
+  "cat": "動物",
+  "sub": "animal_wild",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/9be6cea6d85b2150026cace7e1962bd492171fb81a7498c6d03df16c430f6cb7",
+  "bytes": 1198316,
+  "sha256": "43f925bbb13e95ae52d40d28ebd374566220cc7872921ffb6083398281999e14",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-dinosaurs-cartoon-baby-dinosaur-a1d351cb5c/model.glb",
+  "note": "恐龍 · 19,854 三角 · 1.33×1.90×1.71 m",
+  "downloadedAt": "2027-01-01T11:30:31.972307+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/9be6cea6d85b2150026cace7e1962bd492171fb81a7498c6d03df16c430f6cb7"
+}

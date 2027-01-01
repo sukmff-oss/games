@@ -1,0 +1,21 @@
+{
+  "id": "rig-456037240392",
+  "safeId": "rig-456037240392-1a0bcba710",
+  "name": "機器人 #392",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "Quaternius",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/Vuena/free-game-assets-mega-starter-cc0/HEAD/Characters/GLB/blocky_08_robot.glb",
+  "bytes": 339320,
+  "sha256": "15b0c800a0181db3372104eb85c1df5a07d2d130b42382a316f7b70ff380b59b",
+  "bones": 22,
+  "skins": 1,
+  "animations": 10,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-456037240392-1a0bcba710/model.glb",
+  "note": "Quaternius 低多邊形角色 · CC0 · 🦴 骨骼綁定（22 根骨骼） · 🎬 10 組動畫",
+  "downloadedAt": "2026-12-31T19:02:03.613052+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/Vuena/free-game-assets-mega-starter-cc0/HEAD/Characters/GLB/blocky_08_robot.glb"
+}

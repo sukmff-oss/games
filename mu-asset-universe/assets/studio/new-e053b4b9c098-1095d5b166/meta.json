@@ -1,0 +1,21 @@
+{
+  "id": "new-e053b4b9c098",
+  "safeId": "new-e053b4b9c098-1095d5b166",
+  "name": "toonshooter b alien",
+  "cat": "怪物",
+  "sub": "mon_beast",
+  "source": "Touhid-HZ/shooter-asset-library",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/Touhid-HZ/shooter-asset-library/main/assets/enemies/q-toonshooter-b-alien.glb",
+  "bytes": 698524,
+  "sha256": "5f3ae281302a4a297ceff316210fb450c92c7fe68448a1ae396d990dd4836c18",
+  "bones": 43,
+  "skins": 1,
+  "animations": 7,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/new-e053b4b9c098-1095d5b166/model.glb",
+  "note": "有骨骼綁定 · 7 組動畫 · 7,676 三角面",
+  "downloadedAt": "2026-12-31T11:43:11.416928+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/Touhid-HZ/shooter-asset-library/main/assets/enemies/q-toonshooter-b-alien.glb"
+}

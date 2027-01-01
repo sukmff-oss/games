@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-basketball-player-character",
+  "safeId": "mint-characters-basketball-player-character-cab514c56c",
+  "name": "Basketball Player Character",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/58a12575cc6106b1f0f236ce0d3cf206cdeadb4ee9ae3df04b05a4bd7ac64659",
+  "bytes": 1396180,
+  "sha256": "31007bae20259f33592530b6de25942ec5d09423841b44b308a381de091aefea",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-basketball-player-character-cab514c56c/model.glb",
+  "note": "角色 · 19,446 三角 · 0.82×1.91×0.40 m",
+  "downloadedAt": "2027-01-01T10:07:10.816434+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/58a12575cc6106b1f0f236ce0d3cf206cdeadb4ee9ae3df04b05a4bd7ac64659"
+}

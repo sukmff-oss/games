@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-orange-persimmon",
+  "safeId": "mint-fruits-vegetables-orange-persimmon-40c9767416",
+  "name": "Orange Persimmon",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/dc92401241149007250ac02eeb385a01215c88a1827e7b0495804f9b1f90ca9b",
+  "bytes": 1021888,
+  "sha256": "7093e25067fc6a635ed4347fb27ebd580e145f589ba4ada833ff6a3cf90dca6c",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-orange-persimmon-40c9767416/model.glb",
+  "note": "蔬果 · 19,190 三角 · 1.90×1.43×1.90 m",
+  "downloadedAt": "2027-01-01T08:22:46.850200+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/dc92401241149007250ac02eeb385a01215c88a1827e7b0495804f9b1f90ca9b"
+}

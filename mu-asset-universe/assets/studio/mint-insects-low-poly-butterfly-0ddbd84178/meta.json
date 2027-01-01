@@ -1,0 +1,21 @@
+{
+  "id": "mint-insects-low-poly-butterfly",
+  "safeId": "mint-insects-low-poly-butterfly-0ddbd84178",
+  "name": "Low Poly Butterfly",
+  "cat": "座騎",
+  "sub": "mount_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/8b24e79827b5abf949bdb1b238c137bb96ea21ddbf3baa4730177d7fff6799c6",
+  "bytes": 1495108,
+  "sha256": "195cdb6b663bc5b8cf9489283d4fb65cac59b59cb4779c44822a2c03858f2b2b",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-insects-low-poly-butterfly-0ddbd84178/model.glb",
+  "note": "昆蟲 · 19,770 三角 · 1.90×1.56×1.15 m",
+  "downloadedAt": "2026-12-31T19:29:25.947751+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/8b24e79827b5abf949bdb1b238c137bb96ea21ddbf3baa4730177d7fff6799c6"
+}

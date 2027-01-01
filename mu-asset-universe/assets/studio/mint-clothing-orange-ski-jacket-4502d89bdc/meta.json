@@ -1,0 +1,21 @@
+{
+  "id": "mint-clothing-orange-ski-jacket",
+  "safeId": "mint-clothing-orange-ski-jacket-4502d89bdc",
+  "name": "Orange Ski Jacket",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/e821301cf374b9addbee3b2dccdf65aaee1762d78f399dbbb41ff00e81031a99",
+  "bytes": 1291880,
+  "sha256": "f1360abdd2e32b2c04ed4c3fc4caca96af6ae3bb3375f82bd198d9eb4ff7b678",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-clothing-orange-ski-jacket-4502d89bdc/model.glb",
+  "note": "服飾 · 19,634 三角 · 1.37×1.90×0.55 m",
+  "downloadedAt": "2026-12-31T12:48:17.256346+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/e821301cf374b9addbee3b2dccdf65aaee1762d78f399dbbb41ff00e81031a99"
+}

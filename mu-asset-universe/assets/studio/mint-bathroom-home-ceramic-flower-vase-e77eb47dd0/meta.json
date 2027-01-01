@@ -1,0 +1,21 @@
+{
+  "id": "mint-bathroom-home-ceramic-flower-vase",
+  "safeId": "mint-bathroom-home-ceramic-flower-vase-e77eb47dd0",
+  "name": "Ceramic Flower Vase",
+  "cat": "植物",
+  "sub": "plant_tree",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/bc7f87fc6a8f8df95b6bf038a933833979960e25ec345d1cb63242239202ee08",
+  "bytes": 1426780,
+  "sha256": "56776c046a2e1aee46e6ebcd9038921823385d15b9fe034e963ef49bd9f643db",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-bathroom-home-ceramic-flower-vase-e77eb47dd0/model.glb",
+  "note": "居家 · 19,526 三角 · 0.85×1.89×0.84 m",
+  "downloadedAt": "2027-01-01T08:24:26.567068+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/bc7f87fc6a8f8df95b6bf038a933833979960e25ec345d1cb63242239202ee08"
+}

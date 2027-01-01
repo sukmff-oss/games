@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-blind-man-with-white-cane",
+  "safeId": "mint-characters-blind-man-with-white-cane-b53c3e645c",
+  "name": "Blind Man with White Cane",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/3ec5a2da18594761c8ae5c48c418559b32af5176500465caef15166e554c0e92",
+  "bytes": 1484076,
+  "sha256": "10aa5e5dad163ebfb4e47d351f86242d3be72865814904fee9023b0d5e7d0423",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-blind-man-with-white-cane-b53c3e645c/model.glb",
+  "note": "角色 · 19,498 三角 · 0.74×1.90×0.99 m",
+  "downloadedAt": "2027-01-01T10:10:42.051323+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/3ec5a2da18594761c8ae5c48c418559b32af5176500465caef15166e554c0e92"
+}

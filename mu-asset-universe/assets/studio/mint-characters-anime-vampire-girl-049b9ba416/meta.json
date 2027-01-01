@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-anime-vampire-girl",
+  "safeId": "mint-characters-anime-vampire-girl-049b9ba416",
+  "name": "Anime Vampire Girl",
+  "cat": "怪物",
+  "sub": "mon_demon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/2d5491f0bda265bde9c5de9bddd0049f2179c9cae8a6b5b3e9e1f9fd2140e3a7",
+  "bytes": 1560108,
+  "sha256": "57a8be8e003644636eef17837bce65b7cc10894044ad129f85a2c6048d5267b3",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-anime-vampire-girl-049b9ba416/model.glb",
+  "note": "角色 · 18,538 三角 · 0.76×1.90×0.68 m",
+  "downloadedAt": "2026-12-31T09:40:05.894472+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/2d5491f0bda265bde9c5de9bddd0049f2179c9cae8a6b5b3e9e1f9fd2140e3a7"
+}

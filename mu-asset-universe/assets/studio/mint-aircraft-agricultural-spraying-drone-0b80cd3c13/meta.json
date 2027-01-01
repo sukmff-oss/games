@@ -1,0 +1,21 @@
+{
+  "id": "mint-aircraft-agricultural-spraying-drone",
+  "safeId": "mint-aircraft-agricultural-spraying-drone-0b80cd3c13",
+  "name": "Agricultural Spraying Drone",
+  "cat": "載具",
+  "sub": "vehicle_misc",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/1fafd6f857e725be23379128c72dc37a7ec2e508556edb2edaf4c73810102908",
+  "bytes": 2231916,
+  "sha256": "91ab77bf3fbd844a530f140858df2520798f080c9d24cd684753a4a94a13d49e",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-aircraft-agricultural-spraying-drone-0b80cd3c13/model.glb",
+  "note": "航空器 · 19,682 三角 · 1.90×1.68×1.18 m",
+  "downloadedAt": "2026-12-31T08:29:41.805631+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/1fafd6f857e725be23379128c72dc37a7ec2e508556edb2edaf4c73810102908"
+}

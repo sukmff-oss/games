@@ -1,0 +1,21 @@
+{
+  "id": "mint-insects-monarch-butterfly",
+  "safeId": "mint-insects-monarch-butterfly-61c57fb9c4",
+  "name": "Monarch Butterfly",
+  "cat": "座騎",
+  "sub": "mount_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/bb154047d7a83aaed786cbfc91e31a64a50569469b14861c35cae01ae5a9ab62",
+  "bytes": 1700116,
+  "sha256": "cdc19ef33ad2d7e61be7a5d0d9971ebc26e7aa9784159408242fa949974200dc",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-insects-monarch-butterfly-61c57fb9c4/model.glb",
+  "note": "昆蟲 · 19,862 三角 · 1.91×1.47×1.59 m",
+  "downloadedAt": "2026-12-31T19:29:22.450439+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/bb154047d7a83aaed786cbfc91e31a64a50569469b14861c35cae01ae5a9ab62"
+}

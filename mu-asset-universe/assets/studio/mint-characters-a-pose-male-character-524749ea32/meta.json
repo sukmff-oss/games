@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-a-pose-male-character",
+  "safeId": "mint-characters-a-pose-male-character-524749ea32",
+  "name": "A-Pose Male Character",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/2055fa02e0845d7f9103343baff14aa97913f54314dbc3d37681f0aec5581bf1",
+  "bytes": 1429828,
+  "sha256": "a88ec9e43d56fb97db78e639807868ded73f0136fe0e7282cd8ecd422eaae13b",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-a-pose-male-character-524749ea32/model.glb",
+  "note": "角色 · 19,554 三角 · 0.98×1.89×0.39 m",
+  "downloadedAt": "2026-12-31T19:23:19.770749+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/2055fa02e0845d7f9103343baff14aa97913f54314dbc3d37681f0aec5581bf1"
+}

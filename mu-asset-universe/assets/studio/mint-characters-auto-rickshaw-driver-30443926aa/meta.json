@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-auto-rickshaw-driver",
+  "safeId": "mint-characters-auto-rickshaw-driver-30443926aa",
+  "name": "Auto Rickshaw Driver",
+  "cat": "載具",
+  "sub": "vehicle_car",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/9092e7fef374b0757dcd2fe1efd26d9de8ded0ab815b8e797ac5dadb0e566797",
+  "bytes": 1353284,
+  "sha256": "84d30a7e87720a0810611afbb9ba051e951605b4bd77974f8241af5bbe0c6ad3",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-auto-rickshaw-driver-30443926aa/model.glb",
+  "note": "角色 · 18,888 三角 · 0.72×1.91×0.39 m",
+  "downloadedAt": "2026-12-31T08:32:59.890563+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/9092e7fef374b0757dcd2fe1efd26d9de8ded0ab815b8e797ac5dadb0e566797"
+}

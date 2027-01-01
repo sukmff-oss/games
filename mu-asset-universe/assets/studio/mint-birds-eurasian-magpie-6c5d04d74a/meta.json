@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-eurasian-magpie",
+  "safeId": "mint-birds-eurasian-magpie-6c5d04d74a",
+  "name": "Magpie",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/e445d651b8847d73ce4f609d7f70b53bb08c222191a65e7a4c5186dcbcbd92bd",
+  "bytes": 1549200,
+  "sha256": "4024fd38482c6c1b88542dff89810178661ab9a756fe6451a5f3a0eb6b0792a5",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-eurasian-magpie-6c5d04d74a/model.glb",
+  "note": "鳥類 · 19,552 三角 · 0.79×1.90×1.88 m",
+  "downloadedAt": "2027-01-01T11:24:47.680406+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/e445d651b8847d73ce4f609d7f70b53bb08c222191a65e7a4c5186dcbcbd92bd"
+}

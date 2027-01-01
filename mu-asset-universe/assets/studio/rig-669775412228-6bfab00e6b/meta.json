@@ -1,0 +1,26 @@
+{
+  "id": "rig-669775412228",
+  "safeId": "rig-669775412228-6bfab00e6b",
+  "name": "貓",
+  "cat": "座騎",
+  "sub": "mount_beast",
+  "source": "Khronos glTF Sample Assets",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/HEAD/Models/ScatterAnemone/glTF-Binary/ScatterAnemone.glb",
+  "bytes": 6971444,
+  "sha256": "3af9c233e922443b33ee805b80c9d8d5e30f8ca04ded3d1708d135939041fa2b",
+  "bones": 31,
+  "skins": 2,
+  "animations": 1,
+  "meshes": 3,
+  "extensionsRequired": [
+    "KHR_materials_transmission",
+    "KHR_materials_volume",
+    "KHR_texture_transform",
+    "KHR_lights_punctual"
+  ],
+  "url": "../assets/studio/rig-669775412228-6bfab00e6b/model.glb",
+  "note": "GitHub 開源模型庫 · 🦴 骨骼綁定（33 根骨骼） · 🎬 1 組動畫",
+  "downloadedAt": "2026-12-31T12:44:12.121889+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/HEAD/Models/ScatterAnemone/glTF-Binary/ScatterAnemone.glb"
+}

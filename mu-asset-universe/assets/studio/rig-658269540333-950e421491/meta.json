@@ -1,0 +1,21 @@
+{
+  "id": "rig-658269540333",
+  "safeId": "rig-658269540333-950e421491",
+  "name": "太空人 #333",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "Quaternius",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/Vuena/free-game-assets-mega-starter-cc0/HEAD/Characters/GLB/blocky_07_astronaut.glb",
+  "bytes": 450796,
+  "sha256": "256666a217a2d66c4ee0e02916bab78ecfe930d38f7fb0c318932a611c662ad2",
+  "bones": 22,
+  "skins": 1,
+  "animations": 10,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-658269540333-950e421491/model.glb",
+  "note": "Quaternius 低多邊形角色 · CC0 · 🦴 骨骼綁定（22 根骨骼） · 🎬 10 組動畫",
+  "downloadedAt": "2027-01-01T11:14:39.014452+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/Vuena/free-game-assets-mega-starter-cc0/HEAD/Characters/GLB/blocky_07_astronaut.glb"
+}

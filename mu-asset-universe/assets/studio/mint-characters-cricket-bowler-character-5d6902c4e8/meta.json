@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cricket-bowler-character",
+  "safeId": "mint-characters-cricket-bowler-character-5d6902c4e8",
+  "name": "Cricket Bowler Character",
+  "cat": "動物",
+  "sub": "animal_insect",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/d3f8dbbff7bb5a2b4946d453fedf0881f926d89472c3ec51f0df016fa11de6e5",
+  "bytes": 1494388,
+  "sha256": "f2d9bd1e10ddd912dbaa998ea80cb38dee377c71dac594adc7c008c4c3987007",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cricket-bowler-character-5d6902c4e8/model.glb",
+  "note": "角色 · 18,574 三角 · 0.58×1.90×0.84 m",
+  "downloadedAt": "2026-12-31T03:08:04.028517+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/d3f8dbbff7bb5a2b4946d453fedf0881f926d89472c3ec51f0df016fa11de6e5"
+}

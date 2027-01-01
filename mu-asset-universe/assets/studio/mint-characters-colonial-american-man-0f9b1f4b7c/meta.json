@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-colonial-american-man",
+  "safeId": "mint-characters-colonial-american-man-0f9b1f4b7c",
+  "name": "Colonial American Man",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/45a2761104a501214f3ce912b67e6f34aa50fe2f82335f68a2766b6bbe60f87c",
+  "bytes": 1371208,
+  "sha256": "1a4ce59b61e145618e14ca2a8b350557d1ccfafec746faf2e7bb5a9c9180e48e",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-colonial-american-man-0f9b1f4b7c/model.glb",
+  "note": "角色 · 19,484 三角 · 0.68×1.90×0.46 m",
+  "downloadedAt": "2027-01-01T10:42:26.534309+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/45a2761104a501214f3ce912b67e6f34aa50fe2f82335f68a2766b6bbe60f87c"
+}

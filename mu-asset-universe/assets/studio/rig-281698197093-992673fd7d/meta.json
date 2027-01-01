@@ -1,0 +1,21 @@
+{
+  "id": "rig-281698197093",
+  "safeId": "rig-281698197093-992673fd7d",
+  "name": "Hazard SpikeTrap",
+  "cat": "座騎",
+  "sub": "mount_beast",
+  "source": "Quaternius",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/platformer_game_pack/Hazard_SpikeTrap.glb",
+  "bytes": 33576,
+  "sha256": "19d266b502fba2a9c2953d56c774f45ab5fc00b606a1d39710c3c578d85e974a",
+  "bones": 2,
+  "skins": 1,
+  "animations": 2,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-281698197093-992673fd7d/model.glb",
+  "note": "Quaternius 動畫包 · CC0 · 🦴 骨骼綁定（2 根骨骼） · 🎬 2 組動畫",
+  "downloadedAt": "2026-12-31T20:50:17.444166+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/platformer_game_pack/Hazard_SpikeTrap.glb"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-bald-eagle",
+  "safeId": "mint-birds-bald-eagle-43bf958353",
+  "name": "Bald Eagle",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/de6b64f505e0eb7a962e610b42ba7459b97968e95fb5dfd455a55e70b88d821c",
+  "bytes": 1499916,
+  "sha256": "95b859edff6a638ec3b8b33307793ced86d5889abe7fe4f2ec6489b93886f528",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-bald-eagle-43bf958353/model.glb",
+  "note": "鳥類 · 19,194 三角 · 0.90×1.80×1.91 m",
+  "downloadedAt": "2026-12-31T19:30:57.650901+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/de6b64f505e0eb7a962e610b42ba7459b97968e95fb5dfd455a55e70b88d821c"
+}

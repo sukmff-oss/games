@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-savoy-cabbage",
+  "safeId": "mint-fruits-vegetables-savoy-cabbage-c63b936c69",
+  "name": "Savoy Cabbage",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/5a5be4ebd2a44eabaff630c065380a888a9324c692f59bd46c17427c70879d98",
+  "bytes": 1313528,
+  "sha256": "f2281197348b9f2d3abec838d6e082bdccdea0ff51540de55bbc98843f576fd0",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-savoy-cabbage-c63b936c69/model.glb",
+  "note": "蔬果 · 19,436 三角 · 1.90×1.38×1.39 m",
+  "downloadedAt": "2027-01-01T08:23:25.286855+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/5a5be4ebd2a44eabaff630c065380a888a9324c692f59bd46c17427c70879d98"
+}

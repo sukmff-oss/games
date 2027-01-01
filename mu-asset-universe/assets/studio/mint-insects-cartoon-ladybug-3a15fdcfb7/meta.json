@@ -1,0 +1,21 @@
+{
+  "id": "mint-insects-cartoon-ladybug",
+  "safeId": "mint-insects-cartoon-ladybug-3a15fdcfb7",
+  "name": "Cartoon Ladybug",
+  "cat": "怪物",
+  "sub": "mon_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/6b0303ea7b89c889e01e6bccd362c2174eec889af682ea3b470ac83845458f34",
+  "bytes": 1195656,
+  "sha256": "9edb4da904859ad81a1d88f44fd3e83c5414bb85142c45868509a701330f2267",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-insects-cartoon-ladybug-3a15fdcfb7/model.glb",
+  "note": "昆蟲 · 19,702 三角 · 1.68×1.50×1.90 m",
+  "downloadedAt": "2026-12-31T10:19:46.904184+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/6b0303ea7b89c889e01e6bccd362c2174eec889af682ea3b470ac83845458f34"
+}

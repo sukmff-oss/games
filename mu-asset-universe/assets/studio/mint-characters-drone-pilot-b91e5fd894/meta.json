@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-drone-pilot",
+  "safeId": "mint-characters-drone-pilot-b91e5fd894",
+  "name": "Drone Pilot",
+  "cat": "載具",
+  "sub": "vehicle_misc",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/e27f3ead5a83dbf5abb3a83505b71629d21c28a200f9acd7293cf30b3b0954f7",
+  "bytes": 1577196,
+  "sha256": "7b9c1f879a458484905df8543d9fab5c70a179535978f5cea703149758b6c6d0",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-drone-pilot-b91e5fd894/model.glb",
+  "note": "角色 · 19,038 三角 · 0.70×1.91×0.56 m",
+  "downloadedAt": "2026-12-31T08:31:55.674685+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/e27f3ead5a83dbf5abb3a83505b71629d21c28a200f9acd7293cf30b3b0954f7"
+}

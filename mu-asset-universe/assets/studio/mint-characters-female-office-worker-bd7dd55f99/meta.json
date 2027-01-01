@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-female-office-worker",
+  "safeId": "mint-characters-female-office-worker-bd7dd55f99",
+  "name": "Female Office Worker",
+  "cat": "環境",
+  "sub": "env_nature",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/ab2e4389845249ef33a8dea183ff2caaaf6966ace502eee4625a073a41e2d9a5",
+  "bytes": 1369636,
+  "sha256": "df83b730803f0ab491519fd12d11f412246f5ee52935cefe64c46f11084e658a",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-female-office-worker-bd7dd55f99/model.glb",
+  "note": "角色 · 19,726 三角 · 0.64×1.91×0.36 m",
+  "downloadedAt": "2026-12-31T19:25:18.214511+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/ab2e4389845249ef33a8dea183ff2caaaf6966ace502eee4625a073a41e2d9a5"
+}

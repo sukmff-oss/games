@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-anime-assassin-character",
+  "safeId": "mint-characters-anime-assassin-character-14b727d09d",
+  "name": "Anime Assassin Character",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/4b373217d21210cf1ce98445720fa1ec94d185032d44f446301fa5f47cc02549",
+  "bytes": 1370312,
+  "sha256": "36bed2474e0dde978ea4fd5d427795ee97687650476af1204190ce3cd042f50b",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-anime-assassin-character-14b727d09d/model.glb",
+  "note": "角色 · 19,058 三角 · 1.48×1.90×1.05 m",
+  "downloadedAt": "2026-12-31T12:23:42.217699+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/4b373217d21210cf1ce98445720fa1ec94d185032d44f446301fa5f47cc02549"
+}

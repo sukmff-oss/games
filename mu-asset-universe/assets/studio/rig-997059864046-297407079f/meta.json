@@ -1,0 +1,21 @@
+{
+  "id": "rig-997059864046",
+  "safeId": "rig-997059864046-297407079f",
+  "name": "crowd worker man light blue shirt",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "kayquer/low-poly-characters-rigged-animated",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/kayquer/low-poly-characters-rigged-animated/master/models/crowd_worker_man_light_blue_shirt.glb",
+  "bytes": 274200,
+  "sha256": "2e43e593bcddf7884e4784344887c175210b3582de51be69b406ed6f44979b38",
+  "bones": 19,
+  "skins": 1,
+  "animations": 10,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-997059864046-297407079f/model.glb",
+  "note": "kayquer 巴西野生動物庫 · CC0 · 🦴 骨骼綁定（19 根骨骼） · 🎬 10 組動畫",
+  "downloadedAt": "2027-01-01T11:11:34.395813+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/kayquer/low-poly-characters-rigged-animated/master/models/crowd_worker_man_light_blue_shirt.glb"
+}

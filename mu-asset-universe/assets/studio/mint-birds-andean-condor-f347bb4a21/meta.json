@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-andean-condor",
+  "safeId": "mint-birds-andean-condor-f347bb4a21",
+  "name": "Andean Condor",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/a43372cc46deec1a3fa86d85c8a8923dbefc248608af0f5aba9dd59ac6c804b5",
+  "bytes": 1546600,
+  "sha256": "0212effa96e843fbef98c6c93e23dd7cd88c3da9083813f82c886695b1501d07",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-andean-condor-f347bb4a21/model.glb",
+  "note": "鳥類 · 19,812 三角 · 1.90×1.38×0.82 m",
+  "downloadedAt": "2026-12-31T19:30:41.540473+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/a43372cc46deec1a3fa86d85c8a8923dbefc248608af0f5aba9dd59ac6c804b5"
+}

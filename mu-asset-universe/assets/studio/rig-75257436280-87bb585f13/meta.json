@@ -1,0 +1,21 @@
+{
+  "id": "rig-75257436280",
+  "safeId": "rig-75257436280-87bb585f13",
+  "name": "Enemy 2Legs Gun",
+  "cat": "BOSS",
+  "sub": "boss_beast",
+  "source": "Quaternius",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/cyberpunk_pack/Enemy_2Legs_Gun.glb",
+  "bytes": 324096,
+  "sha256": "fda86deed47bef0877f0e890de60c41101ca2f06937834b25110392b8b2afd7c",
+  "bones": 15,
+  "skins": 2,
+  "animations": 7,
+  "meshes": 2,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-75257436280-87bb585f13/model.glb",
+  "note": "Quaternius 動畫包 · CC0 · 🦴 骨骼綁定（30 根骨骼） · 🎬 7 組動畫",
+  "downloadedAt": "2026-12-31T18:58:31.484844+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/cyberpunk_pack/Enemy_2Legs_Gun.glb"
+}

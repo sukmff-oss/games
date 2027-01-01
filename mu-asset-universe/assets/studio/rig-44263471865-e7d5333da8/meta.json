@@ -1,0 +1,21 @@
+{
+  "id": "rig-44263471865",
+  "safeId": "rig-44263471865-e7d5333da8",
+  "name": "hair bun",
+  "cat": "裝備",
+  "sub": "equip_cloth",
+  "source": "NoLimitNexus/game-models",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/NoLimitNexus/game-models/HEAD/library/ours/parts/hair_bun.glb",
+  "bytes": 61604,
+  "sha256": "c92a1ab2d245890b96adb1bc228432ba82b86ee39deb06baeeb5f2fd6f015e8a",
+  "bones": 23,
+  "skins": 1,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-44263471865-e7d5333da8/model.glb",
+  "note": "GitHub 開源模型庫 · 🦴 骨骼綁定（23 根骨骼）",
+  "downloadedAt": "2027-01-01T11:11:40.527626+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/NoLimitNexus/game-models/HEAD/library/ours/parts/hair_bun.glb"
+}

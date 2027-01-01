@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-shiitake-mushroom",
+  "safeId": "mint-fruits-vegetables-shiitake-mushroom-2b84366d78",
+  "name": "Shiitake Mushroom",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/e19cc15daf9417b4ff4931880971aa514da545680b337ce421fa912a3a550aa4",
+  "bytes": 1132852,
+  "sha256": "b8a0f98ef9d43ffa9288407390c04bfa6dca02032b41bb4ae473f4160f92f3aa",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-shiitake-mushroom-2b84366d78/model.glb",
+  "note": "蔬果 · 19,178 三角 · 1.90×1.74×1.90 m",
+  "downloadedAt": "2027-01-01T08:23:25.293854+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/e19cc15daf9417b4ff4931880971aa514da545680b337ce421fa912a3a550aa4"
+}

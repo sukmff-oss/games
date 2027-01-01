@@ -1,0 +1,21 @@
+{
+  "id": "mint-insects-swallowtail-butterfly",
+  "safeId": "mint-insects-swallowtail-butterfly-8dd7ae05bb",
+  "name": "Swallowtail Butterfly",
+  "cat": "座騎",
+  "sub": "mount_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/9abdde67bd1ad5980dc960e56c63a620ea46efbd43d354250a7822d1d04af217",
+  "bytes": 2480860,
+  "sha256": "38130d11d228756afee3ac054cc997c9997afa5542cb4e4f61338fbe4f34fa3f",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-insects-swallowtail-butterfly-8dd7ae05bb/model.glb",
+  "note": "昆蟲 · 19,198 三角 · 1.90×1.59×0.27 m",
+  "downloadedAt": "2026-12-31T19:29:16.753286+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/9abdde67bd1ad5980dc960e56c63a620ea46efbd43d354250a7822d1d04af217"
+}

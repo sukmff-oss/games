@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cute-companion-robot",
+  "safeId": "mint-characters-cute-companion-robot-8655497f47",
+  "name": "Cute Companion Robot",
+  "cat": "BOSS",
+  "sub": "boss_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/9519df28959cb53de6ee7a471d24c5ce03ee9f0dccbc0d72bc302c2e2aee1764",
+  "bytes": 1238748,
+  "sha256": "64991bdbbc21f042be42e86967499bd33bcf65060cde1737a3e72d9e51d47fc7",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cute-companion-robot-8655497f47/model.glb",
+  "note": "角色 · 18,788 三角 · 1.87×1.90×1.30 m",
+  "downloadedAt": "2026-12-31T10:19:22.556337+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/9519df28959cb53de6ee7a471d24c5ce03ee9f0dccbc0d72bc302c2e2aee1764"
+}

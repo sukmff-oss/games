@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cute-chibi-boy-character",
+  "safeId": "mint-characters-cute-chibi-boy-character-f531f354e6",
+  "name": "Cute Chibi Boy Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/3cfa5ba39013c5ba54ab37ae9dca61f5580d08dac9f7ebaa113da02b82f3d709",
+  "bytes": 1391864,
+  "sha256": "1b4dc676d8854c660554d2b56918927554567a5f799fc565f10882610e9a6b4e",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cute-chibi-boy-character-f531f354e6/model.glb",
+  "note": "角色 · 19,852 三角 · 1.13×1.90×1.11 m",
+  "downloadedAt": "2027-01-01T10:45:05.173810+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/3cfa5ba39013c5ba54ab37ae9dca61f5580d08dac9f7ebaa113da02b82f3d709"
+}

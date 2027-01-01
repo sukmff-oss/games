@@ -1,0 +1,21 @@
+{
+  "id": "rig-94396108370",
+  "safeId": "rig-94396108370-27a8a458b4",
+  "name": "back pack",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "NoLimitNexus/game-models",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/NoLimitNexus/game-models/HEAD/library/ours/parts/back_pack.glb",
+  "bytes": 37404,
+  "sha256": "5ea13a9a1746d7a47c66cd688e68bad91d7c8d2696d20e4b41199eb763569fd3",
+  "bones": 23,
+  "skins": 1,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-94396108370-27a8a458b4/model.glb",
+  "note": "GitHub 開源模型庫 · 🦴 骨骼綁定（23 根骨骼）",
+  "downloadedAt": "2027-01-01T11:10:36.905125+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/NoLimitNexus/game-models/HEAD/library/ours/parts/back_pack.glb"
+}

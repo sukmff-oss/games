@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-cartoon-carrot",
+  "safeId": "mint-fruits-vegetables-cartoon-carrot-a65b3c2df2",
+  "name": "Cartoon Carrot",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/d1e6b2c4d6dc14423762f9afa25d105784490b4d1782634322f307e3f03e8806",
+  "bytes": 1118548,
+  "sha256": "c17c569ab2683912a5cb4e9b2ed464cf415a952230799b1c751ed2cb28325a19",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-cartoon-carrot-a65b3c2df2/model.glb",
+  "note": "蔬果 · 18,820 三角 · 0.88×1.90×0.63 m",
+  "downloadedAt": "2026-12-31T12:49:40.176988+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/d1e6b2c4d6dc14423762f9afa25d105784490b4d1782634322f307e3f03e8806"
+}

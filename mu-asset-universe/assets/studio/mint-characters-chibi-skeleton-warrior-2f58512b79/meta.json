@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-chibi-skeleton-warrior",
+  "safeId": "mint-characters-chibi-skeleton-warrior-2f58512b79",
+  "name": "Chibi Skeleton Warrior",
+  "cat": "動物",
+  "sub": "animal_wild",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/7cd5abd9c15a82c2eec7642076d4828b65977d3dfb80979451c3bee057e8b21c",
+  "bytes": 1659652,
+  "sha256": "a67a4fd9061e6d095eab3c8333ad6e6019e373f1084edfe466cbc2bb4a54af2a",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-chibi-skeleton-warrior-2f58512b79/model.glb",
+  "note": "角色 · 19,072 三角 · 1.37×1.89×1.38 m",
+  "downloadedAt": "2027-01-01T10:38:34.570451+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/7cd5abd9c15a82c2eec7642076d4828b65977d3dfb80979451c3bee057e8b21c"
+}

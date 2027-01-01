@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-anthro-fox-character",
+  "safeId": "mint-characters-anthro-fox-character-d64852ec6c",
+  "name": "Anthro Fox Character",
+  "cat": "人物",
+  "sub": "human_animal",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/5e121f78e4f06b2f6ad121c340705ac05eccc88b875b6f9d6b2adae50be8ea14",
+  "bytes": 1427632,
+  "sha256": "23dd940239e41e0437c4636675900ac97152f6c61d1069d634f5e0c2ea022b66",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-anthro-fox-character-d64852ec6c/model.glb",
+  "note": "角色 · 19,664 三角 · 0.96×1.91×0.91 m",
+  "downloadedAt": "2027-01-01T09:58:05.977604+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/5e121f78e4f06b2f6ad121c340705ac05eccc88b875b6f9d6b2adae50be8ea14"
+}

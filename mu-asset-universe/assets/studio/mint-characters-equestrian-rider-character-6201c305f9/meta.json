@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-equestrian-rider-character",
+  "safeId": "mint-characters-equestrian-rider-character-6201c305f9",
+  "name": "Equestrian Rider Character",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/1bb78ea1f4f1dc240f1d869fa0f579b477903c6d602f5e1d9f6d70611574899f",
+  "bytes": 1335060,
+  "sha256": "0aafce6dbe11b331635522442b1638760dca34adf71ceb905580e34fe2429e1d",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-equestrian-rider-character-6201c305f9/model.glb",
+  "note": "角色 · 19,904 三角 · 0.56×1.91×0.31 m",
+  "downloadedAt": "2027-01-01T10:51:38.729560+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/1bb78ea1f4f1dc240f1d869fa0f579b477903c6d602f5e1d9f6d70611574899f"
+}

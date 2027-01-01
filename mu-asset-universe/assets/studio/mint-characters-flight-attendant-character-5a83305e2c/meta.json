@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-flight-attendant-character",
+  "safeId": "mint-characters-flight-attendant-character-5a83305e2c",
+  "name": "Flight Attendant Character",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/c5ac5d1ab6d4be69d694909e3a5eb76f6044ceb6ab774339c426752ca18711fd",
+  "bytes": 1318072,
+  "sha256": "16d7f8632ad5fa974192917bcfc8db22e9c70de9809cc047d458db70a16a9c32",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-flight-attendant-character-5a83305e2c/model.glb",
+  "note": "角色 · 18,672 三角 · 0.57×1.90×0.40 m",
+  "downloadedAt": "2027-01-01T11:05:48.353598+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/c5ac5d1ab6d4be69d694909e3a5eb76f6044ceb6ab774339c426752ca18711fd"
+}

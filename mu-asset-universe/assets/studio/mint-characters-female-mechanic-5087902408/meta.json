@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-female-mechanic",
+  "safeId": "mint-characters-female-mechanic-5087902408",
+  "name": "Female Mechanic",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/35af4b80a9ecba0acbd7af9deda4f20486b9558d2639273c69dd95d68b9d9014",
+  "bytes": 1382020,
+  "sha256": "f54e595b6bc2e8f6f1f077ff11f3bf10bbd3d81e2e2a0802848e0b56371c1e95",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-female-mechanic-5087902408/model.glb",
+  "note": "角色 · 19,512 三角 · 0.76×1.90×0.49 m",
+  "downloadedAt": "2027-01-01T10:58:49.883441+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/35af4b80a9ecba0acbd7af9deda4f20486b9558d2639273c69dd95d68b9d9014"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-police-officer",
+  "safeId": "mint-characters-cartoon-police-officer-bd5fd75c7f",
+  "name": "Cartoon Police Officer",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/30e0b5b706a51b5f83c33f5f9f2b111fc41144821ff1a0257859b2d57c4b58ca",
+  "bytes": 1368992,
+  "sha256": "fd0457ceeb175a0b784640d6e3f76ad6e18c2352ddb158d408f22274ecebe425",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-police-officer-bd5fd75c7f/model.glb",
+  "note": "角色 · 18,508 三角 · 1.26×1.90×0.90 m",
+  "downloadedAt": "2027-01-01T10:28:18.576000+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/30e0b5b706a51b5f83c33f5f9f2b111fc41144821ff1a0257859b2d57c4b58ca"
+}

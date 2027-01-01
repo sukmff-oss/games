@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-eagle-mascot-character",
+  "safeId": "mint-characters-eagle-mascot-character-163c88de44",
+  "name": "Eagle Mascot Character",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/395555fcfcc8cab22103c19312f695184bb295d8dd6275a227bcf824f107c48a",
+  "bytes": 1330900,
+  "sha256": "c35232c4b5c339b61b4a4c0c6f795293070df9ce7fcab59f72e8fa85dad78f47",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-eagle-mascot-character-163c88de44/model.glb",
+  "note": "角色 · 18,738 三角 · 1.65×1.89×1.21 m",
+  "downloadedAt": "2027-01-01T10:49:22.692670+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/395555fcfcc8cab22103c19312f695184bb295d8dd6275a227bcf824f107c48a"
+}

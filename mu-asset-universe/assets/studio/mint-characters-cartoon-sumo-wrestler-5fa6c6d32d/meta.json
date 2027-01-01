@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-sumo-wrestler",
+  "safeId": "mint-characters-cartoon-sumo-wrestler-5fa6c6d32d",
+  "name": "Cartoon Sumo Wrestler",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/66507829407ec3b07c8bed7e6cd79faf6dbfa2f0ee73ba700db00345643ccf5b",
+  "bytes": 1326784,
+  "sha256": "c927d832d43c6018ab1cc9ea9b19f26c5e7632b61d8df69f521d128816a39245",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-sumo-wrestler-5fa6c6d32d/model.glb",
+  "note": "角色 · 19,938 三角 · 1.59×1.89×1.24 m",
+  "downloadedAt": "2027-01-01T10:30:52.802778+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/66507829407ec3b07c8bed7e6cd79faf6dbfa2f0ee73ba700db00345643ccf5b"
+}

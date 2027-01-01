@@ -1,0 +1,21 @@
+{
+  "id": "mint-aircraft-airport-catering-truck",
+  "safeId": "mint-aircraft-airport-catering-truck-a6baa9a537",
+  "name": "Airport Catering Truck",
+  "cat": "載具",
+  "sub": "vehicle_car",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/1fd0b7855ff2ea1db81a5de860ac0c09c833d51644aeef0960a38bb8940ef667",
+  "bytes": 2490428,
+  "sha256": "3e7765e94ee970849c9bd1201a7d9a9ae1899489f33aba839e3e42d8fb47dc59",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-aircraft-airport-catering-truck-a6baa9a537/model.glb",
+  "note": "航空器 · 18,864 三角 · 0.86×1.55×1.89 m",
+  "downloadedAt": "2026-12-31T08:29:06.137920+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/1fd0b7855ff2ea1db81a5de860ac0c09c833d51644aeef0960a38bb8940ef667"
+}

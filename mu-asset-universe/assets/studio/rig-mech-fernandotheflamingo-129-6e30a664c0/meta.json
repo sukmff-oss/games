@@ -1,0 +1,23 @@
+{
+  "id": "rig-mech-fernandotheflamingo-129",
+  "safeId": "rig-mech-fernandotheflamingo-129-6e30a664c0",
+  "name": "Mech FernandoTheFlamingo",
+  "cat": "BOSS",
+  "sub": "boss_beast",
+  "source": "Quaternius",
+  "license": "依 Quaternius 原始授權",
+  "sourceUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/ultimate_space_pack/Mech_FernandoTheFlamingo-transformed.glb",
+  "bytes": 175568,
+  "sha256": "c7f161f5d762f48c385b8430eea6f7150675116b9dd46fb8b0301a01f016771f",
+  "bones": 13,
+  "skins": 1,
+  "animations": 17,
+  "meshes": 1,
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression"
+  ],
+  "url": "../assets/studio/rig-mech-fernandotheflamingo-129-6e30a664c0/model.glb",
+  "note": "真實 GLB · Dance / Death / Hello",
+  "downloadedAt": "2026-12-31T19:02:59.939706+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/ultimate_space_pack/Mech_FernandoTheFlamingo-transformed.glb"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-sea-life-blue-linckia-starfish",
+  "safeId": "mint-sea-life-blue-linckia-starfish-1d9d15ce30",
+  "name": "Blue Linckia Starfish",
+  "cat": "動物",
+  "sub": "animal_fish",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/0a5c50277a0c2a72167b94c0af1e8cb21c54e920c6e09ef88441a00511585dea",
+  "bytes": 2033096,
+  "sha256": "b7b8a203a383fb31926a1a6bc3fa2aa6298151eb22d190a092d19a5f4465c839",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-sea-life-blue-linckia-starfish-1d9d15ce30/model.glb",
+  "note": "海洋生物 · 18,800 三角 · 1.87×0.61×1.90 m",
+  "downloadedAt": "2026-12-31T12:42:25.839559+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/0a5c50277a0c2a72167b94c0af1e8cb21c54e920c6e09ef88441a00511585dea"
+}

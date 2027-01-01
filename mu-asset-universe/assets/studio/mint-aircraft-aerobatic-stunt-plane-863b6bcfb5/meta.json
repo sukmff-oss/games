@@ -1,0 +1,21 @@
+{
+  "id": "mint-aircraft-aerobatic-stunt-plane",
+  "safeId": "mint-aircraft-aerobatic-stunt-plane-863b6bcfb5",
+  "name": "Aerobatic Stunt Plane",
+  "cat": "載具",
+  "sub": "vehicle_air",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/fb5c0dd6441956cb5f0e6b511b0e98339c59b45077d588df8dff4035b0c03bcf",
+  "bytes": 1884068,
+  "sha256": "74053b9d8bb723ddcb72c1bc065d680f8cddcf55bc5eb6953f427190d1d2cfc1",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-aircraft-aerobatic-stunt-plane-863b6bcfb5/model.glb",
+  "note": "航空器 · 19,692 三角 · 1.90×0.74×1.70 m",
+  "downloadedAt": "2026-12-31T08:29:48.756890+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/fb5c0dd6441956cb5f0e6b511b0e98339c59b45077d588df8dff4035b0c03bcf"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-robot-cat",
+  "safeId": "mint-characters-cartoon-robot-cat-e8564f3647",
+  "name": "Cartoon Robot Cat",
+  "cat": "動物",
+  "sub": "animal_wild",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/cecb8f6b1b1e3138a2a6f84e064719088efd8b6c93698914c06874fd27fe6f5d",
+  "bytes": 1616524,
+  "sha256": "3e4061e98865c871c3fcf0d370e00d3ac5a561fa6a5942bd149cf7f1e814985e",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-robot-cat-e8564f3647/model.glb",
+  "note": "角色 · 20,000 三角 · 1.23×1.91×1.25 m",
+  "downloadedAt": "2026-12-31T18:43:31.240824+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/cecb8f6b1b1e3138a2a6f84e064719088efd8b6c93698914c06874fd27fe6f5d"
+}

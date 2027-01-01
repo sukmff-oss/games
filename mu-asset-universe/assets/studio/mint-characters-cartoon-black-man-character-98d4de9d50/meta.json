@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-black-man-character",
+  "safeId": "mint-characters-cartoon-black-man-character-98d4de9d50",
+  "name": "Cartoon Black Man Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/21f6400b7c84cfd471649e35419b912c1af49069e294749e3208258343c59b60",
+  "bytes": 1292728,
+  "sha256": "7c8fb84439678ab92b05a36de182a8aea2d8e0e985756e6ae4df44354f984d7c",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-black-man-character-98d4de9d50/model.glb",
+  "note": "角色 · 18,616 三角 · 0.81×1.91×0.78 m",
+  "downloadedAt": "2027-01-01T10:18:45.804257+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/21f6400b7c84cfd471649e35419b912c1af49069e294749e3208258343c59b60"
+}

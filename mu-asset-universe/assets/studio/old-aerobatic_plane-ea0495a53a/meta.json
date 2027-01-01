@@ -1,0 +1,21 @@
+{
+  "id": "old-aerobatic_plane",
+  "safeId": "old-aerobatic_plane-ea0495a53a",
+  "name": "aerobatic plane",
+  "cat": "載具",
+  "sub": "vehicle_air",
+  "source": "Babylon.js",
+  "license": "各模型原始授權（詳見來源）",
+  "sourceUrl": "https://raw.githubusercontent.com/BabylonJS/Assets/master/meshes/aerobatic_plane.glb",
+  "bytes": 4616664,
+  "sha256": "346ffba2e6c68d5a29d1287d2e1a8a12d06b03744551feb4da65b0f64cb0890d",
+  "bones": 6,
+  "skins": 1,
+  "animations": 4,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/old-aerobatic_plane-ea0495a53a/model.glb",
+  "note": "",
+  "downloadedAt": "2026-12-31T08:30:13.454128+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/BabylonJS/Assets/master/meshes/aerobatic_plane.glb"
+}

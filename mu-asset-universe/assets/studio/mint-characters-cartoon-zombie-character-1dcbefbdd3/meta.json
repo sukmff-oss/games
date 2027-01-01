@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-zombie-character",
+  "safeId": "mint-characters-cartoon-zombie-character-1dcbefbdd3",
+  "name": "Cartoon Zombie Character",
+  "cat": "怪物",
+  "sub": "mon_demon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/f136cb892645e6fda580dca58d60ff6ac14179246c8370983c29bda28c188641",
+  "bytes": 1432164,
+  "sha256": "fda74fcf40825d10399045c7a1154b5ebe7d76bca5a7d3c27ce2983ea30daa92",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-zombie-character-1dcbefbdd3/model.glb",
+  "note": "角色 · 19,652 三角 · 1.49×1.90×0.56 m",
+  "downloadedAt": "2026-12-31T03:07:09.953749+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/f136cb892645e6fda580dca58d60ff6ac14179246c8370983c29bda28c188641"
+}

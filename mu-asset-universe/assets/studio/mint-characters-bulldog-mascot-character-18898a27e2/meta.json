@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-bulldog-mascot-character",
+  "safeId": "mint-characters-bulldog-mascot-character-18898a27e2",
+  "name": "Bulldog Mascot Character",
+  "cat": "座騎",
+  "sub": "mount_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/69cfe833984e895458b0e37b4cd5b9d34fb74fa053c675ac6cbdcf69a9d76a72",
+  "bytes": 1497732,
+  "sha256": "1208388d12ecc394d89e3df5023355503d7a084d4194a082decae6ca6828996d",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-bulldog-mascot-character-18898a27e2/model.glb",
+  "note": "角色 · 19,788 三角 · 1.25×1.88×0.96 m",
+  "downloadedAt": "2026-12-31T20:40:47.345467+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/69cfe833984e895458b0e37b4cd5b9d34fb74fa053c675ac6cbdcf69a9d76a72"
+}

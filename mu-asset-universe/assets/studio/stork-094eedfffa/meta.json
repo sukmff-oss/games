@@ -1,0 +1,21 @@
+{
+  "id": "stork",
+  "safeId": "stork-094eedfffa",
+  "name": "Stork 鷺鷥",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "Three.js examples",
+  "license": "各模型原始授權（詳見來源）",
+  "sourceUrl": "https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/models/gltf/Stork.glb",
+  "bytes": 76852,
+  "sha256": "60ca9355daaddeab33d93d6856d99c12b7ed086f989bf1a1ba288f7e96e1559b",
+  "bones": 0,
+  "skins": 0,
+  "animations": 1,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/stork-094eedfffa/model.glb",
+  "note": "真實鳥類模型，含飛行動畫",
+  "downloadedAt": "2026-12-31T12:33:28.996551+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/models/gltf/Stork.glb"
+}

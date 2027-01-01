@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-day-of-the-dead-catrina",
+  "safeId": "mint-characters-day-of-the-dead-catrina-34702b1fbf",
+  "name": "Day of the Dead Catrina",
+  "cat": "座騎",
+  "sub": "mount_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/d4ab2e2681c246cc69f1347e1d20ddd2c2dada7ca43788f5731001c8069fa161",
+  "bytes": 1852804,
+  "sha256": "6fdc0dc1992dc37fccbd55c406f716ef2bf6ae026b51af1e19811c37d8dbd5b9",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-day-of-the-dead-catrina-34702b1fbf/model.glb",
+  "note": "角色 · 19,156 三角 · 1.09×1.91×1.05 m",
+  "downloadedAt": "2027-01-01T10:47:19.887502+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/d4ab2e2681c246cc69f1347e1d20ddd2c2dada7ca43788f5731001c8069fa161"
+}

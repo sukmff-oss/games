@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-red-radish",
+  "safeId": "mint-fruits-vegetables-red-radish-b914a48e9a",
+  "name": "Red Radish",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/569f3bc0a27e932e6305d2796c483718b095192b8ef9754253263cda78bee14d",
+  "bytes": 1351676,
+  "sha256": "bb0dc094dfa2895aa5b8e41e09e66898b06b06f7fc4f9631003aa0461ff28652",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-red-radish-b914a48e9a/model.glb",
+  "note": "蔬果 · 18,576 三角 · 1.12×1.91×1.11 m",
+  "downloadedAt": "2027-01-01T08:23:11.863484+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/569f3bc0a27e932e6305d2796c483718b095192b8ef9754253263cda78bee14d"
+}

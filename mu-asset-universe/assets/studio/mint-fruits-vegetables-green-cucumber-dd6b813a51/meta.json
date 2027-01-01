@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-green-cucumber",
+  "safeId": "mint-fruits-vegetables-green-cucumber-dd6b813a51",
+  "name": "Green Cucumber",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/c3f0c90d0c2c1d8db00ffdc324a1a3ce99d1e5cfedf3fb1d75e5fda24ac93825",
+  "bytes": 1258088,
+  "sha256": "59d5c7fced2666553969705bdef21d9656e7a80c3e4ce7c30646c65155313bb7",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-green-cucumber-dd6b813a51/model.glb",
+  "note": "蔬果 · 19,750 三角 · 1.90×1.35×1.84 m",
+  "downloadedAt": "2027-01-01T08:22:22.993419+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/c3f0c90d0c2c1d8db00ffdc324a1a3ce99d1e5cfedf3fb1d75e5fda24ac93825"
+}

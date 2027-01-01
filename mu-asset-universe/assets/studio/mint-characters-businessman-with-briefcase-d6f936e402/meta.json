@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-businessman-with-briefcase",
+  "safeId": "mint-characters-businessman-with-briefcase-d6f936e402",
+  "name": "Businessman with Briefcase",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/47fa77d050afa551bccb7c00fc06a23b972c7d113a4417c2cf11e4d62a8fb4a9",
+  "bytes": 1346120,
+  "sha256": "395c27d57d1680528ac3ce62c774fc68a32673f69782b46586ad7620cffeb933",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-businessman-with-briefcase-d6f936e402/model.glb",
+  "note": "角色 · 19,528 三角 · 0.71×1.90×0.88 m",
+  "downloadedAt": "2027-01-01T10:14:53.774569+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/47fa77d050afa551bccb7c00fc06a23b972c7d113a4417c2cf11e4d62a8fb4a9"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-chibi-goblin",
+  "safeId": "mint-characters-chibi-goblin-1c4ffb92e9",
+  "name": "Chibi Goblin",
+  "cat": "動物",
+  "sub": "animal_wild",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/0a257d9c6671b0a275da162e9109671583e5407a648339d0337d5e8b18f01d56",
+  "bytes": 1287356,
+  "sha256": "3723ff1635ed6b8b89958ae1dcce2d70d3aa265856099122dc9bc401d115648c",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-chibi-goblin-1c4ffb92e9/model.glb",
+  "note": "角色 · 19,294 三角 · 1.76×1.91×1.20 m",
+  "downloadedAt": "2027-01-01T10:37:44.869330+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/0a257d9c6671b0a275da162e9109671583e5407a648339d0337d5e8b18f01d56"
+}

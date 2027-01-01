@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cute-purple-dragon",
+  "safeId": "mint-characters-cute-purple-dragon-a63608d3bf",
+  "name": "Cute Purple Dragon",
+  "cat": "怪物",
+  "sub": "mon_dragon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/4d13b695877b29754adaf9ebe424d144f2323789cc0f3e6bb263c76defd2c32c",
+  "bytes": 1350040,
+  "sha256": "11f63ada1b8e516dd44969386b001ea2fc2c71db60a075c5340dca23e9d2d890",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cute-purple-dragon-a63608d3bf/model.glb",
+  "note": "角色 · 18,572 三角 · 1.65×1.93×1.63 m",
+  "downloadedAt": "2026-12-31T03:07:53.055910+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/4d13b695877b29754adaf9ebe424d144f2323789cc0f3e6bb263c76defd2c32c"
+}

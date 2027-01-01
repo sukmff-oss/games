@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-female-airline-pilot",
+  "safeId": "mint-characters-female-airline-pilot-72614540eb",
+  "name": "Female Airline Pilot",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/118d91ef165a841deca66f7dfae02206b1031b76ce271f32c6ed6e07cfa8b908",
+  "bytes": 1354600,
+  "sha256": "4573e9ff10e05f5da167cc736d15515963668647b62cea47051028ad5d70451f",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-female-airline-pilot-72614540eb/model.glb",
+  "note": "角色 · 19,686 三角 · 0.59×1.90×0.33 m",
+  "downloadedAt": "2027-01-01T10:54:37.572017+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/118d91ef165a841deca66f7dfae02206b1031b76ce271f32c6ed6e07cfa8b908"
+}

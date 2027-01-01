@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-woman-in-sari",
+  "safeId": "mint-characters-cartoon-woman-in-sari-ea86b53f64",
+  "name": "Cartoon Woman in Sari",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/0725a371d7deb59db2c575cd739adbde1ce48f35d06ef66a3dc93be2f931de9c",
+  "bytes": 1433364,
+  "sha256": "586a5d6d36e5f2b4b27e849c165f0a03a57fdcd5b357b6af973ac45f0ff532fb",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-woman-in-sari-ea86b53f64/model.glb",
+  "note": "角色 · 19,438 三角 · 1.05×1.90×0.74 m",
+  "downloadedAt": "2027-01-01T10:32:49.878715+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/0725a371d7deb59db2c575cd739adbde1ce48f35d06ef66a3dc93be2f931de9c"
+}

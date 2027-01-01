@@ -1,0 +1,21 @@
+{
+  "id": "mint-cars-1920s-roadster-car",
+  "safeId": "mint-cars-1920s-roadster-car-f5bb860a4c",
+  "name": "1920s Roadster Car",
+  "cat": "載具",
+  "sub": "vehicle_car",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/a3120a3102f78c31399a0d65e4261e5ff3cf3a92acf13db95c2b38f0b0c72ee3",
+  "bytes": 2207284,
+  "sha256": "03721ce3a588bd16b6d79887b8d559e024f6459289f6ef6ca419394d391ca8da",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-cars-1920s-roadster-car-f5bb860a4c/model.glb",
+  "note": "汽車 · 19,504 三角 · 0.79×0.69×1.90 m",
+  "downloadedAt": "2026-12-31T20:40:50.733916+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/a3120a3102f78c31399a0d65e4261e5ff3cf3a92acf13db95c2b38f0b0c72ee3"
+}

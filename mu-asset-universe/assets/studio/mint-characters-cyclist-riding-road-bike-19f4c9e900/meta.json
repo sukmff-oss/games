@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cyclist-riding-road-bike",
+  "safeId": "mint-characters-cyclist-riding-road-bike-19f4c9e900",
+  "name": "Cyclist Riding Road Bike",
+  "cat": "載具",
+  "sub": "vehicle_car",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/120d7900c673a58c6f771dd283dc0255c4b60189a8e82d38d20e712c64ec3ce6",
+  "bytes": 1516872,
+  "sha256": "ee5e30278ebd4c07b01c19ed782251a99f6e2b9d12b16feadb7fd185aa8c42bd",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cyclist-riding-road-bike-19f4c9e900/model.glb",
+  "note": "角色 · 18,468 三角 · 0.62×1.76×1.90 m",
+  "downloadedAt": "2026-12-31T08:32:22.516191+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/120d7900c673a58c6f771dd283dc0255c4b60189a8e82d38d20e712c64ec3ce6"
+}

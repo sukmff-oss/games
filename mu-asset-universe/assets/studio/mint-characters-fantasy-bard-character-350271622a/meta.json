@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-fantasy-bard-character",
+  "safeId": "mint-characters-fantasy-bard-character-350271622a",
+  "name": "Fantasy Bard Character",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/e72a164a78ea2e1ba846d3044d016b4478b0cf8953a0aa542d704314598c0422",
+  "bytes": 1344064,
+  "sha256": "2922a13f6a86133e396a75a5af9154bb1f74946f678846883a3877d069517767",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-fantasy-bard-character-350271622a/model.glb",
+  "note": "角色 · 18,790 三角 · 1.06×1.91×0.80 m",
+  "downloadedAt": "2027-01-01T10:52:12.545148+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/e72a164a78ea2e1ba846d3044d016b4478b0cf8953a0aa542d704314598c0422"
+}

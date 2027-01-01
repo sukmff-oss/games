@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-asian-boy",
+  "safeId": "mint-characters-asian-boy-85495a6183",
+  "name": "Asian Boy",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/44bada820f2eda007b26b3d157d4b38e2ce1ae3380ef06e2bca61e3f33f81a13",
+  "bytes": 1435796,
+  "sha256": "4aab198b493fc7590372ef3d0f920fc801741e644a7c8a8499ebdfbdef90a051",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-asian-boy-85495a6183/model.glb",
+  "note": "角色 · 19,132 三角 · 0.70×1.90×0.39 m",
+  "downloadedAt": "2027-01-01T10:01:23.240670+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/44bada820f2eda007b26b3d157d4b38e2ce1ae3380ef06e2bca61e3f33f81a13"
+}

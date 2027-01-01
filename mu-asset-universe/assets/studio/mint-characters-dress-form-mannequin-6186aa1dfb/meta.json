@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-dress-form-mannequin",
+  "safeId": "mint-characters-dress-form-mannequin-6186aa1dfb",
+  "name": "Dress Form Mannequin",
+  "cat": "裝備",
+  "sub": "equip_cloth",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/b02ef385e030efbd98472c2854c1e9161301244fa28e017430fddfd551d82f43",
+  "bytes": 1392824,
+  "sha256": "dde09be5e94b1d950a8b019cdc3b948d140125a7378140d44f24e94c5e56fc38",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-dress-form-mannequin-6186aa1dfb/model.glb",
+  "note": "角色 · 19,054 三角 · 0.49×1.91×0.53 m",
+  "downloadedAt": "2027-01-01T10:48:49.746404+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/b02ef385e030efbd98472c2854c1e9161301244fa28e017430fddfd551d82f43"
+}

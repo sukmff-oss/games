@@ -1,0 +1,21 @@
+{
+  "id": "mint-dinosaurs-cartoon-spinosaurus",
+  "safeId": "mint-dinosaurs-cartoon-spinosaurus-a1efa1fe0a",
+  "name": "Cartoon Spinosaurus",
+  "cat": "BOSS",
+  "sub": "boss_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/ecfba4005fae8fdbc768ab96448a64512c927cd5265baf041d4d76d9a8261977",
+  "bytes": 1339504,
+  "sha256": "d488da38495cb289a0b24f65153aeaa030cd5e14ddc719053358483750b72247",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-dinosaurs-cartoon-spinosaurus-a1efa1fe0a/model.glb",
+  "note": "恐龍 · 19,456 三角 · 1.15×1.73×1.91 m",
+  "downloadedAt": "2026-12-31T10:19:51.427047+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/ecfba4005fae8fdbc768ab96448a64512c927cd5265baf041d4d76d9a8261977"
+}

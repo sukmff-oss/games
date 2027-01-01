@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-cartoon-bird",
+  "safeId": "mint-birds-cartoon-bird-e4d705f85d",
+  "name": "Cartoon Bird",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/203579bd6577f4f4278af4d30cd04314b288829981093fde473e0b259f584e47",
+  "bytes": 1280108,
+  "sha256": "a638731a68434f59d393d23addb7e048c3c17f068f055530bba6d6ae74b317cd",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-cartoon-bird-e4d705f85d/model.glb",
+  "note": "鳥類 · 19,926 三角 · 1.74×1.91×1.62 m",
+  "downloadedAt": "2027-01-01T11:21:25.008841+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/203579bd6577f4f4278af4d30cd04314b288829981093fde473e0b259f584e47"
+}

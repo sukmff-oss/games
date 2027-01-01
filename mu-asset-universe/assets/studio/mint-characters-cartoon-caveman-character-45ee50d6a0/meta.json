@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-caveman-character",
+  "safeId": "mint-characters-cartoon-caveman-character-45ee50d6a0",
+  "name": "Cartoon Caveman Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/93f21b3d0fec0bfb98ed71fd6f5b5c31c7e7d796b9838714cd9c3defa52ec9e5",
+  "bytes": 1234824,
+  "sha256": "8e191bdad17d0274daede8dce68b41fd572e4412cdf11c4377171d70521b3086",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-caveman-character-45ee50d6a0/model.glb",
+  "note": "角色 · 19,076 三角 · 1.42×1.90×1.08 m",
+  "downloadedAt": "2027-01-01T10:19:57.082376+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/93f21b3d0fec0bfb98ed71fd6f5b5c31c7e7d796b9838714cd9c3defa52ec9e5"
+}

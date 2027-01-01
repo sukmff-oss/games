@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-green-pear",
+  "safeId": "mint-fruits-vegetables-green-pear-00fda1833e",
+  "name": "Green Pear",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/d4cd4eebe180b46617f9e511470f853bba79cca96eee22fe690cb7c04ae1a7e5",
+  "bytes": 1226608,
+  "sha256": "0307db81fd74484623775c35b0874b7cce474ff2fc79c29551eb1183414557f3",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-green-pear-00fda1833e/model.glb",
+  "note": "蔬果 · 19,420 三角 · 1.28×1.90×1.28 m",
+  "downloadedAt": "2027-01-01T08:22:29.518351+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/d4cd4eebe180b46617f9e511470f853bba79cca96eee22fe690cb7c04ae1a7e5"
+}

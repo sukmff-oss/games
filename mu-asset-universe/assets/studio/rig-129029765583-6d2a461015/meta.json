@@ -1,0 +1,21 @@
+{
+  "id": "rig-129029765583",
+  "safeId": "rig-129029765583-6d2a461015",
+  "name": "Character Gun",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "Quaternius",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/platformer_game_pack/Character_Gun.glb",
+  "bytes": 506872,
+  "sha256": "933f6b08f657d47f0a03fd2320e471ac173156178c7c290d8f99f9d697a5d959",
+  "bones": 29,
+  "skins": 4,
+  "animations": 18,
+  "meshes": 5,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-129029765583-6d2a461015/model.glb",
+  "note": "Quaternius 動畫包 · CC0 · 🦴 骨骼綁定（116 根骨骼） · 🎬 18 組動畫",
+  "downloadedAt": "2026-12-31T12:29:35.955779+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/platformer_game_pack/Character_Gun.glb"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-dinosaurs-low-poly-triceratops",
+  "safeId": "mint-dinosaurs-low-poly-triceratops-d8d567f957",
+  "name": "Low Poly Triceratops",
+  "cat": "動物",
+  "sub": "animal_wild",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/5b1708b1c485cf60d0c7ada282ea23399ff7853b33da56e5949dd64a78ad6d75",
+  "bytes": 1199284,
+  "sha256": "bda7d87bc1c65ef5d9c6446d86675793ebabb9ed3113c5ae89d8983a46417730",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-dinosaurs-low-poly-triceratops-d8d567f957/model.glb",
+  "note": "恐龍 · 18,734 三角 · 0.81×1.16×1.88 m",
+  "downloadedAt": "2027-01-01T11:38:48.895861+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/5b1708b1c485cf60d0c7ada282ea23399ff7853b33da56e5949dd64a78ad6d75"
+}

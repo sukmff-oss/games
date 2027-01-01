@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-cartoon-orange",
+  "safeId": "mint-fruits-vegetables-cartoon-orange-216ae86525",
+  "name": "Cartoon Orange",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/2ca76946e04ee5cc288de5490c04de8d8bd5fd1f5dd69126dc7977cc38baeb33",
+  "bytes": 989944,
+  "sha256": "1b938cb45f1cdcd4e20e84d4c33056224037816712d56df7dff6d7ba033abbcd",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-cartoon-orange-216ae86525/model.glb",
+  "note": "蔬果 · 19,336 三角 · 1.80×1.90×1.80 m",
+  "downloadedAt": "2026-12-31T12:49:38.428550+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/2ca76946e04ee5cc288de5490c04de8d8bd5fd1f5dd69126dc7977cc38baeb33"
+}

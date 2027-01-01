@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-soldier-character",
+  "safeId": "mint-characters-cartoon-soldier-character-7fa5eb8873",
+  "name": "Cartoon Soldier Character",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/8fff0ceb4f0a09edae523cf3e9b694a3c801da7b41a4a8c3c7473ac1081e8aba",
+  "bytes": 1391624,
+  "sha256": "75884c3317903cbcbde77b524374b8e489bd6c784aac120b6e6bef30f792dbdd",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-soldier-character-7fa5eb8873/model.glb",
+  "note": "角色 · 18,644 三角 · 1.09×1.90×0.94 m",
+  "downloadedAt": "2027-01-01T10:30:19.441680+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/8fff0ceb4f0a09edae523cf3e9b694a3c801da7b41a4a8c3c7473ac1081e8aba"
+}

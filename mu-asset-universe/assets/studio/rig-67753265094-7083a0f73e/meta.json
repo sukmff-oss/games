@@ -1,0 +1,21 @@
+{
+  "id": "rig-67753265094",
+  "safeId": "rig-67753265094-7083a0f73e",
+  "name": "Suit Female",
+  "cat": "怪物",
+  "sub": "mon_beast",
+  "source": "Yametech12/ghostname-3d-assets",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/Yametech12/ghostname-3d-assets/HEAD/models/Suit_Female.glb",
+  "bytes": 1279688,
+  "sha256": "b9a78202de6127389f6c146f8c935c2070d344406162a13a1e249533b3bc72a1",
+  "bones": 23,
+  "skins": 1,
+  "animations": 17,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-67753265094-7083a0f73e/model.glb",
+  "note": "GitHub 開源模型庫 · 🦴 骨骼綁定（23 根骨骼） · 🎬 17 組動畫",
+  "downloadedAt": "2026-12-31T09:43:05.283579+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/Yametech12/ghostname-3d-assets/HEAD/models/Suit_Female.glb"
+}

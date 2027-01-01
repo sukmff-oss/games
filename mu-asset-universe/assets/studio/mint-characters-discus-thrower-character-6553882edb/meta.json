@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-discus-thrower-character",
+  "safeId": "mint-characters-discus-thrower-character-6553882edb",
+  "name": "Discus Thrower Character",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/d0ea9aa74694ff1cfd8a4e02c823ce8e25c0b3673426ac028b092e52ac63d2a5",
+  "bytes": 1378644,
+  "sha256": "ba10262c9b5e2ad57b5c5305c7e2d35c37c67ce120122172689c20c195a6f753",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-discus-thrower-character-6553882edb/model.glb",
+  "note": "角色 · 19,198 三角 · 1.74×1.89×1.24 m",
+  "downloadedAt": "2027-01-01T10:48:22.929707+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/d0ea9aa74694ff1cfd8a4e02c823ce8e25c0b3673426ac028b092e52ac63d2a5"
+}

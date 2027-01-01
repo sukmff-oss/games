@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-child-in-yellow-raincoat",
+  "safeId": "mint-characters-child-in-yellow-raincoat-96aa504bb7",
+  "name": "Child in Yellow Raincoat",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/f31e612925cbb28b25132d16adeaca76ac2c1fe3f788fefe5329460d73f17a6c",
+  "bytes": 1335048,
+  "sha256": "ca3802eccbe10203a44784e7d151cf8ab6583e99b23819cef912b36366987d75",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-child-in-yellow-raincoat-96aa504bb7/model.glb",
+  "note": "角色 · 19,282 三角 · 0.83×1.90×0.53 m",
+  "downloadedAt": "2027-01-01T10:39:27.785869+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/f31e612925cbb28b25132d16adeaca76ac2c1fe3f788fefe5329460d73f17a6c"
+}

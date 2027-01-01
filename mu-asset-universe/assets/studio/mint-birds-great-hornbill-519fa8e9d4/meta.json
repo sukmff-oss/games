@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-great-hornbill",
+  "safeId": "mint-birds-great-hornbill-519fa8e9d4",
+  "name": "Hornbill",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/f3973ea24cc39a56f7c060ddf70a47ce1a7adcaaca4f3db6ab236d512de909a0",
+  "bytes": 1591404,
+  "sha256": "13db07a620d63b3486ed5b827b6d992ef4d88dac09ca296a597ecc4f9771ea06",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-great-hornbill-519fa8e9d4/model.glb",
+  "note": "鳥類 · 19,998 三角 · 0.56×1.89×1.89 m",
+  "downloadedAt": "2027-01-01T11:23:41.112802+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/f3973ea24cc39a56f7c060ddf70a47ce1a7adcaaca4f3db6ab236d512de909a0"
+}

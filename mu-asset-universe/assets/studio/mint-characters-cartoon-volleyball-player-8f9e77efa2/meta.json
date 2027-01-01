@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-volleyball-player",
+  "safeId": "mint-characters-cartoon-volleyball-player-8f9e77efa2",
+  "name": "Cartoon Volleyball Player",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/b89678aecc51220f89deac2d1ef8a56695648f5b7b826d65c8b9bf2fbac4cdee",
+  "bytes": 1318912,
+  "sha256": "485867b1ab4fb397f8f1951c8b5a86a8ded446d3b5ba5f74b3ce959a3e37e00d",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-volleyball-player-8f9e77efa2/model.glb",
+  "note": "角色 · 18,818 三角 · 0.67×1.90×0.54 m",
+  "downloadedAt": "2027-01-01T10:32:17.359697+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/b89678aecc51220f89deac2d1ef8a56695648f5b7b826d65c8b9bf2fbac4cdee"
+}

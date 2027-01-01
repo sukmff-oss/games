@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-cartoon-duckling",
+  "safeId": "mint-birds-cartoon-duckling-65ae04aa46",
+  "name": "Cartoon Duckling",
+  "cat": "動物",
+  "sub": "animal_wild",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/46e1e0e635f8a5096cbe1b74f1e8418b072cd5b732c6f3543ed0fadd04cfa35d",
+  "bytes": 1214048,
+  "sha256": "7a98f837fef57bf2a03a761bc704a717673504dced1191ef1d814dbe6281f492",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-cartoon-duckling-65ae04aa46/model.glb",
+  "note": "鳥類 · 19,018 三角 · 1.50×1.84×1.90 m",
+  "downloadedAt": "2027-01-01T11:21:44.074544+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/46e1e0e635f8a5096cbe1b74f1e8418b072cd5b732c6f3543ed0fadd04cfa35d"
+}

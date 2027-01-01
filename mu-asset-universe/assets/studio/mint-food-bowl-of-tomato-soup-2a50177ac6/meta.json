@@ -1,0 +1,21 @@
+{
+  "id": "mint-food-bowl-of-tomato-soup",
+  "safeId": "mint-food-bowl-of-tomato-soup-2a50177ac6",
+  "name": "Bowl of Tomato Soup",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/d159d28dca2ecc02d6a8c0e7a42b285854295f59e92340154414ef772bb8daad",
+  "bytes": 1194656,
+  "sha256": "9f5bfbc246e99ca535b862102eb18bf3ee3a0ab3ae02be9e60e1a9de7bca95fc",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-food-bowl-of-tomato-soup-2a50177ac6/model.glb",
+  "note": "食物 · 19,386 三角 · 1.90×1.05×1.90 m",
+  "downloadedAt": "2026-12-31T12:48:42.140358+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/d159d28dca2ecc02d6a8c0e7a42b285854295f59e92340154414ef772bb8daad"
+}

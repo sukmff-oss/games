@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cute-pink-robot",
+  "safeId": "mint-characters-cute-pink-robot-2e40fddb2d",
+  "name": "Cute Pink Robot",
+  "cat": "BOSS",
+  "sub": "boss_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/7e36ce04bdc6378bab0eaee561a4885b29bbefd148324bc90fc8671c49f4663b",
+  "bytes": 1362004,
+  "sha256": "d162f541063be5bde161354722c95bf3657f717c26b5cf50dad7d206af611163",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cute-pink-robot-2e40fddb2d/model.glb",
+  "note": "角色 · 19,414 三角 · 1.46×1.90×1.11 m",
+  "downloadedAt": "2026-12-31T10:19:40.230352+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/7e36ce04bdc6378bab0eaee561a4885b29bbefd148324bc90fc8671c49f4663b"
+}

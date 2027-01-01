@@ -1,0 +1,21 @@
+{
+  "id": "mint-insects-cartoon-mosquito",
+  "safeId": "mint-insects-cartoon-mosquito-75fd8e7004",
+  "name": "Cartoon Mosquito",
+  "cat": "動物",
+  "sub": "animal_insect",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/d9a2abae923338301e41410d8dc6b3f9974a9ea116d8398336a64cca23c1c8ce",
+  "bytes": 1346988,
+  "sha256": "3f8aeefa3288c647c274779750ba0121569f084e2bc8b786633297f4c602a17b",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-insects-cartoon-mosquito-75fd8e7004/model.glb",
+  "note": "昆蟲 · 19,034 三角 · 1.59×1.78×1.90 m",
+  "downloadedAt": "2026-12-31T12:43:36.282784+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/d9a2abae923338301e41410d8dc6b3f9974a9ea116d8398336a64cca23c1c8ce"
+}

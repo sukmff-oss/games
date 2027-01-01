@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-scarlet-macaw",
+  "safeId": "mint-birds-scarlet-macaw-bd88d57285",
+  "name": "Scarlet Macaw",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/ce4a53a2fed1e7eef022d8711be85c5e95858c81bd41c02543d0f229d064bfc7",
+  "bytes": 1505136,
+  "sha256": "e52b3af58eb5a8ea7f4b90c56c22ddedfefa301e820380ce797e31212616d612",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-scarlet-macaw-bd88d57285/model.glb",
+  "note": "鳥類 · 19,700 三角 · 0.62×1.90×1.59 m",
+  "downloadedAt": "2027-01-01T11:25:31.679509+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/ce4a53a2fed1e7eef022d8711be85c5e95858c81bd41c02543d0f229d064bfc7"
+}

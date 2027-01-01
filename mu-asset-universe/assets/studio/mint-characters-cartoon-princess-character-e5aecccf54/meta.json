@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-princess-character",
+  "safeId": "mint-characters-cartoon-princess-character-e5aecccf54",
+  "name": "Cartoon Princess Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/88c1e9d24434157d977f91989e5386aece08102064c459f0a6d8dd3a75ae89df",
+  "bytes": 1294524,
+  "sha256": "3870399794228f4e304205cf6417fc9059d23c809b9d18a2532ad49f2542687b",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-princess-character-e5aecccf54/model.glb",
+  "note": "角色 · 18,632 三角 · 1.19×1.90×1.14 m",
+  "downloadedAt": "2027-01-01T10:28:33.733103+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/88c1e9d24434157d977f91989e5386aece08102064c459f0a6d8dd3a75ae89df"
+}

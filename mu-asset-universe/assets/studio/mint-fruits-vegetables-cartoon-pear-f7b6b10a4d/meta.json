@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-cartoon-pear",
+  "safeId": "mint-fruits-vegetables-cartoon-pear-f7b6b10a4d",
+  "name": "Cartoon Pear",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/7c61b2fb23737e05a61ee4a8c57a11e6db28bb71cb3d1b953b3ac32bcabee418",
+  "bytes": 1157504,
+  "sha256": "e6ae3a81946c366bb227a04d6559f3e121269828f183927cc7489dc37e4beb10",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-cartoon-pear-f7b6b10a4d/model.glb",
+  "note": "蔬果 · 19,176 三角 · 1.34×1.88×1.34 m",
+  "downloadedAt": "2026-12-31T12:49:38.502551+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/7c61b2fb23737e05a61ee4a8c57a11e6db28bb71cb3d1b953b3ac32bcabee418"
+}

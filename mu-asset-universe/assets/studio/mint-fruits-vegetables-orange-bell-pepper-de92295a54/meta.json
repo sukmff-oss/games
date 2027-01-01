@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-orange-bell-pepper",
+  "safeId": "mint-fruits-vegetables-orange-bell-pepper-de92295a54",
+  "name": "Orange Bell Pepper",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/97ff2c220b571fc360082ed4114a294616246b7ca41652088ffac14ba349e1d2",
+  "bytes": 1056668,
+  "sha256": "258ba94734c52ebca55f7a35e7b7de6f4d235ef86caad45162ca568279f81e0f",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-orange-bell-pepper-de92295a54/model.glb",
+  "note": "蔬果 · 19,130 三角 · 1.59×1.91×1.47 m",
+  "downloadedAt": "2027-01-01T08:22:41.854808+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/97ff2c220b571fc360082ed4114a294616246b7ca41652088ffac14ba349e1d2"
+}

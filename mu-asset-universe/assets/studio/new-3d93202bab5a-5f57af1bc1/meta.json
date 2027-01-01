@@ -1,0 +1,21 @@
+{
+  "id": "new-3d93202bab5a",
+  "safeId": "new-3d93202bab5a-5f57af1bc1",
+  "name": "banana plant",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "PandhuWibowo/asia-3d-assets",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/banana_plant/banana_plant.glb",
+  "bytes": 910016,
+  "sha256": "8cec7cb4aa3e31a6892d4e53c8b23f5228e4def2e62e0a748decec9c3b1fee31",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/new-3d93202bab5a-5f57af1bc1/model.glb",
+  "note": "11,044 三角面",
+  "downloadedAt": "2027-01-01T08:28:43.598898+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/main/assets/nature/banana_plant/banana_plant.glb"
+}

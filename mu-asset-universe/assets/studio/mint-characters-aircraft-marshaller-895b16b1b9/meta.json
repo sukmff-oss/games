@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-aircraft-marshaller",
+  "safeId": "mint-characters-aircraft-marshaller-895b16b1b9",
+  "name": "Aircraft Marshaller",
+  "cat": "載具",
+  "sub": "vehicle_air",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/f3000e88507260cc5c7eed817dde916f84110774480c0eeff7ea38b66992714e",
+  "bytes": 1278860,
+  "sha256": "b41375c230905a235d2789676ed5cb6e56556e365130a4f90ca254dbc410de96",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-aircraft-marshaller-895b16b1b9/model.glb",
+  "note": "角色 · 18,644 三角 · 1.04×1.90×0.34 m",
+  "downloadedAt": "2026-12-31T08:33:10.919576+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/f3000e88507260cc5c7eed817dde916f84110774480c0eeff7ea38b66992714e"
+}

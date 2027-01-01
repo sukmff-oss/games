@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-female-runner-athlete",
+  "safeId": "mint-characters-female-runner-athlete-be48979473",
+  "name": "Female Runner Athlete",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/7c12b0a8aeec14f9b10d3e9a3fecf889836bdec07663749328e34e38085d545e",
+  "bytes": 1293020,
+  "sha256": "1f36a8d619c99825b076f8f75b44e15d171aa5892fc13e248326d27952f87874",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-female-runner-athlete-be48979473/model.glb",
+  "note": "角色 · 19,890 三角 · 0.61×1.91×0.35 m",
+  "downloadedAt": "2027-01-01T10:59:33.687659+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/7c12b0a8aeec14f9b10d3e9a3fecf889836bdec07663749328e34e38085d545e"
+}

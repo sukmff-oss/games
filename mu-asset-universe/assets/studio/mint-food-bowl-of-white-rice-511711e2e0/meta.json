@@ -1,0 +1,21 @@
+{
+  "id": "mint-food-bowl-of-white-rice",
+  "safeId": "mint-food-bowl-of-white-rice-511711e2e0",
+  "name": "Bowl of White Rice",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/974a295b2e272359ad6eded771df86b7cc8794b8f26568070af1429d88d2bd52",
+  "bytes": 1307624,
+  "sha256": "8599184e5ca60f16f5df07dcc46c24deb7e13a3fbfe5711f00ea29b9dbab6700",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-food-bowl-of-white-rice-511711e2e0/model.glb",
+  "note": "食物 · 19,656 三角 · 1.90×1.35×1.81 m",
+  "downloadedAt": "2026-12-31T12:48:46.396205+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/974a295b2e272359ad6eded771df86b7cc8794b8f26568070af1429d88d2bd52"
+}

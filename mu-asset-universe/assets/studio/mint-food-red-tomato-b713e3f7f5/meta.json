@@ -1,0 +1,21 @@
+{
+  "id": "mint-food-red-tomato",
+  "safeId": "mint-food-red-tomato-b713e3f7f5",
+  "name": "Red Tomato",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/16a23cd09ac82a6bed7c125baa625062859f684340a0cb9769e7f83b93a93863",
+  "bytes": 1114544,
+  "sha256": "200c4e8fafae1449abd15624c4f6025ae1bd440bf8bc3107a6bb9832fb8faf89",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-food-red-tomato-b713e3f7f5/model.glb",
+  "note": "食物 · 19,904 三角 · 1.90×1.71×1.90 m",
+  "downloadedAt": "2026-12-31T12:49:22.537023+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/16a23cd09ac82a6bed7c125baa625062859f684340a0cb9769e7f83b93a93863"
+}

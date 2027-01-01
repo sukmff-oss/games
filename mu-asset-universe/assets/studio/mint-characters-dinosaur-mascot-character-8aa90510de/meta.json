@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-dinosaur-mascot-character",
+  "safeId": "mint-characters-dinosaur-mascot-character-8aa90510de",
+  "name": "Dinosaur Mascot Character",
+  "cat": "動物",
+  "sub": "animal_wild",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/8ee0d27f702ddb1cc320f0e51738552877b1655fe6d53b35fce36bf79e26658a",
+  "bytes": 1424112,
+  "sha256": "8011a35437def2753b1cce5b5d2fc4ee9847e4053cf307f07fc2e400bbfd4b7b",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-dinosaur-mascot-character-8aa90510de/model.glb",
+  "note": "角色 · 19,748 三角 · 1.10×1.90×1.82 m",
+  "downloadedAt": "2027-01-01T10:48:13.284290+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/8ee0d27f702ddb1cc320f0e51738552877b1655fe6d53b35fce36bf79e26658a"
+}

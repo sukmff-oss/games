@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-chibi-alien",
+  "safeId": "mint-characters-chibi-alien-e85b16c06d",
+  "name": "Chibi Alien",
+  "cat": "怪物",
+  "sub": "mon_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/2bc710d1e8419bc01e0a5bbf6aa59b4b767a5e486b58776de81f7ae94b16e19e",
+  "bytes": 1529836,
+  "sha256": "6836cd0e2c03085b6ec83cdb88e4e9cfb6fc25da50d9dd01cf46193b7e045278",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-chibi-alien-e85b16c06d/model.glb",
+  "note": "角色 · 19,614 三角 · 1.21×1.90×1.07 m",
+  "downloadedAt": "2026-12-31T03:07:09.887237+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/2bc710d1e8419bc01e0a5bbf6aa59b4b767a5e486b58776de81f7ae94b16e19e"
+}

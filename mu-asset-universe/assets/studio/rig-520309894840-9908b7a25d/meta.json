@@ -1,0 +1,21 @@
+{
+  "id": "rig-520309894840",
+  "safeId": "rig-520309894840-9908b7a25d",
+  "name": "CesiumMan 行走人物",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "Khronos glTF Sample Assets",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/HEAD/Models/CesiumMan/glTF-Binary/CesiumMan.glb",
+  "bytes": 438044,
+  "sha256": "b7001eaeea8254bd44773bcd247e78696d94169388fbb2a1800fc69434e777d9",
+  "bones": 19,
+  "skins": 1,
+  "animations": 1,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-520309894840-9908b7a25d/model.glb",
+  "note": "GitHub 開源模型庫 · 🦴 骨骼綁定（19 根骨骼） · 🎬 1 組動畫",
+  "downloadedAt": "2026-12-31T12:29:09.798832+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/HEAD/Models/CesiumMan/glTF-Binary/CesiumMan.glb"
+}

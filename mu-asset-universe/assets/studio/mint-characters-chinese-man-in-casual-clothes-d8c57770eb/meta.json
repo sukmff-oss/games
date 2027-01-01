@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-chinese-man-in-casual-clothes",
+  "safeId": "mint-characters-chinese-man-in-casual-clothes-d8c57770eb",
+  "name": "Chinese Man in Casual Clothes",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/bf64c366db4903d8e9fdb46ba7e50030e5322bedcc2dcd9a17e53017cbec9251",
+  "bytes": 1401500,
+  "sha256": "d67318e11e84b05ebd40beb4dab1706899a96113da411dbb7e8f3a0b7d2d1cff",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-chinese-man-in-casual-clothes-d8c57770eb/model.glb",
+  "note": "角色 · 18,708 三角 · 0.68×1.90×0.38 m",
+  "downloadedAt": "2027-01-01T10:39:55.290914+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/bf64c366db4903d8e9fdb46ba7e50030e5322bedcc2dcd9a17e53017cbec9251"
+}

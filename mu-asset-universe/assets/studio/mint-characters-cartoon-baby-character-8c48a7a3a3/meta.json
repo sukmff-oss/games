@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-baby-character",
+  "safeId": "mint-characters-cartoon-baby-character-8c48a7a3a3",
+  "name": "Cartoon Baby Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/1b63389d4ecdb5b88f4c492e8a9a7f5e9bea65c17e0632ef5afde686452eb9eb",
+  "bytes": 1352116,
+  "sha256": "a0fd50e6a4900a17b5fa115e4a548166365e2d985555678b78832b33896b63aa",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-baby-character-8c48a7a3a3/model.glb",
+  "note": "角色 · 19,230 三角 · 1.19×1.90×1.10 m",
+  "downloadedAt": "2027-01-01T10:17:53.203625+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/1b63389d4ecdb5b88f4c492e8a9a7f5e9bea65c17e0632ef5afde686452eb9eb"
+}

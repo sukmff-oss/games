@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-egyptian-man-in-galabeya",
+  "safeId": "mint-characters-egyptian-man-in-galabeya-9bf920a0f3",
+  "name": "Egyptian Man in Galabeya",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/ad301e002c734e1b9c06474eb55fda1e8b7c49e44ff540ae5948c510aa722be3",
+  "bytes": 1298728,
+  "sha256": "b6f248eee2f27d2d7be73676788a4317164a5f7b36bc281925a76d5f7169795d",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-egyptian-man-in-galabeya-9bf920a0f3/model.glb",
+  "note": "角色 · 19,898 三角 · 0.60×1.91×0.52 m",
+  "downloadedAt": "2027-01-01T10:49:43.145565+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/ad301e002c734e1b9c06474eb55fda1e8b7c49e44ff540ae5948c510aa722be3"
+}

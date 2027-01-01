@@ -1,0 +1,21 @@
+{
+  "id": "mint-dinosaurs-cartoon-parasaurolophus",
+  "safeId": "mint-dinosaurs-cartoon-parasaurolophus-8189a129f2",
+  "name": "Cartoon Parasaurolophus",
+  "cat": "動物",
+  "sub": "animal_wild",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/542c7f02822d10cd2cb3ca6f9fefb97a90c7ab7a8d93820c6ba5f23a489c37ed",
+  "bytes": 1169896,
+  "sha256": "19589a8f4516c458b6c6b570205d4d32d222cb3b636b3694845cf903dbb3579c",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-dinosaurs-cartoon-parasaurolophus-8189a129f2/model.glb",
+  "note": "恐龍 · 19,028 三角 · 0.96×1.80×1.89 m",
+  "downloadedAt": "2027-01-01T11:31:22.718496+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/542c7f02822d10cd2cb3ca6f9fefb97a90c7ab7a8d93820c6ba5f23a489c37ed"
+}

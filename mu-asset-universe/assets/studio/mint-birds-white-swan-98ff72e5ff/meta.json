@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-white-swan",
+  "safeId": "mint-birds-white-swan-98ff72e5ff",
+  "name": "White Swan",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/6d0384ae7cf89f01b184964132d3f1c89f86545b1a51cfa57aca1b387c6a7e68",
+  "bytes": 1278216,
+  "sha256": "35d26a4c96ee71c2108a2ab6b1caca8b9d7cbe994d43651a8656b03974407585",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-white-swan-98ff72e5ff/model.glb",
+  "note": "鳥類 · 19,698 三角 · 1.08×1.67×1.90 m",
+  "downloadedAt": "2027-01-01T11:26:36.191134+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/6d0384ae7cf89f01b184964132d3f1c89f86545b1a51cfa57aca1b387c6a7e68"
+}

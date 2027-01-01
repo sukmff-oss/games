@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-downhill-ski-racer",
+  "safeId": "mint-characters-downhill-ski-racer-d768ee5d57",
+  "name": "Downhill Ski Racer",
+  "cat": "人物",
+  "sub": "human_racer",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/e1f4a085317477a9123512b55c8ff7187e9cf225dd99f5a70f7d5867877c5e75",
+  "bytes": 1711916,
+  "sha256": "59a57873e04f0fe97947fd93b66f5e3d974552950057bbea8179ac5b856e7372",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-downhill-ski-racer-d768ee5d57/model.glb",
+  "note": "角色 · 19,930 三角 · 0.71×1.90×1.80 m",
+  "downloadedAt": "2027-01-01T10:48:38.895700+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/e1f4a085317477a9123512b55c8ff7187e9cf225dd99f5a70f7d5867877c5e75"
+}

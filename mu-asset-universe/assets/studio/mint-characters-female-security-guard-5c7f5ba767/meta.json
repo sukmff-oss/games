@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-female-security-guard",
+  "safeId": "mint-characters-female-security-guard-5c7f5ba767",
+  "name": "Female Security Guard",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/4042ec26f848587245aa179dcede111121003b8b59aa631f40737b044267cb0c",
+  "bytes": 1293156,
+  "sha256": "9df6c51d1ebc0310b08172bb2bdf25ea5bc3167679986a9947204b0c9112fe8e",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-female-security-guard-5c7f5ba767/model.glb",
+  "note": "角色 · 19,788 三角 · 0.62×1.90×0.40 m",
+  "downloadedAt": "2027-01-01T11:00:02.608570+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/4042ec26f848587245aa179dcede111121003b8b59aa631f40737b044267cb0c"
+}

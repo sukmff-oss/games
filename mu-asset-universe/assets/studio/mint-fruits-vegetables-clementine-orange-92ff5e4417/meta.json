@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-clementine-orange",
+  "safeId": "mint-fruits-vegetables-clementine-orange-92ff5e4417",
+  "name": "Clementine Orange",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/c746010cd10081996ce55d0583fe5e5e78488357e2cea61724a08651f915fb54",
+  "bytes": 1489820,
+  "sha256": "4f34c413b0869069830616f55914ef5f32946c71c944d3c50fb7bc0ed446abdb",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-clementine-orange-92ff5e4417/model.glb",
+  "note": "蔬果 · 19,448 三角 · 1.90×1.35×1.51 m",
+  "downloadedAt": "2027-01-01T08:22:02.582007+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/c746010cd10081996ce55d0583fe5e5e78488357e2cea61724a08651f915fb54"
+}

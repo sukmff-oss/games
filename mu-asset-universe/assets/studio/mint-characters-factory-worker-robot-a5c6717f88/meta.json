@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-factory-worker-robot",
+  "safeId": "mint-characters-factory-worker-robot-a5c6717f88",
+  "name": "Factory Worker Robot",
+  "cat": "環境",
+  "sub": "env_nature",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/b22e3d188c045174ba65baa28edc86bd76d341bd129aae72941820568e716b7f",
+  "bytes": 3022332,
+  "sha256": "6190e9eae0a90b3e172b36840a83b06855b956a7a5a1883d48c91de7c89f2772",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-factory-worker-robot-a5c6717f88/model.glb",
+  "note": "角色 · 18,768 三角 · 1.65×1.89×1.36 m",
+  "downloadedAt": "2026-12-31T18:47:12.066333+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/b22e3d188c045174ba65baa28edc86bd76d341bd129aae72941820568e716b7f"
+}

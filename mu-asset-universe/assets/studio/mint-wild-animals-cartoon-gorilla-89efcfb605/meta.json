@@ -1,0 +1,21 @@
+{
+  "id": "mint-wild-animals-cartoon-gorilla",
+  "safeId": "mint-wild-animals-cartoon-gorilla-89efcfb605",
+  "name": "Cartoon Gorilla",
+  "cat": "BOSS",
+  "sub": "boss_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/f727ebfb425d3d1fcdb39573b826bae69a9359a49ce5c2e3b0c77b3f677972fc",
+  "bytes": 1159540,
+  "sha256": "68496e4678b32d0c8360665aabdad8e2b316fe0edf49a2bd0fa946f4611c1c06",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-wild-animals-cartoon-gorilla-89efcfb605/model.glb",
+  "note": "野生動物 · 19,518 三角 · 1.90×1.76×1.01 m",
+  "downloadedAt": "2026-12-31T10:20:06.646278+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/f727ebfb425d3d1fcdb39573b826bae69a9359a49ce5c2e3b0c77b3f677972fc"
+}

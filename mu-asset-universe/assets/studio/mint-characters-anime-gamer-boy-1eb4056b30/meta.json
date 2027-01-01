@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-anime-gamer-boy",
+  "safeId": "mint-characters-anime-gamer-boy-1eb4056b30",
+  "name": "Anime Gamer Boy",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/627e7ea17f3504a43a90953235c0eba6da437fd60d22bf1e62778d5dacc5e5c2",
+  "bytes": 1330364,
+  "sha256": "a836e3b461b858f4607c7e4ce096b2aabfb7114f939077c8f7fd4f9d5a195cee",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-anime-gamer-boy-1eb4056b30/model.glb",
+  "note": "角色 · 19,806 三角 · 0.71×1.90×0.61 m",
+  "downloadedAt": "2027-01-01T09:47:32.858812+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/627e7ea17f3504a43a90953235c0eba6da437fd60d22bf1e62778d5dacc5e5c2"
+}

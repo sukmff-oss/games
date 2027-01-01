@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-carpenter-character",
+  "safeId": "mint-characters-carpenter-character-7cbbeb35d8",
+  "name": "Carpenter Character",
+  "cat": "座騎",
+  "sub": "mount_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/38b9d3b3c6920f8d0ed802a8982b16036661f3cda69115b963e58399a447b24b",
+  "bytes": 1588464,
+  "sha256": "8a30ebf440743be41b17bbf4be329b6ff17c2dc12d4279fa0a7e23c1d68b89a2",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-carpenter-character-7cbbeb35d8/model.glb",
+  "note": "角色 · 18,798 三角 · 0.75×1.91×0.50 m",
+  "downloadedAt": "2026-12-31T20:40:47.563025+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/38b9d3b3c6920f8d0ed802a8982b16036661f3cda69115b963e58399a447b24b"
+}

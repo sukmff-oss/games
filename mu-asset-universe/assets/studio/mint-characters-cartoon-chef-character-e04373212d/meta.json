@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-chef-character",
+  "safeId": "mint-characters-cartoon-chef-character-e04373212d",
+  "name": "Cartoon Chef Character",
+  "cat": "道具",
+  "sub": "prop_food",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/036f92dc8ac012d92c30bfd17df113ae08ac2978eec667818fb77af1baa93ab8",
+  "bytes": 1529240,
+  "sha256": "f139d9f88932c597162fea6e686c989a4fb8b4e08a7059f354c6f611d0136792",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-chef-character-e04373212d/model.glb",
+  "note": "角色 · 19,988 三角 · 1.23×1.91×0.88 m",
+  "downloadedAt": "2027-01-01T10:20:46.258821+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/036f92dc8ac012d92c30bfd17df113ae08ac2978eec667818fb77af1baa93ab8"
+}

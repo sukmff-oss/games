@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-golden-eagle",
+  "safeId": "mint-birds-golden-eagle-c315ea7afe",
+  "name": "Golden Eagle",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/cb753ee1bf9ce300f91d7fc436f647013cbf7634cde2cfb8694981440d2415c6",
+  "bytes": 1610056,
+  "sha256": "84aa2f3029c0bae47d89ee442be208aa8020c4c3b7bfa9d0812686f5d09bf7ba",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-golden-eagle-c315ea7afe/model.glb",
+  "note": "鳥類 · 19,818 三角 · 0.77×1.64×1.73 m",
+  "downloadedAt": "2027-01-01T11:23:27.203297+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/cb753ee1bf9ce300f91d7fc436f647013cbf7634cde2cfb8694981440d2415c6"
+}

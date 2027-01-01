@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-arab-woman-in-abaya",
+  "safeId": "mint-characters-arab-woman-in-abaya-43e2df4b7c",
+  "name": "Arab Woman in Abaya",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/5b55e5e388b7e5b755f656a861e523b893d274d20009e45700fb92cfe007f0d8",
+  "bytes": 1234704,
+  "sha256": "12354f6d525435a0606e2a018098b02e14d1ece2892837b1a86539a5fa8fe0c0",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-arab-woman-in-abaya-43e2df4b7c/model.glb",
+  "note": "角色 · 19,650 三角 · 0.71×1.91×0.41 m",
+  "downloadedAt": "2027-01-01T09:58:53.142027+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/5b55e5e388b7e5b755f656a861e523b893d274d20009e45700fb92cfe007f0d8"
+}

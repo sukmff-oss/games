@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-anime-soldier-character",
+  "safeId": "mint-characters-anime-soldier-character-0038927bb6",
+  "name": "Anime Soldier Character",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/bb09abacae5e8600f85f4e1e2661e3157b36a396e75f44243e9a97c83fc5161a",
+  "bytes": 1332500,
+  "sha256": "9b323a77e8c083255e76de4e16bc91563ca323b68754948ac0e777665fe2fb31",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-anime-soldier-character-0038927bb6/model.glb",
+  "note": "角色 · 19,256 三角 · 0.64×1.91×0.60 m",
+  "downloadedAt": "2027-01-01T09:55:22.674548+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/bb09abacae5e8600f85f4e1e2661e3157b36a396e75f44243e9a97c83fc5161a"
+}

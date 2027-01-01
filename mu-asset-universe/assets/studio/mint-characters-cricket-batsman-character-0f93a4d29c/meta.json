@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cricket-batsman-character",
+  "safeId": "mint-characters-cricket-batsman-character-0f93a4d29c",
+  "name": "Cricket Batsman Character",
+  "cat": "動物",
+  "sub": "animal_insect",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/141880e40c38c195afbdc8359dc620b2e2509c8801a9f5c6efce3d1fd606051a",
+  "bytes": 1503084,
+  "sha256": "efdb6bffaa055947444ae301bda5e9eac67bfddd15af35cc330f27788601d178",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cricket-batsman-character-0f93a4d29c/model.glb",
+  "note": "角色 · 19,692 三角 · 1.27×1.90×1.43 m",
+  "downloadedAt": "2026-12-31T03:08:04.020516+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/141880e40c38c195afbdc8359dc620b2e2509c8801a9f5c6efce3d1fd606051a"
+}

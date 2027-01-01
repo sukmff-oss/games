@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-strawberry-half",
+  "safeId": "mint-fruits-vegetables-strawberry-half-9c3e8b5f5b",
+  "name": "Strawberry Half",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/b6a260eb239ca21166fed589efe59f9bdc1b277fd2412c60099229b5b353a336",
+  "bytes": 1371304,
+  "sha256": "0db879bba662fe8d2f54591d73ff971e5ba42e3cba4f2ca29feb4fe28aa4ee38",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-strawberry-half-9c3e8b5f5b/model.glb",
+  "note": "蔬果 · 19,228 三角 · 1.35×1.89×1.06 m",
+  "downloadedAt": "2027-01-01T08:24:20.849761+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/b6a260eb239ca21166fed589efe59f9bdc1b277fd2412c60099229b5b353a336"
+}

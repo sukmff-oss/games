@@ -1,0 +1,21 @@
+{
+  "id": "mint-insects-low-poly-honey-bee",
+  "safeId": "mint-insects-low-poly-honey-bee-206d85cf1b",
+  "name": "Low Poly Honey Bee",
+  "cat": "動物",
+  "sub": "animal_insect",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/97d2a8a4e8f1176a2d8db12069458173f126a832836992c56d4dbc0a56af0715",
+  "bytes": 1458124,
+  "sha256": "d9eed138c90bb9b8113664681fceaf2a5a119cc16c6fadbd24b7f7ad6666aa96",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-insects-low-poly-honey-bee-206d85cf1b/model.glb",
+  "note": "昆蟲 · 19,710 三角 · 1.90×1.49×1.09 m",
+  "downloadedAt": "2026-12-31T19:29:24.683265+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/97d2a8a4e8f1176a2d8db12069458173f126a832836992c56d4dbc0a56af0715"
+}

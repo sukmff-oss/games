@@ -1,0 +1,21 @@
+{
+  "id": "mint-insects-house-cricket",
+  "safeId": "mint-insects-house-cricket-ef46050031",
+  "name": "House Cricket",
+  "cat": "環境",
+  "sub": "env_building",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/4fac351faef002959d5961c1bde421f05b55e0250af5f29e480c4d8504c14311",
+  "bytes": 2233504,
+  "sha256": "8805e3cb26b58ce8f4c9566ecff96a6d1d3c33f359a4ccff973e051a69a50b75",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-insects-house-cricket-ef46050031/model.glb",
+  "note": "昆蟲 · 19,800 三角 · 1.61×1.90×1.43 m",
+  "downloadedAt": "2026-12-31T19:29:31.933127+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/4fac351faef002959d5961c1bde421f05b55e0250af5f29e480c4d8504c14311"
+}

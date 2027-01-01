@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-anime-ninja-girl",
+  "safeId": "mint-characters-anime-ninja-girl-219152c9ae",
+  "name": "Anime Ninja Girl",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/499a38d836e023f34d1f7e7eb4c7b0106ae6eea88e7f179f7b70ee0cd2662b85",
+  "bytes": 1301780,
+  "sha256": "2d3dcadc909a7bd0d4d465a349b91432ff06e8634d8cad066722a86d1d1602ca",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-anime-ninja-girl-219152c9ae/model.glb",
+  "note": "角色 · 19,682 三角 · 1.52×1.91×0.85 m",
+  "downloadedAt": "2027-01-01T09:52:01.024141+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/499a38d836e023f34d1f7e7eb4c7b0106ae6eea88e7f179f7b70ee0cd2662b85"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rig-248594285901",
+  "safeId": "rig-248594285901-fa5133a9c9",
+  "name": "Crab",
+  "cat": "動物",
+  "sub": "animal_insect",
+  "source": "Quaternius",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/platformer_game_pack/Crab.glb",
+  "bytes": 219448,
+  "sha256": "b5487be2c83059cf5b834d4d90cccc69346af36427a8d9ee4509f96af0c148f6",
+  "bones": 7,
+  "skins": 1,
+  "animations": 10,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-248594285901-fa5133a9c9/model.glb",
+  "note": "Quaternius 動畫包 · CC0 · 🦴 骨骼綁定（7 根骨骼） · 🎬 10 組動畫",
+  "downloadedAt": "2026-12-31T09:13:41.338860+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/platformer_game_pack/Crab.glb"
+}

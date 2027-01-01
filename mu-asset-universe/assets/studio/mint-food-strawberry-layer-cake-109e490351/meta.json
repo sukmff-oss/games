@@ -1,0 +1,21 @@
+{
+  "id": "mint-food-strawberry-layer-cake",
+  "safeId": "mint-food-strawberry-layer-cake-109e490351",
+  "name": "Strawberry Layer Cake",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/17ee7efa0b05f095004e4d40b3e821fdef5b09cabafd81870fe02f72904e3501",
+  "bytes": 1494988,
+  "sha256": "79de4381ff6d2c1c7dc3ca210098281e294a4f45234e36b8b6a0189f15d079d7",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-food-strawberry-layer-cake-109e490351/model.glb",
+  "note": "食物 · 19,038 三角 · 1.89×1.31×1.87 m",
+  "downloadedAt": "2026-12-31T12:49:30.468114+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/17ee7efa0b05f095004e4d40b3e821fdef5b09cabafd81870fe02f72904e3501"
+}

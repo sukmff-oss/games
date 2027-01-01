@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-boxer-throwing-a-punch",
+  "safeId": "mint-characters-boxer-throwing-a-punch-bc34e68eb3",
+  "name": "Boxer Throwing a Punch",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/3258c2a1c23f890020bc6481a88d4437d6dddbbd33d9671810ac60798351bd00",
+  "bytes": 1449872,
+  "sha256": "a19d340e10afc894e3b1a65f51e7261bf1b7d0bee85090fb5eddf454c845f93b",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-boxer-throwing-a-punch-bc34e68eb3/model.glb",
+  "note": "角色 · 19,076 三角 · 1.19×1.91×1.34 m",
+  "downloadedAt": "2027-01-01T10:13:20.717209+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/3258c2a1c23f890020bc6481a88d4437d6dddbbd33d9671810ac60798351bd00"
+}

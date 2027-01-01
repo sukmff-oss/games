@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cel-shaded-anime-girl",
+  "safeId": "mint-characters-cel-shaded-anime-girl-c2a9391a1c",
+  "name": "Cel Shaded Anime Girl",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/4a977aea1483855a02de4bda947dc71aafa3f7f275535c2785d04bbad08407eb",
+  "bytes": 1418692,
+  "sha256": "35441940391e5a4792a83f6d9863a0672c1a9b80e327b3b3a7d783c847078a4f",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cel-shaded-anime-girl-c2a9391a1c/model.glb",
+  "note": "角色 · 18,944 三角 · 0.75×1.90×0.59 m",
+  "downloadedAt": "2027-01-01T10:34:14.888843+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/4a977aea1483855a02de4bda947dc71aafa3f7f275535c2785d04bbad08407eb"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rig-105359886994",
+  "safeId": "rig-105359886994-781dd3283c",
+  "name": "Tank",
+  "cat": "環境",
+  "sub": "env_nature",
+  "source": "Quaternius",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/tank_pack/Tank.glb",
+  "bytes": 836728,
+  "sha256": "1e46eaeef496c569f7b8e85aae8c49e113568d12c0f303e641b7a3d2e0b4b700",
+  "bones": 45,
+  "skins": 3,
+  "animations": 4,
+  "meshes": 5,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-105359886994-781dd3283c/model.glb",
+  "note": "Quaternius 動畫包 · CC0 · 🦴 骨骼綁定（135 根骨骼） · 🎬 4 組動畫",
+  "downloadedAt": "2026-12-31T19:25:37.658407+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/tank_pack/Tank.glb"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-basketball-player-dunking",
+  "safeId": "mint-characters-basketball-player-dunking-88c05c6e9a",
+  "name": "Basketball Player Dunking",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/f8efc028d3c882390d4ee0a2c688798b6ec1a7d72bde496d9733ff6a826159f2",
+  "bytes": 1435236,
+  "sha256": "371de97e611c05efbceade27c75742f0ba4d5e56f4a1b511ff35d41084d668aa",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-basketball-player-dunking-88c05c6e9a/model.glb",
+  "note": "角色 · 19,824 三角 · 0.74×1.91×0.69 m",
+  "downloadedAt": "2027-01-01T10:07:10.955351+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/f8efc028d3c882390d4ee0a2c688798b6ec1a7d72bde496d9733ff6a826159f2"
+}

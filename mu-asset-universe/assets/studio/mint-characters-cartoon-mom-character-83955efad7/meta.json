@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-mom-character",
+  "safeId": "mint-characters-cartoon-mom-character-83955efad7",
+  "name": "Cartoon Mom Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/c19fc6c991c1c091eeff9bc6842e149bd5de66f98bf3416704a3db968c2db67b",
+  "bytes": 1318332,
+  "sha256": "2e45adb39883b46aea156fce676db21a9440d9fc120a1a2617b1ed8117d7e442",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-mom-character-83955efad7/model.glb",
+  "note": "角色 · 19,506 三角 · 1.04×1.90×0.80 m",
+  "downloadedAt": "2027-01-01T10:26:49.687148+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/c19fc6c991c1c091eeff9bc6842e149bd5de66f98bf3416704a3db968c2db67b"
+}

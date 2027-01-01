@@ -1,0 +1,21 @@
+{
+  "id": "new-244ec9c284d9",
+  "safeId": "new-244ec9c284d9-55081adbea",
+  "name": "stylized nature pine 2",
+  "cat": "植物",
+  "sub": "plant_tree",
+  "source": "Touhid-HZ/shooter-asset-library",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/Touhid-HZ/shooter-asset-library/main/assets/nature/q-stylized-nature-pine-2.glb",
+  "bytes": 2449848,
+  "sha256": "1f315962f854c085bed9b57125d881986a1cc123038372252aea0f894be574d0",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/new-244ec9c284d9-55081adbea/model.glb",
+  "note": "3,648 三角面",
+  "downloadedAt": "2026-12-31T14:11:56.233097+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/Touhid-HZ/shooter-asset-library/main/assets/nature/q-stylized-nature-pine-2.glb"
+}

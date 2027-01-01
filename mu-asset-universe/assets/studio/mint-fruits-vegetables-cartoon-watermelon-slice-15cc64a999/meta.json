@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-cartoon-watermelon-slice",
+  "safeId": "mint-fruits-vegetables-cartoon-watermelon-slice-15cc64a999",
+  "name": "Cartoon Watermelon Slice",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/3e5f2d0ddda16dcf3a486a56ed1ae3bba19a0a1f1f33b7f781a86ae64dbfc513",
+  "bytes": 1025444,
+  "sha256": "b720cd8b351d4ce343b6c96defc6e879cae73df983ab5a9c6ee5f4d328e48646",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-cartoon-watermelon-slice-15cc64a999/model.glb",
+  "note": "蔬果 · 19,688 三角 · 1.89×1.82×1.19 m",
+  "downloadedAt": "2026-12-31T12:49:36.255913+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/3e5f2d0ddda16dcf3a486a56ed1ae3bba19a0a1f1f33b7f781a86ae64dbfc513"
+}

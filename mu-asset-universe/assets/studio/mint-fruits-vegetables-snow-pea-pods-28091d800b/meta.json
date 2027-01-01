@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-snow-pea-pods",
+  "safeId": "mint-fruits-vegetables-snow-pea-pods-28091d800b",
+  "name": "Snow Pea Pods",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/1bcb5e8cf104ccfbc967311f70fa698c7bdd407b0e25892696063903c7ab8445",
+  "bytes": 1359452,
+  "sha256": "ef45bc40eeba2010e2ceb8626078ed763262865d60fd9754245d530ebc473da3",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-snow-pea-pods-28091d800b/model.glb",
+  "note": "蔬果 · 19,200 三角 · 0.52×1.88×0.39 m",
+  "downloadedAt": "2027-01-01T08:24:20.908255+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/1bcb5e8cf104ccfbc967311f70fa698c7bdd407b0e25892696063903c7ab8445"
+}

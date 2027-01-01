@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-referee-character",
+  "safeId": "mint-characters-cartoon-referee-character-b5aa2779ab",
+  "name": "Cartoon Referee Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/5d972c3775567e236244fa83d3a83bb3e40a8c4241ca22c76d345217d8527fb7",
+  "bytes": 1365124,
+  "sha256": "f48e27f34372803c50fc148926dce9b43c97ad6a0a213e81969cc28e127379b5",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-referee-character-b5aa2779ab/model.glb",
+  "note": "角色 · 19,910 三角 · 1.11×1.91×0.85 m",
+  "downloadedAt": "2027-01-01T10:28:50.297429+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/5d972c3775567e236244fa83d3a83bb3e40a8c4241ca22c76d345217d8527fb7"
+}

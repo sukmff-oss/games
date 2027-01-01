@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-low-poly-hummingbird",
+  "safeId": "mint-birds-low-poly-hummingbird-d956569034",
+  "name": "Low Poly Hummingbird",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/ba895602b2589b0030a252e0b5c508d13783848497f0ed446df893bc28366c85",
+  "bytes": 1236236,
+  "sha256": "ab16d9a935ede5fc57128317967a312996c6b29bb02180fd31bf56c3ef4dadcd",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-low-poly-hummingbird-d956569034/model.glb",
+  "note": "鳥類 · 18,724 三角 · 0.72×1.69×1.90 m",
+  "downloadedAt": "2027-01-01T11:24:19.859575+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/ba895602b2589b0030a252e0b5c508d13783848497f0ed446df893bc28366c85"
+}

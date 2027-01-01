@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-female-bartender",
+  "safeId": "mint-characters-female-bartender-81336946cf",
+  "name": "Female Bartender",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/3284779ebf51e34da55381f8fe7edb764294274d68cb05d315b5be5ddbf91ec8",
+  "bytes": 1315396,
+  "sha256": "f577aff3bfd35edb56dddc2456cc33aa8bc78180c506f1a9c93b3d13e4a0d110",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-female-bartender-81336946cf/model.glb",
+  "note": "角色 · 19,302 三角 · 0.67×1.91×0.53 m",
+  "downloadedAt": "2027-01-01T10:54:56.292015+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/3284779ebf51e34da55381f8fe7edb764294274d68cb05d315b5be5ddbf91ec8"
+}

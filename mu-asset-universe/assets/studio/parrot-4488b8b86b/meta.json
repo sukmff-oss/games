@@ -1,0 +1,21 @@
+{
+  "id": "parrot",
+  "safeId": "parrot-4488b8b86b",
+  "name": "Parrot 鸚鵡",
+  "cat": "動物",
+  "sub": "animal_pet",
+  "source": "Three.js examples",
+  "license": "各模型原始授權（詳見來源）",
+  "sourceUrl": "https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/models/gltf/Parrot.glb",
+  "bytes": 97024,
+  "sha256": "adcc5dae04d0b16957ce20b7bebb84d41c3bff1c01bf5ab1cf56d06345bc5170",
+  "bones": 0,
+  "skins": 0,
+  "animations": 1,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/parrot-4488b8b86b/model.glb",
+  "note": "真實鳥類模型，含振翅動畫",
+  "downloadedAt": "2026-12-31T12:33:22.798460+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/models/gltf/Parrot.glb"
+}

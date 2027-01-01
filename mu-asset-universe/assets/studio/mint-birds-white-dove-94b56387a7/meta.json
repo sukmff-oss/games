@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-white-dove",
+  "safeId": "mint-birds-white-dove-94b56387a7",
+  "name": "White Dove",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/afccab1c137a14dbee4e737145f668d91c48a7591e974fa61056de385813d668",
+  "bytes": 1459644,
+  "sha256": "d6e74df95775a71df88a37d2a0059bebe57339a56f27092ee4c5fbd8f6118b7f",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-white-dove-94b56387a7/model.glb",
+  "note": "鳥類 · 19,144 三角 · 1.03×1.86×1.89 m",
+  "downloadedAt": "2027-01-01T11:26:31.986783+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/afccab1c137a14dbee4e737145f668d91c48a7591e974fa61056de385813d668"
+}

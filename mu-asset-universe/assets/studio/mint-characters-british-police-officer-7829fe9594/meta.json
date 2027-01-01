@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-british-police-officer",
+  "safeId": "mint-characters-british-police-officer-7829fe9594",
+  "name": "British Police Officer",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/9b41c4b63128dbd173eebcca2a6b902c233034c0f5c5a9c6e6a657a45bd2066b",
+  "bytes": 1262216,
+  "sha256": "969206efc0ce821a78bc3b91a6322fd0a5ebc3805558db68d0ba8fefc9139702",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-british-police-officer-7829fe9594/model.glb",
+  "note": "角色 · 19,972 三角 · 0.62×1.91×0.39 m",
+  "downloadedAt": "2027-01-01T10:14:11.615083+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/9b41c4b63128dbd173eebcca2a6b902c233034c0f5c5a9c6e6a657a45bd2066b"
+}

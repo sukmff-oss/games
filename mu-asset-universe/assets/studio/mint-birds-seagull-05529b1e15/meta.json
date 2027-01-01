@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-seagull",
+  "safeId": "mint-birds-seagull-05529b1e15",
+  "name": "Seagull",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/9554a52a3bf2dbcea7e4ee1ce872664061a92d9f07fa99dabc2f3a52788a49ad",
+  "bytes": 1355600,
+  "sha256": "dbf5010a06766147cd18650b3c657972e0fed695404b2db31094c3a5e34394e3",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-seagull-05529b1e15/model.glb",
+  "note": "鳥類 · 18,824 三角 · 0.83×1.71×1.91 m",
+  "downloadedAt": "2027-01-01T11:25:36.545219+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/9554a52a3bf2dbcea7e4ee1ce872664061a92d9f07fa99dabc2f3a52788a49ad"
+}

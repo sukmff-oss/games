@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-cartoon-tomato",
+  "safeId": "mint-fruits-vegetables-cartoon-tomato-bc93e70671",
+  "name": "Cartoon Tomato",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/32fb959270a8ce9862f13518fd3782f3d83c8713291152fc746d79ab18117065",
+  "bytes": 1077524,
+  "sha256": "c46ad6c1958a05e500a4eb0a8b557f1328168cd6fc01a20d82103b5d94d75d32",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-cartoon-tomato-bc93e70671/model.glb",
+  "note": "蔬果 · 19,646 三角 · 1.84×1.91×1.84 m",
+  "downloadedAt": "2026-12-31T12:49:36.159400+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/32fb959270a8ce9862f13518fd3782f3d83c8713291152fc746d79ab18117065"
+}

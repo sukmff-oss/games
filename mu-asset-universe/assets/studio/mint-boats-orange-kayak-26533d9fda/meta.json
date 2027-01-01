@@ -1,0 +1,21 @@
+{
+  "id": "mint-boats-orange-kayak",
+  "safeId": "mint-boats-orange-kayak-26533d9fda",
+  "name": "Orange Kayak",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/f6ccdd10a962ab477960fb6c4ac07baf6ad109f4f307eb5373040c91f9858724",
+  "bytes": 1300680,
+  "sha256": "0bb97a6d19d75e3400278d7528c822d8b023fb6097a55253ed479096ca4fb817",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-boats-orange-kayak-26533d9fda/model.glb",
+  "note": "船隻 · 18,680 三角 · 1.86×0.61×1.89 m",
+  "downloadedAt": "2026-12-31T19:17:12.861004+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/f6ccdd10a962ab477960fb6c4ac07baf6ad109f4f307eb5373040c91f9858724"
+}

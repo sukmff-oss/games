@@ -1,0 +1,21 @@
+{
+  "id": "mint-cars-1920s-boattail-speedster",
+  "safeId": "mint-cars-1920s-boattail-speedster-8434b856d9",
+  "name": "1920s Boattail Speedster",
+  "cat": "座騎",
+  "sub": "mount_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/503df44ae48e6fb9dd9ac96d50019a785c752d6f38dde5423afb44f0f57cc9cb",
+  "bytes": 2545584,
+  "sha256": "8243ef243e559e3846e99ce60b3b4d09f1e000050813583988047f7d0b337fd0",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-cars-1920s-boattail-speedster-8434b856d9/model.glb",
+  "note": "汽車 · 19,268 三角 · 0.81×0.65×1.90 m",
+  "downloadedAt": "2026-12-31T20:40:50.035945+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/503df44ae48e6fb9dd9ac96d50019a785c752d6f38dde5423afb44f0f57cc9cb"
+}

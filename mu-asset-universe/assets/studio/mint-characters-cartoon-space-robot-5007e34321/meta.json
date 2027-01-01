@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-space-robot",
+  "safeId": "mint-characters-cartoon-space-robot-5007e34321",
+  "name": "Cartoon Space Robot",
+  "cat": "BOSS",
+  "sub": "boss_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/d568d8937f39ff51f5dceab53f984ed0a66b1b1d12d4a22d6ee864acba2af474",
+  "bytes": 1593908,
+  "sha256": "d85f6998d648dad39db88a0b0a09142d1fc60e746804a4ba9f3f6d1987fc2ea0",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-space-robot-5007e34321/model.glb",
+  "note": "角色 · 19,234 三角 · 1.25×1.89×0.95 m",
+  "downloadedAt": "2026-12-31T10:19:12.094381+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/d568d8937f39ff51f5dceab53f984ed0a66b1b1d12d4a22d6ee864acba2af474"
+}

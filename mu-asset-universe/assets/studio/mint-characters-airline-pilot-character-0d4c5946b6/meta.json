@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-airline-pilot-character",
+  "safeId": "mint-characters-airline-pilot-character-0d4c5946b6",
+  "name": "Airline Pilot Character",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/dc820e0a4f8414f49dd56f7b3b22ebc1179526496d7e086cf44ead6909437280",
+  "bytes": 1257320,
+  "sha256": "88de1de18184bad6287beb9c6349396eb239ef564575fb5304980125b40540eb",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-airline-pilot-character-0d4c5946b6/model.glb",
+  "note": "角色 · 19,206 三角 · 0.67×1.91×0.37 m",
+  "downloadedAt": "2027-01-01T09:40:42.911678+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/dc820e0a4f8414f49dd56f7b3b22ebc1179526496d7e086cf44ead6909437280"
+}

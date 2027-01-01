@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-anime-ghost-girl",
+  "safeId": "mint-characters-anime-ghost-girl-56eda8ab31",
+  "name": "Anime Ghost Girl",
+  "cat": "怪物",
+  "sub": "mon_demon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/9a83d647119a578461918c18f7bdf634301deb2c81e4b21e282e7b3a0d3b4add",
+  "bytes": 1492256,
+  "sha256": "7f25e9610cdbe58323f4b1c116b7e7aa3e95fe5db6a12b771320f991e22d2c98",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-anime-ghost-girl-56eda8ab31/model.glb",
+  "note": "角色 · 19,552 三角 · 1.31×1.89×0.62 m",
+  "downloadedAt": "2026-12-31T09:40:02.700084+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/9a83d647119a578461918c18f7bdf634301deb2c81e4b21e282e7b3a0d3b4add"
+}

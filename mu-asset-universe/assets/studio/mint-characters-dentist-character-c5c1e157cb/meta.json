@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-dentist-character",
+  "safeId": "mint-characters-dentist-character-c5c1e157cb",
+  "name": "Dentist Character",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/01563db92aaa33767b1870bbfc097414751f8d5127cdf0577b9a99204dccd6d0",
+  "bytes": 1417440,
+  "sha256": "0b64b5f4f2ff08ea42155705afbe438ba430784b64226a4dfd8860c03530477a",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-dentist-character-c5c1e157cb/model.glb",
+  "note": "角色 · 18,842 三角 · 0.60×1.91×0.40 m",
+  "downloadedAt": "2027-01-01T10:47:48.083131+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/01563db92aaa33767b1870bbfc097414751f8d5127cdf0577b9a99204dccd6d0"
+}

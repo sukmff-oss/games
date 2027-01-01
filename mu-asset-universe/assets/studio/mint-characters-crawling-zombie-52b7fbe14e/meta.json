@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-crawling-zombie",
+  "safeId": "mint-characters-crawling-zombie-52b7fbe14e",
+  "name": "Crawling Zombie",
+  "cat": "怪物",
+  "sub": "mon_demon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/7632afba861808134743d79f0241073ab667889035c8aac05d1a3dc5b4573507",
+  "bytes": 2499712,
+  "sha256": "2b0ed2199e4ffd5cd4c21ff2489b2b3bd513e039a31ddb2b24dcaf40304bc87e",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-crawling-zombie-52b7fbe14e/model.glb",
+  "note": "角色 · 19,604 三角 · 1.61×1.90×1.70 m",
+  "downloadedAt": "2026-12-31T03:07:13.978985+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/7632afba861808134743d79f0241073ab667889035c8aac05d1a3dc5b4573507"
+}

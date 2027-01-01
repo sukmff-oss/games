@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-businesswoman-character",
+  "safeId": "mint-characters-cartoon-businesswoman-character-b6f9bc7e92",
+  "name": "Cartoon Businesswoman Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/1f599b54df2352202b997351e887b624b59ad53f0350a7014640c2c4baeea01d",
+  "bytes": 1221972,
+  "sha256": "4e2306994ef160006e4dfc9fe9c62ccf59f134d28aee389b49969f0de12eeb6d",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-businesswoman-character-b6f9bc7e92/model.glb",
+  "note": "角色 · 19,602 三角 · 0.81×1.89×0.71 m",
+  "downloadedAt": "2027-01-01T10:19:56.981520+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/1f599b54df2352202b997351e887b624b59ad53f0350a7014640c2c4baeea01d"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-delivery-rider-on-scooter",
+  "safeId": "mint-characters-delivery-rider-on-scooter-ea3ee54f13",
+  "name": "Delivery Rider on Scooter",
+  "cat": "載具",
+  "sub": "vehicle_car",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/96b374f6f9019f90623ba0c894c6949f12862fb5e1efc2f570ca4f4d4b533085",
+  "bytes": 1468112,
+  "sha256": "c2d6cec2ed715596c204f28d9d5fbc26b0987c73a300d3245903ffe1caeddfc2",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-delivery-rider-on-scooter-ea3ee54f13/model.glb",
+  "note": "角色 · 18,964 三角 · 0.78×1.83×1.91 m",
+  "downloadedAt": "2026-12-31T08:32:20.850536+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/96b374f6f9019f90623ba0c894c6949f12862fb5e1efc2f570ca4f4d4b533085"
+}

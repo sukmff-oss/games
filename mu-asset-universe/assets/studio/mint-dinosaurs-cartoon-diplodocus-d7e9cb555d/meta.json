@@ -1,0 +1,21 @@
+{
+  "id": "mint-dinosaurs-cartoon-diplodocus",
+  "safeId": "mint-dinosaurs-cartoon-diplodocus-d7e9cb555d",
+  "name": "Cartoon Diplodocus",
+  "cat": "動物",
+  "sub": "animal_wild",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/0d8f57d07ef8144b98fadad59c3e29aedcde16f850178d76a54c08dee9d492b3",
+  "bytes": 1246964,
+  "sha256": "e261aea182aa124dee73d5284c3a438e1c648164bfbcfd4a244d8c441513b1e3",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-dinosaurs-cartoon-diplodocus-d7e9cb555d/model.glb",
+  "note": "恐龍 · 19,414 三角 · 0.63×1.90×1.69 m",
+  "downloadedAt": "2027-01-01T11:30:59.937087+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/0d8f57d07ef8144b98fadad59c3e29aedcde16f850178d76a54c08dee9d492b3"
+}

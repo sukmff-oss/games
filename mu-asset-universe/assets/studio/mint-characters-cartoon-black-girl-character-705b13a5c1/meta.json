@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-black-girl-character",
+  "safeId": "mint-characters-cartoon-black-girl-character-705b13a5c1",
+  "name": "Cartoon Black Girl Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/3fd647560af9aac3f14d489070f0c33e3b303878c123cb7e27e4daace6d643ae",
+  "bytes": 1295188,
+  "sha256": "b8aca13fbb646a3a2e776bbda2b16f0a1fbf5b7f19e3ccc7b48d17bf69cd3033",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-black-girl-character-705b13a5c1/model.glb",
+  "note": "角色 · 19,936 三角 · 1.10×1.90×0.65 m",
+  "downloadedAt": "2027-01-01T10:18:38.205533+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/3fd647560af9aac3f14d489070f0c33e3b303878c123cb7e27e4daace6d643ae"
+}

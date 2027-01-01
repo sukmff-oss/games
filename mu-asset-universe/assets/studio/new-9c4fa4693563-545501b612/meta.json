@@ -1,0 +1,21 @@
+{
+  "id": "new-9c4fa4693563",
+  "safeId": "new-9c4fa4693563-545501b612",
+  "name": "toonshooter b orc",
+  "cat": "怪物",
+  "sub": "mon_beast",
+  "source": "Touhid-HZ/shooter-asset-library",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/Touhid-HZ/shooter-asset-library/main/assets/enemies/q-toonshooter-b-orc.glb",
+  "bytes": 685900,
+  "sha256": "a3b88364bc57907284f513fc7c32108699616743419e8a4f47e74ff3ec856abe",
+  "bones": 43,
+  "skins": 2,
+  "animations": 7,
+  "meshes": 2,
+  "extensionsRequired": [],
+  "url": "../assets/studio/new-9c4fa4693563-545501b612/model.glb",
+  "note": "有骨骼綁定 · 7 組動畫 · 7,344 三角面",
+  "downloadedAt": "2026-12-31T11:43:12.114495+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/Touhid-HZ/shooter-asset-library/main/assets/enemies/q-toonshooter-b-orc.glb"
+}

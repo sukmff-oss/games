@@ -1,0 +1,21 @@
+{
+  "id": "mint-insects-yellow-jacket-wasp",
+  "safeId": "mint-insects-yellow-jacket-wasp-aa78bb3acf",
+  "name": "Yellow Jacket Wasp",
+  "cat": "動物",
+  "sub": "animal_insect",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/97e4d6394367e5c8b2b846d0d12e36b21759d1444beb1784827b11438db82177",
+  "bytes": 1751728,
+  "sha256": "b95fbda82c9678e395ed659ad798732a3a1486260ffcbe48ad511eefca8d2261",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-insects-yellow-jacket-wasp-aa78bb3acf/model.glb",
+  "note": "昆蟲 · 19,292 三角 · 1.90×0.88×1.39 m",
+  "downloadedAt": "2026-12-31T19:29:14.355638+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/97e4d6394367e5c8b2b846d0d12e36b21759d1444beb1784827b11438db82177"
+}

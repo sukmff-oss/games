@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-portobello-mushroom",
+  "safeId": "mint-fruits-vegetables-portobello-mushroom-ae44079667",
+  "name": "Portobello Mushroom",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/04e66e903e0d06e3192ca4b811965db492a20b30bd69f873f897136425ccb10f",
+  "bytes": 1420740,
+  "sha256": "ffb9c9fa3e35348739821ba3791b3242cef5497b4e47e2c0efc49ae6e328aaab",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-portobello-mushroom-ae44079667/model.glb",
+  "note": "蔬果 · 19,930 三角 · 1.90×1.39×1.90 m",
+  "downloadedAt": "2027-01-01T08:22:59.026393+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/04e66e903e0d06e3192ca4b811965db492a20b30bd69f873f897136425ccb10f"
+}

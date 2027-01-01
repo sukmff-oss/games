@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-african-grey-parrot",
+  "safeId": "mint-birds-african-grey-parrot-0bcd3dcaf9",
+  "name": "African Grey Parrot",
+  "cat": "動物",
+  "sub": "animal_pet",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/c1f605f3ac73da31b28d68f9852fa1797b25da25cea3b3ceb12f93b06cae9782",
+  "bytes": 2236612,
+  "sha256": "f08319074edd4a73c85b1418f0337011c711a6cd8aaee1e614ac8d505cb737e5",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-african-grey-parrot-0bcd3dcaf9/model.glb",
+  "note": "鳥類 · 19,214 三角 · 0.84×1.80×1.89 m",
+  "downloadedAt": "2026-12-31T19:30:50.471001+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/c1f605f3ac73da31b28d68f9852fa1797b25da25cea3b3ceb12f93b06cae9782"
+}

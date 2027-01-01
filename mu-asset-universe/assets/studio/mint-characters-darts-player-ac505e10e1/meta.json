@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-darts-player",
+  "safeId": "mint-characters-darts-player-ac505e10e1",
+  "name": "Darts Player",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/a035082e6917f6078d8d2a4dfd6818d589f71360d705262bd680bbce830e6403",
+  "bytes": 1158928,
+  "sha256": "3355d9164491c777cfd2d52affa70fa1ad27fee59b63685a786d2ac4fb3e1860",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-darts-player-ac505e10e1/model.glb",
+  "note": "角色 · 18,770 三角 · 0.70×1.90×0.73 m",
+  "downloadedAt": "2027-01-01T10:47:19.785924+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/a035082e6917f6078d8d2a4dfd6818d589f71360d705262bd680bbce830e6403"
+}

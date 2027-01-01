@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-female-android-robot",
+  "safeId": "mint-characters-female-android-robot-bee5155150",
+  "name": "Female Android Robot",
+  "cat": "BOSS",
+  "sub": "boss_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/a919231ce734791a78aedde78b5526b834b6a21021094e61c3ae4fdf60683fb5",
+  "bytes": 1612488,
+  "sha256": "8481965821157c1fb607360339b166acd7e19d7a6978810310fda303273ce1ad",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-female-android-robot-bee5155150/model.glb",
+  "note": "角色 · 19,660 三角 · 0.79×1.91×0.32 m",
+  "downloadedAt": "2026-12-31T18:47:27.167771+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/a919231ce734791a78aedde78b5526b834b6a21021094e61c3ae4fdf60683fb5"
+}

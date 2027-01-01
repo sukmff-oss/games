@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-red-cabbage-head",
+  "safeId": "mint-fruits-vegetables-red-cabbage-head-ace8d78e89",
+  "name": "Red Cabbage Head",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/0b1c465cf87182d005a96fa3376fdc5baa701552aa6360fe916cf25a6561b8c7",
+  "bytes": 1267300,
+  "sha256": "d8f0c68c98669169bf321870e420eb49824787c97fddf0651d39acff8f90bb68",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-red-cabbage-head-ace8d78e89/model.glb",
+  "note": "蔬果 · 19,630 三角 · 1.89×1.83×1.89 m",
+  "downloadedAt": "2027-01-01T08:23:06.564966+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/0b1c465cf87182d005a96fa3376fdc5baa701552aa6360fe916cf25a6561b8c7"
+}

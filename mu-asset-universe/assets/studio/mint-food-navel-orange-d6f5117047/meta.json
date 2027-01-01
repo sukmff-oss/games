@@ -1,0 +1,21 @@
+{
+  "id": "mint-food-navel-orange",
+  "safeId": "mint-food-navel-orange-d6f5117047",
+  "name": "Navel Orange",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/f39c95417d1f521645b0c47102aa764da7629bf46a1179adfda3ae8d5010219f",
+  "bytes": 1094816,
+  "sha256": "170ae7237f8a795f1dc73fe0621f183d81d6d42f1fa0d41c7d1d288242630f51",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-food-navel-orange-d6f5117047/model.glb",
+  "note": "食物 · 19,394 三角 · 1.68×1.90×1.68 m",
+  "downloadedAt": "2026-12-31T12:49:04.391501+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/f39c95417d1f521645b0c47102aa764da7629bf46a1179adfda3ae8d5010219f"
+}

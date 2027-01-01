@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-goalkeeper-character",
+  "safeId": "mint-characters-cartoon-goalkeeper-character-18eca2a884",
+  "name": "Cartoon Goalkeeper Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/974757b0d03cae6a22db90f97ec038553ebe3c2aedff660e2cbe0ca76c76af42",
+  "bytes": 1409836,
+  "sha256": "07ecaa134f7cf998bb7274a654578dcc5a580567bd80630355b9b505087718aa",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-goalkeeper-character-18eca2a884/model.glb",
+  "note": "角色 · 19,664 三角 · 1.04×1.90×0.99 m",
+  "downloadedAt": "2027-01-01T10:24:00.355298+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/974757b0d03cae6a22db90f97ec038553ebe3c2aedff660e2cbe0ca76c76af42"
+}

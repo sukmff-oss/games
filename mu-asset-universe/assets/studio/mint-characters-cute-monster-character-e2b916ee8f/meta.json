@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cute-monster-character",
+  "safeId": "mint-characters-cute-monster-character-e2b916ee8f",
+  "name": "Cute Monster Character",
+  "cat": "怪物",
+  "sub": "mon_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/e6932a8537eefb99c164bd3d6802b63d76ca6b393b00e1d440571d47f3e27253",
+  "bytes": 1650988,
+  "sha256": "9136bd3f8a038fb6319a9ed800705eb3e1c4a469dfc2dfa458762dfeb5e1e61d",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cute-monster-character-e2b916ee8f/model.glb",
+  "note": "角色 · 19,398 三角 · 1.66×1.90×0.96 m",
+  "downloadedAt": "2026-12-31T03:07:51.856834+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/e6932a8537eefb99c164bd3d6802b63d76ca6b393b00e1d440571d47f3e27253"
+}

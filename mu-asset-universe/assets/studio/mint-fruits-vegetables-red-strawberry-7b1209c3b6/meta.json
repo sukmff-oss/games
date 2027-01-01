@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-red-strawberry",
+  "safeId": "mint-fruits-vegetables-red-strawberry-7b1209c3b6",
+  "name": "Red Strawberry",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/7f1593d3062f92a21e7a8ea3088ed5a144e2841923fecce3cfca4b6437d3cf09",
+  "bytes": 1437972,
+  "sha256": "5bf9fe743b8cf09c101acdd682beba21a5ed851d55ba5871fbd35f18405fe35a",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-red-strawberry-7b1209c3b6/model.glb",
+  "note": "蔬果 · 19,824 三角 · 1.40×1.91×1.40 m",
+  "downloadedAt": "2027-01-01T08:23:13.394615+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/7f1593d3062f92a21e7a8ea3088ed5a144e2841923fecce3cfca4b6437d3cf09"
+}

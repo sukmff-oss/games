@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-character-base-mesh",
+  "safeId": "mint-characters-cartoon-character-base-mesh-54e58caa50",
+  "name": "Cartoon Character Base Mesh",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/2ef9d7fc0a50cdf42f460ec4d3c0c04569625ad2fbbbcef5e0dfa623848f5212",
+  "bytes": 1359824,
+  "sha256": "ab7e839f99437319be73c18219e018730ba9c75f5308bc7585a7c4051c78deae",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-character-base-mesh-54e58caa50/model.glb",
+  "note": "角色 · 19,922 三角 · 1.37×1.90×1.36 m",
+  "downloadedAt": "2027-01-01T10:20:12.569721+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/2ef9d7fc0a50cdf42f460ec4d3c0c04569625ad2fbbbcef5e0dfa623848f5212"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-blood-orange",
+  "safeId": "mint-fruits-vegetables-blood-orange-00c78d7c37",
+  "name": "Blood Orange",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/a790d87fee2919901e517586ce268404aec148815208f00307d98a5d52662eef",
+  "bytes": 1071376,
+  "sha256": "f3926b4f42138fc90298572f630b807efcfa809f992d838767b2690f7d405ab7",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-blood-orange-00c78d7c37/model.glb",
+  "note": "蔬果 · 19,070 三角 · 1.90×1.91×1.90 m",
+  "downloadedAt": "2026-12-31T12:49:46.480399+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/a790d87fee2919901e517586ce268404aec148815208f00307d98a5d52662eef"
+}

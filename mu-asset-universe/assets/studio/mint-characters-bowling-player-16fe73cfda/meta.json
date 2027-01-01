@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-bowling-player",
+  "safeId": "mint-characters-bowling-player-16fe73cfda",
+  "name": "Bowling Player",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/1e887218a779529322b99ccf25e79248e32759121843caec886e432d1c1999c2",
+  "bytes": 1456860,
+  "sha256": "f41adf7c8a0dcaa6c07447bb82c364702a6610f7db7ae78fc512342f417158da",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-bowling-player-16fe73cfda/model.glb",
+  "note": "角色 · 19,240 三角 · 1.33×1.90×1.81 m",
+  "downloadedAt": "2027-01-01T10:13:09.879657+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/1e887218a779529322b99ccf25e79248e32759121843caec886e432d1c1999c2"
+}

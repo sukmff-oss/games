@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-crime-scene-investigator",
+  "safeId": "mint-characters-crime-scene-investigator-b1aa455845",
+  "name": "Crime Scene Investigator",
+  "cat": "座騎",
+  "sub": "mount_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/d50fd1424bbe9f4ff3e8c05c3969dd8abb8d182daa3b6eddc18d0eef6c5d4316",
+  "bytes": 1545384,
+  "sha256": "1b3ed034d034f21a0db16fd8e1a94929943b30e6e2b4c7c02cf9f383cda35c32",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-crime-scene-investigator-b1aa455845/model.glb",
+  "note": "角色 · 18,774 三角 · 0.66×1.91×0.70 m",
+  "downloadedAt": "2027-01-01T10:44:09.960612+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/d50fd1424bbe9f4ff3e8c05c3969dd8abb8d182daa3b6eddc18d0eef6c5d4316"
+}

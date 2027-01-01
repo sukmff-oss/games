@@ -1,0 +1,21 @@
+{
+  "id": "mint-insects-blue-morpho-butterfly",
+  "safeId": "mint-insects-blue-morpho-butterfly-0249373c84",
+  "name": "Blue Morpho Butterfly",
+  "cat": "座騎",
+  "sub": "mount_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/08792b570e269c77884f299ba7a5c794b460c629d15ba1e1a82e21c54b7a47ad",
+  "bytes": 2252720,
+  "sha256": "b4809a4a778cbb220e8ff1d5a0db252e5097294ae0eccd993475bdb8a9405d7c",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-insects-blue-morpho-butterfly-0249373c84/model.glb",
+  "note": "昆蟲 · 19,466 三角 · 1.90×1.58×0.75 m",
+  "downloadedAt": "2026-12-31T12:43:28.301248+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/08792b570e269c77884f299ba7a5c794b460c629d15ba1e1a82e21c54b7a47ad"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-chibi-anime-girl-figurine",
+  "safeId": "mint-characters-chibi-anime-girl-figurine-f0039db7f2",
+  "name": "Chibi Anime Girl Figurine",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/2543c9279906e078d55390ee36cb07f38b9ce586d28eff304e2bfa116c4bf9ba",
+  "bytes": 1356756,
+  "sha256": "30dc8edc91eef1f9c36d0995c86741b4bd4986cff80ba407e9572ed881fb9976",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-chibi-anime-girl-figurine-f0039db7f2/model.glb",
+  "note": "角色 · 19,300 三角 · 1.23×1.91×1.24 m",
+  "downloadedAt": "2027-01-01T10:35:56.828824+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/2543c9279906e078d55390ee36cb07f38b9ce586d28eff304e2bfa116c4bf9ba"
+}

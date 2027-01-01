@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-zombie-girl",
+  "safeId": "mint-characters-cartoon-zombie-girl-fa9d45eaa2",
+  "name": "Cartoon Zombie Girl",
+  "cat": "怪物",
+  "sub": "mon_demon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/005d1380ca45d15f3fc12ab5718779fc39b317a7c28f82fdecfce854910a9766",
+  "bytes": 1598840,
+  "sha256": "05d90aa694dcd9eaf77087dadb3d912d0cbe46acc46606f88610cdf90020cbf7",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-zombie-girl-fa9d45eaa2/model.glb",
+  "note": "角色 · 19,272 三角 · 1.42×1.90×0.72 m",
+  "downloadedAt": "2026-12-31T03:07:09.923751+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/005d1380ca45d15f3fc12ab5718779fc39b317a7c28f82fdecfce854910a9766"
+}

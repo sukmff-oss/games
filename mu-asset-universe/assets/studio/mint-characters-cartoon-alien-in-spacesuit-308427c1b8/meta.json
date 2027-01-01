@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-alien-in-spacesuit",
+  "safeId": "mint-characters-cartoon-alien-in-spacesuit-308427c1b8",
+  "name": "Cartoon Alien in Spacesuit",
+  "cat": "怪物",
+  "sub": "mon_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/a1b812520b5e27e65a3813a9bcf2f7c1d797617456ca5e106d57a35324808a42",
+  "bytes": 1615528,
+  "sha256": "1da2fda159309e465f7f652ca5ecb86ed2f483ba1ad09ca63f1bda872a0b074a",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-alien-in-spacesuit-308427c1b8/model.glb",
+  "note": "角色 · 19,696 三角 · 1.06×1.91×0.88 m",
+  "downloadedAt": "2026-12-31T09:40:48.025548+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/a1b812520b5e27e65a3813a9bcf2f7c1d797617456ca5e106d57a35324808a42"
+}

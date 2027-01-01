@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-king-character",
+  "safeId": "mint-characters-cartoon-king-character-cc3bb08931",
+  "name": "Cartoon King Character",
+  "cat": "BOSS",
+  "sub": "boss_human",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/7a34d27138c46c3f8a1e92fe0e048cbafcab6a7679c18a7904ba06c78f511cc7",
+  "bytes": 1613732,
+  "sha256": "0221c7290aeaae6694eca11227e08e317a8ce43d2063f45b28a878eaef12c038",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-king-character-cc3bb08931/model.glb",
+  "note": "角色 · 19,398 三角 · 1.41×1.90×1.17 m",
+  "downloadedAt": "2026-12-31T10:18:59.943091+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/7a34d27138c46c3f8a1e92fe0e048cbafcab6a7679c18a7904ba06c78f511cc7"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-queen-character",
+  "safeId": "mint-characters-cartoon-queen-character-dd39ef4030",
+  "name": "Cartoon Queen Character",
+  "cat": "BOSS",
+  "sub": "boss_human",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/9ca34ce9a7b0a95daef044643f999a000ae89fedeca197724277f7ffc2a480e2",
+  "bytes": 1551792,
+  "sha256": "3146c767908500668e19bd65586ccbd81f1709bed193c170ef672f7860f062b7",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-queen-character-dd39ef4030/model.glb",
+  "note": "角色 · 18,402 三角 · 1.15×1.87×1.15 m",
+  "downloadedAt": "2026-12-31T10:19:02.534398+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/9ca34ce9a7b0a95daef044643f999a000ae89fedeca197724277f7ffc2a480e2"
+}

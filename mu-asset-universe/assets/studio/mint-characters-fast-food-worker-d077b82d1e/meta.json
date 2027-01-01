@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-fast-food-worker",
+  "safeId": "mint-characters-fast-food-worker-d077b82d1e",
+  "name": "Fast Food Worker",
+  "cat": "道具",
+  "sub": "prop_food",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/bd2b1dcde2112f3ae684fb6f62680a1bea892d3db29c45c2898149df1a2993a1",
+  "bytes": 1310872,
+  "sha256": "12f84f182e5144eb420abc8c73063b763ffafeca68ae9b88a722021e320ebf94",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-fast-food-worker-d077b82d1e/model.glb",
+  "note": "角色 · 19,026 三角 · 0.59×1.91×0.60 m",
+  "downloadedAt": "2027-01-01T10:54:13.178206+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/bd2b1dcde2112f3ae684fb6f62680a1bea892d3db29c45c2898149df1a2993a1"
+}

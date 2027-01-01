@@ -1,0 +1,21 @@
+{
+  "id": "mint-dinosaurs-cartoon-stegosaurus",
+  "safeId": "mint-dinosaurs-cartoon-stegosaurus-57a6b40d54",
+  "name": "Cartoon Stegosaurus",
+  "cat": "動物",
+  "sub": "animal_wild",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/9c3ee7f0e1e01ceb87495f5126272edc1f521d1e01dd9e0281d614ee03bcd7be",
+  "bytes": 1335320,
+  "sha256": "fca1c49907fb679832b96a2b73a8f2ba6ac26e379a231a29fc55b082bca2b69c",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-dinosaurs-cartoon-stegosaurus-57a6b40d54/model.glb",
+  "note": "恐龍 · 19,768 三角 · 0.90×1.23×1.89 m",
+  "downloadedAt": "2027-01-01T11:31:38.648678+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/9c3ee7f0e1e01ceb87495f5126272edc1f521d1e01dd9e0281d614ee03bcd7be"
+}

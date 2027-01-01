@@ -1,0 +1,21 @@
+{
+  "id": "mint-wild-animals-cartoon-leopard",
+  "safeId": "mint-wild-animals-cartoon-leopard-fdbe047621",
+  "name": "Cartoon Leopard",
+  "cat": "BOSS",
+  "sub": "boss_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/96adb9f7b397e22810994376b0dba8902e5b468dda4f554bd9cda36e9d39d7ca",
+  "bytes": 1334300,
+  "sha256": "48a6cc59ef189a3a53a4a7e9db4ae5c230739cb26b6f5b4a1216473fe332a083",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-wild-animals-cartoon-leopard-fdbe047621/model.glb",
+  "note": "野生動物 · 19,928 三角 · 0.93×1.64×1.92 m",
+  "downloadedAt": "2026-12-31T10:20:22.666514+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/96adb9f7b397e22810994376b0dba8902e5b468dda4f554bd9cda36e9d39d7ca"
+}

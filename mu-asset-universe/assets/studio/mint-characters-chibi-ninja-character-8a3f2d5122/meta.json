@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-chibi-ninja-character",
+  "safeId": "mint-characters-chibi-ninja-character-8a3f2d5122",
+  "name": "Chibi Ninja Character",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/d5ddbb480bd4c1c3368542f1c15c62c7f5dd8a7bec4e3c986a3d8950f5ad66d1",
+  "bytes": 1357116,
+  "sha256": "178e997df18ec8a2316ca031c3e418ffc1b8cd4f889c6f5f24d17f08a1dfc350",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-chibi-ninja-character-8a3f2d5122/model.glb",
+  "note": "角色 · 19,932 三角 · 1.37×1.90×1.10 m",
+  "downloadedAt": "2027-01-01T10:38:17.922435+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/d5ddbb480bd4c1c3368542f1c15c62c7f5dd8a7bec4e3c986a3d8950f5ad66d1"
+}

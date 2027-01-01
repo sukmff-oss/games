@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-lovebird",
+  "safeId": "mint-birds-lovebird-8207b74e99",
+  "name": "Lovebird",
+  "cat": "動物",
+  "sub": "animal_pet",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/11c9b093c7e9a5a257f63afbb3bf9aff4af17dde88320cf7f88f6eefc17daf55",
+  "bytes": 1889256,
+  "sha256": "01a7e2903917801f732dc4c6c1be0c83fab04d9b92a0bdfef60482bbcbc78a95",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-lovebird-8207b74e99/model.glb",
+  "note": "鳥類 · 18,808 三角 · 0.89×1.66×1.90 m",
+  "downloadedAt": "2027-01-01T11:24:12.882451+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/11c9b093c7e9a5a257f63afbb3bf9aff4af17dde88320cf7f88f6eefc17daf55"
+}

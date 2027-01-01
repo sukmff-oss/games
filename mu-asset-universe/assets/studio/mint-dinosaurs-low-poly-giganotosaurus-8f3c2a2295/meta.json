@@ -1,0 +1,21 @@
+{
+  "id": "mint-dinosaurs-low-poly-giganotosaurus",
+  "safeId": "mint-dinosaurs-low-poly-giganotosaurus-8f3c2a2295",
+  "name": "Low Poly Giganotosaurus",
+  "cat": "動物",
+  "sub": "animal_wild",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/ba02a41e282b4ae018ac69413d4e24b7a945e3c64b01d0f8f3775e197643c4fe",
+  "bytes": 1236608,
+  "sha256": "448c576c37d1a745ab2c468d9b94824d2e0e96c27d98e44e62060a2054666ed8",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-dinosaurs-low-poly-giganotosaurus-8f3c2a2295/model.glb",
+  "note": "恐龍 · 19,354 三角 · 0.73×1.78×1.90 m",
+  "downloadedAt": "2027-01-01T11:38:31.403024+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/ba02a41e282b4ae018ac69413d4e24b7a945e3c64b01d0f8f3775e197643c4fe"
+}

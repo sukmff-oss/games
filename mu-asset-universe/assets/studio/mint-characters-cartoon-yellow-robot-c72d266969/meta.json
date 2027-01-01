@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-yellow-robot",
+  "safeId": "mint-characters-cartoon-yellow-robot-c72d266969",
+  "name": "Cartoon Yellow Robot",
+  "cat": "BOSS",
+  "sub": "boss_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/78ce2e9bd9a1038044368876e79be5338c53776a22eed92002965af200cab29c",
+  "bytes": 1319492,
+  "sha256": "b7044c3d287395324856da1837ab21679533574cc99e616ef9727ebdaf563a4d",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-yellow-robot-c72d266969/model.glb",
+  "note": "角色 · 19,370 三角 · 1.89×1.77×0.89 m",
+  "downloadedAt": "2026-12-31T10:19:18.100699+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/78ce2e9bd9a1038044368876e79be5338c53776a22eed92002965af200cab29c"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-crash-test-dummy",
+  "safeId": "mint-characters-crash-test-dummy-ecf67c9cf2",
+  "name": "Crash Test Dummy",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/7d5e3496e02df04bf78eb610d3fbb6eca02e42e22025adb5465a37945b4549de",
+  "bytes": 1472088,
+  "sha256": "1710f1a87b21413a68cd16f3af29d1c111e2d83cf83b4fbd1d6d6a5814e3f6ef",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-crash-test-dummy-ecf67c9cf2/model.glb",
+  "note": "角色 · 19,604 三角 · 0.74×1.91×0.38 m",
+  "downloadedAt": "2027-01-01T10:43:10.539849+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/7d5e3496e02df04bf78eb610d3fbb6eca02e42e22025adb5465a37945b4549de"
+}

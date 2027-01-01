@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-king-penguin",
+  "safeId": "mint-birds-king-penguin-9fc4309bd0",
+  "name": "King Penguin",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/e992cb0e89bf207922e4453323de0cbdde3a2211ac4b3aefd56402fe39e0604d",
+  "bytes": 1402928,
+  "sha256": "8cf8b8ec6fc91f0207d2931d50dca5e31af4cedfdb3fe76a3d57121368f7818d",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-king-penguin-9fc4309bd0/model.glb",
+  "note": "鳥類 · 19,006 三角 · 0.87×1.91×0.84 m",
+  "downloadedAt": "2027-01-01T11:23:54.404662+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/e992cb0e89bf207922e4453323de0cbdde3a2211ac4b3aefd56402fe39e0604d"
+}

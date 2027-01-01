@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-golden-beet",
+  "safeId": "mint-fruits-vegetables-golden-beet-e42ee06aea",
+  "name": "Golden Beet",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/edf3b1c883e0f1d63b940f8133dc28cf5605f30732dc95aa8727da106e4017be",
+  "bytes": 1409112,
+  "sha256": "bceff0ae2906d5dadf195e6d11e62ee559ddd5a726ae5b35cc31a6829345505a",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-golden-beet-e42ee06aea/model.glb",
+  "note": "蔬果 · 18,692 三角 · 1.00×1.89×1.01 m",
+  "downloadedAt": "2027-01-01T08:22:07.518924+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/edf3b1c883e0f1d63b940f8133dc28cf5605f30732dc95aa8727da106e4017be"
+}

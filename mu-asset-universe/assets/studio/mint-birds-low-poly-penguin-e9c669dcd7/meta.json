@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-low-poly-penguin",
+  "safeId": "mint-birds-low-poly-penguin-e9c669dcd7",
+  "name": "Low Poly Penguin",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/0ffd672979168ab2d7a1b155ddf0ddce89ba3b014dc1d77375754f6c1cddc750",
+  "bytes": 1188396,
+  "sha256": "ec3b129c2afe0e2de78f470ad240e6f1dd35e53f668bc1f94f6a80c5df11cd9f",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-low-poly-penguin-e9c669dcd7/model.glb",
+  "note": "鳥類 · 19,188 三角 · 1.20×1.91×1.35 m",
+  "downloadedAt": "2027-01-01T11:24:28.450152+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/0ffd672979168ab2d7a1b155ddf0ddce89ba3b014dc1d77375754f6c1cddc750"
+}

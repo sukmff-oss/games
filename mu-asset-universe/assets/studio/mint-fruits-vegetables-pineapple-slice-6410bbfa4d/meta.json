@@ -1,0 +1,21 @@
+{
+  "id": "mint-fruits-vegetables-pineapple-slice",
+  "safeId": "mint-fruits-vegetables-pineapple-slice-6410bbfa4d",
+  "name": "Pineapple Slice",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/8ac2fc3e494ba803016300cf8ba9ec7049d261d38ebd647bbf5a9f6769043074",
+  "bytes": 1434268,
+  "sha256": "181592699f3859e74f264d18b2ec85068b6502a127ee38b641131839f6e4dd5d",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-fruits-vegetables-pineapple-slice-6410bbfa4d/model.glb",
+  "note": "蔬果 · 19,982 三角 · 1.92×1.89×0.57 m",
+  "downloadedAt": "2027-01-01T08:22:56.270362+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/8ac2fc3e494ba803016300cf8ba9ec7049d261d38ebd647bbf5a9f6769043074"
+}

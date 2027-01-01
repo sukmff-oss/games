@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-anime-girl-with-pink-hair",
+  "safeId": "mint-characters-anime-girl-with-pink-hair-a514e7ee38",
+  "name": "Anime Girl with Pink Hair",
+  "cat": "人物",
+  "sub": "human_body",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/01d8cfc02fb8d6b304992979d2cfdfdedd83bdf1f28087a0e3d9666d19f4f744",
+  "bytes": 1691608,
+  "sha256": "eb95e1d5ffafac8dc44245f7376d0c12ee444cac4f313ff5d9eeb04bd4906a16",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-anime-girl-with-pink-hair-a514e7ee38/model.glb",
+  "note": "角色 · 19,300 三角 · 0.68×1.89×0.57 m",
+  "downloadedAt": "2027-01-01T09:49:25.508129+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/01d8cfc02fb8d6b304992979d2cfdfdedd83bdf1f28087a0e3d9666d19f4f744"
+}

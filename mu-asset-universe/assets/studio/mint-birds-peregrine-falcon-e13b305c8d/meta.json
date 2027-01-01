@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-peregrine-falcon",
+  "safeId": "mint-birds-peregrine-falcon-e13b305c8d",
+  "name": "Falcon",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/52c9d69fba4e02134f173d9f94a50799ad6ab8fce58706ce15a7aa0c6a07abb1",
+  "bytes": 1723696,
+  "sha256": "a4925745dfd89c073c382fbe6893a320d20de8112e6b4cf3b4c8cb637504f7ed",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-peregrine-falcon-e13b305c8d/model.glb",
+  "note": "鳥類 · 18,998 三角 · 0.87×1.87×1.90 m",
+  "downloadedAt": "2027-01-01T11:23:07.535798+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/52c9d69fba4e02134f173d9f94a50799ad6ab8fce58706ce15a7aa0c6a07abb1"
+}

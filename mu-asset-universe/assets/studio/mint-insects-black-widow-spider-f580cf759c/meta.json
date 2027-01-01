@@ -1,0 +1,21 @@
+{
+  "id": "mint-insects-black-widow-spider",
+  "safeId": "mint-insects-black-widow-spider-f580cf759c",
+  "name": "Black Widow Spider",
+  "cat": "動物",
+  "sub": "animal_insect",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/00fd68ca28866f0afc187dc8a4785a681649f35c729f5334c6329c76159405ab",
+  "bytes": 1734256,
+  "sha256": "53b1d96e18237845b457302c2a7bc41e71d9475c11691e55f33cc7a025b873ec",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-insects-black-widow-spider-f580cf759c/model.glb",
+  "note": "昆蟲 · 18,620 三角 · 1.56×1.91×1.37 m",
+  "downloadedAt": "2026-12-31T09:14:06.094050+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/00fd68ca28866f0afc187dc8a4785a681649f35c729f5334c6329c76159405ab"
+}

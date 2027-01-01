@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-pileated-woodpecker",
+  "safeId": "mint-birds-pileated-woodpecker-d9cbf6d4c1",
+  "name": "Pileated Woodpecker",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/2ac6d0486147ade125d2743d6fa51afbb31316efdd7357237184d468ceec029e",
+  "bytes": 1660308,
+  "sha256": "636800a48aaa2b36eeab6fa4d6eb80b750676c3e4b15089f617073ad66ea8490",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-pileated-woodpecker-d9cbf6d4c1/model.glb",
+  "note": "鳥類 · 19,670 三角 · 0.54×1.88×0.93 m",
+  "downloadedAt": "2027-01-01T11:25:06.133896+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/2ac6d0486147ade125d2743d6fa51afbb31316efdd7357237184d468ceec029e"
+}

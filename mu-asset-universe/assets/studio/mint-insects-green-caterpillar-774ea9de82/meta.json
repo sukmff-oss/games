@@ -1,0 +1,21 @@
+{
+  "id": "mint-insects-green-caterpillar",
+  "safeId": "mint-insects-green-caterpillar-774ea9de82",
+  "name": "Green Caterpillar",
+  "cat": "動物",
+  "sub": "animal_insect",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/91d61832d254cf0bbf82dd10971e1f3ea0212397c9c4234d24d9ec8abbe439c4",
+  "bytes": 1466968,
+  "sha256": "295669adf60c9ec9a62d245fc447e7b1e7710ed887f37c7a334f67bda78dc6f3",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-insects-green-caterpillar-774ea9de82/model.glb",
+  "note": "昆蟲 · 19,846 三角 · 0.72×1.73×1.90 m",
+  "downloadedAt": "2026-12-31T19:29:14.126983+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/91d61832d254cf0bbf82dd10971e1f3ea0212397c9c4234d24d9ec8abbe439c4"
+}

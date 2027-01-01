@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-chibi-anime-schoolboy",
+  "safeId": "mint-characters-chibi-anime-schoolboy-65cdae9181",
+  "name": "Chibi Anime Schoolboy",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/3c0056f1673a0f2e4ceb799b1afab192eb868daa1bca23568de9e10b1e34b1a5",
+  "bytes": 1419500,
+  "sha256": "56a69ca3da33983586ba30f0d8d0ccf5f6e3ebf3a67e1ffed9df58c4e31e450e",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-chibi-anime-schoolboy-65cdae9181/model.glb",
+  "note": "角色 · 18,628 三角 · 1.08×1.91×1.04 m",
+  "downloadedAt": "2027-01-01T10:36:53.133581+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/3c0056f1673a0f2e4ceb799b1afab192eb868daa1bca23568de9e10b1e34b1a5"
+}

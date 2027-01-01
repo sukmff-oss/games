@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cello-player",
+  "safeId": "mint-characters-cello-player-25011da60c",
+  "name": "Cello Player",
+  "cat": "人物",
+  "sub": "human_style",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/39d527a697c02427eff67ee974fc1f837b42f3678a1a2b4e61ae59e6dc995e30",
+  "bytes": 1404576,
+  "sha256": "90fc9f9513a30024b64a6431929d13a99947c43b18ad0bf4b61336b7a8dc10df",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cello-player-25011da60c/model.glb",
+  "note": "角色 · 18,588 三角 · 1.22×1.91×1.36 m",
+  "downloadedAt": "2027-01-01T10:34:14.992596+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/39d527a697c02427eff67ee974fc1f837b42f3678a1a2b4e61ae59e6dc995e30"
+}

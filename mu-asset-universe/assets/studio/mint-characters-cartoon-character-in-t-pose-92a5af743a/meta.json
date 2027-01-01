@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-character-in-t-pose",
+  "safeId": "mint-characters-cartoon-character-in-t-pose-92a5af743a",
+  "name": "Cartoon Character in T-Pose",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/c34b944fbe8fd971b188ba877eff3bd3e7dc5a75fced6949d74448c2f2bf56d5",
+  "bytes": 1342476,
+  "sha256": "8acc9ef3a101f8a845a1fa87e736ecf2a2c4be506352b48efb294bb9fb54b2a7",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-character-in-t-pose-92a5af743a/model.glb",
+  "note": "角色 · 19,198 三角 · 1.81×1.90×0.63 m",
+  "downloadedAt": "2027-01-01T10:20:30.980488+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/c34b944fbe8fd971b188ba877eff3bd3e7dc5a75fced6949d74448c2f2bf56d5"
+}

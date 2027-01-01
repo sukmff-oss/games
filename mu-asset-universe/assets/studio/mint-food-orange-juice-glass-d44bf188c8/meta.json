@@ -1,0 +1,21 @@
+{
+  "id": "mint-food-orange-juice-glass",
+  "safeId": "mint-food-orange-juice-glass-d44bf188c8",
+  "name": "Orange Juice Glass",
+  "cat": "植物",
+  "sub": "plant_veg",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/46c0362ce66aeaf50ff0b4391ce84048f0c4e1ccdaaa1c1305a23cc6436ec857",
+  "bytes": 1306820,
+  "sha256": "fa0c7c54fd4967420611694762bc566317757efb033953a646bb33a247c7b570",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-food-orange-juice-glass-d44bf188c8/model.glb",
+  "note": "食物 · 19,530 三角 · 0.93×1.89×1.30 m",
+  "downloadedAt": "2026-12-31T12:49:10.019538+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/46c0362ce66aeaf50ff0b4391ce84048f0c4e1ccdaaa1c1305a23cc6436ec857"
+}

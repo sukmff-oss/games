@@ -1,0 +1,21 @@
+{
+  "id": "rig-595842766573",
+  "safeId": "rig-595842766573-97bd582f23",
+  "name": "hair tousled",
+  "cat": "裝備",
+  "sub": "equip_cloth",
+  "source": "NoLimitNexus/game-models",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/NoLimitNexus/game-models/HEAD/library/ours/parts/hair_tousled.glb",
+  "bytes": 69688,
+  "sha256": "bc52f25dfae8ecbb226b235059f74b54d4e73f470ac2e75afa1508eeb2970e70",
+  "bones": 23,
+  "skins": 1,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-595842766573-97bd582f23/model.glb",
+  "note": "GitHub 開源模型庫 · 🦴 骨骼綁定（23 根骨骼）",
+  "downloadedAt": "2027-01-01T11:12:28.597482+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/NoLimitNexus/game-models/HEAD/library/ours/parts/hair_tousled.glb"
+}

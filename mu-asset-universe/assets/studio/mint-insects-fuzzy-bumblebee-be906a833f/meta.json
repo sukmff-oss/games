@@ -1,0 +1,21 @@
+{
+  "id": "mint-insects-fuzzy-bumblebee",
+  "safeId": "mint-insects-fuzzy-bumblebee-be906a833f",
+  "name": "Fuzzy Bumblebee",
+  "cat": "動物",
+  "sub": "animal_insect",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/857834674c755f8ca8a7ea5690e72c4e690db542b5ff923a1ce66073ed371558",
+  "bytes": 1560312,
+  "sha256": "3dbda5114e7f9cd5a470c63445416bc53342d03285e8e1d8954384ccaf43fd95",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-insects-fuzzy-bumblebee-be906a833f/model.glb",
+  "note": "昆蟲 · 19,840 三角 · 1.93×1.77×1.74 m",
+  "downloadedAt": "2026-12-31T09:43:22.224346+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/857834674c755f8ca8a7ea5690e72c4e690db542b5ff923a1ce66073ed371558"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-skeleton",
+  "safeId": "mint-characters-cartoon-skeleton-06adf69c1f",
+  "name": "Cartoon Skeleton",
+  "cat": "動物",
+  "sub": "animal_wild",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/5a2f202b373fc216e2469f70f3bdcb3fc3df59c8fc03698628c89f0828e6eed2",
+  "bytes": 1299704,
+  "sha256": "1a08fbbf2a11f696fd0b4cab6be2d9b94fb41fa082afcba7b4f8e67cee828376",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-skeleton-06adf69c1f/model.glb",
+  "note": "角色 · 18,938 三角 · 1.91×1.75×1.90 m",
+  "downloadedAt": "2027-01-01T10:29:39.290849+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/5a2f202b373fc216e2469f70f3bdcb3fc3df59c8fc03698628c89f0828e6eed2"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-indian-man-character",
+  "safeId": "mint-characters-cartoon-indian-man-character-4c2e807f15",
+  "name": "Cartoon Indian Man Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/706089dac1d5f55c842a68ac750c4f014dbe230886391bed36e2b78396f960b4",
+  "bytes": 1443796,
+  "sha256": "9ec10174e16600dbcb89cb0ca0385347c51a200830f9c94bbafb16e1acaf41d8",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-indian-man-character-4c2e807f15/model.glb",
+  "note": "角色 · 19,134 三角 · 0.69×1.90×0.69 m",
+  "downloadedAt": "2027-01-01T10:25:20.577199+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/706089dac1d5f55c842a68ac750c4f014dbe230886391bed36e2b78396f960b4"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-dinosaurs-hatching-dinosaur-egg",
+  "safeId": "mint-dinosaurs-hatching-dinosaur-egg-dcd35b7b9c",
+  "name": "Hatching Dinosaur Egg",
+  "cat": "動物",
+  "sub": "animal_wild",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/4ddbe05325fd75a857139cde9eb9d8e68148ac010f79c0adf317776139e3025c",
+  "bytes": 1518044,
+  "sha256": "9aff53e172c7360aef47fa0cc18f656775e243f34f2179dc2ac604230eae9480",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-dinosaurs-hatching-dinosaur-egg-dcd35b7b9c/model.glb",
+  "note": "恐龍 · 18,930 三角 · 1.37×1.90×1.37 m",
+  "downloadedAt": "2027-01-01T11:36:43.948112+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/4ddbe05325fd75a857139cde9eb9d8e68148ac010f79c0adf317776139e3025c"
+}

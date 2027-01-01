@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-young-man-character",
+  "safeId": "mint-characters-cartoon-young-man-character-ce1a5e5643",
+  "name": "Cartoon Young Man Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/d0cc8fdd8ce0bdfbf6e85c7dde6968111be5aae9e9f298f2e5d4015cf1b2714f",
+  "bytes": 1417300,
+  "sha256": "e9b94e9aa8a6df655a457d04af816151e14504d6dfb5b1c2307016b64fd9ad79",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-young-man-character-ce1a5e5643/model.glb",
+  "note": "角色 · 18,776 三角 · 0.81×1.90×0.66 m",
+  "downloadedAt": "2027-01-01T10:33:32.506218+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/d0cc8fdd8ce0bdfbf6e85c7dde6968111be5aae9e9f298f2e5d4015cf1b2714f"
+}

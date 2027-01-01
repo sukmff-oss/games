@@ -1,0 +1,21 @@
+{
+  "id": "mint-birds-barn-swallow",
+  "safeId": "mint-birds-barn-swallow-762d2e2d0b",
+  "name": "Barn Swallow",
+  "cat": "動物",
+  "sub": "animal_bird",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/38ac642ea44851e91f237a3d038ae975c1ab73e16d7f6b2320d34432a4fa3ca2",
+  "bytes": 1727168,
+  "sha256": "d2441ef115c9014bec2c5b70251bd629266ae0553e8eaa398cdb1389588f505e",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-birds-barn-swallow-762d2e2d0b/model.glb",
+  "note": "鳥類 · 18,920 三角 · 1.89×1.49×1.06 m",
+  "downloadedAt": "2026-12-31T19:31:04.589035+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/38ac642ea44851e91f237a3d038ae975c1ab73e16d7f6b2320d34432a4fa3ca2"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-clay-cartoon-character",
+  "safeId": "mint-characters-clay-cartoon-character-9393855e40",
+  "name": "Clay Cartoon Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/a7b731281629b749890f477647b4394c1dd996db5893b0a45e8130eb7ebcf1e8",
+  "bytes": 1309956,
+  "sha256": "c99d55c6ed087f705675a31522bc5f964b913632994307ae6b5d67b8a483089f",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-clay-cartoon-character-9393855e40/model.glb",
+  "note": "角色 · 19,938 三角 · 1.74×1.90×0.85 m",
+  "downloadedAt": "2027-01-01T10:41:44.004764+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/a7b731281629b749890f477647b4394c1dd996db5893b0a45e8130eb7ebcf1e8"
+}

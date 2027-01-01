@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-blocky-zombie-character",
+  "safeId": "mint-characters-blocky-zombie-character-f5a5202d50",
+  "name": "Blocky Zombie Character",
+  "cat": "怪物",
+  "sub": "mon_demon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/3513cc229d8dab1337e9c25ff95a038c141b478a9f7f3ca72a22d94cc6f5ac1d",
+  "bytes": 1203092,
+  "sha256": "7b0db58d55c7fb0418192d59e0bd1cdcfee5e59c9ff88f0e19019a726c0275fc",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-blocky-zombie-character-f5a5202d50/model.glb",
+  "note": "角色 · 19,912 三角 · 1.90×1.69×0.49 m",
+  "downloadedAt": "2026-12-31T09:40:19.543688+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/3513cc229d8dab1337e9c25ff95a038c141b478a9f7f3ca72a22d94cc6f5ac1d"
+}

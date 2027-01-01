@@ -1,0 +1,21 @@
+{
+  "id": "mint-pets-betta-fish",
+  "safeId": "mint-pets-betta-fish-eb6100fa60",
+  "name": "Betta Fish",
+  "cat": "座騎",
+  "sub": "mount_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/a5c1d9bd7f3bcea33c5a6463a189f7cfe9c7b6b3a9e74679a5d6b86aeb42a206",
+  "bytes": 2053992,
+  "sha256": "5b7b9cbe11fbaadda8b980db93b4524c3d66c0ce4a586566e21f23804591692a",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-pets-betta-fish-eb6100fa60/model.glb",
+  "note": "寵物 · 19,178 三角 · 0.64×1.67×1.89 m",
+  "downloadedAt": "2026-12-31T20:51:26.463536+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/a5c1d9bd7f3bcea33c5a6463a189f7cfe9c7b6b3a9e74679a5d6b86aeb42a206"
+}

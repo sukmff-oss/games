@@ -1,0 +1,21 @@
+{
+  "id": "mint-insects-atlas-moth",
+  "safeId": "mint-insects-atlas-moth-ac1c16d710",
+  "name": "Atlas Moth",
+  "cat": "動物",
+  "sub": "animal_insect",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/cd60521ba13f0f1529b4ce7c200dcb116ed2c5a1566c2a844ac43ae724d1a1f5",
+  "bytes": 1710616,
+  "sha256": "ef6ac44820b918e8cd24c3690cecbfe95c56be13cc054cb1b6c400b6b95d1bf0",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-insects-atlas-moth-ac1c16d710/model.glb",
+  "note": "昆蟲 · 19,290 三角 · 1.90×0.84×0.34 m",
+  "downloadedAt": "2026-12-31T09:14:04.908939+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/cd60521ba13f0f1529b4ce7c200dcb116ed2c5a1566c2a844ac43ae724d1a1f5"
+}

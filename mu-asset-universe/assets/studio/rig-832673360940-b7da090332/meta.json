@@ -1,0 +1,21 @@
+{
+  "id": "rig-832673360940",
+  "safeId": "rig-832673360940-b7da090332",
+  "name": "海盜",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "Quaternius",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/Vuena/free-game-assets-mega-starter-cc0/HEAD/Characters/GLB/blocky_06_pirate.glb",
+  "bytes": 449348,
+  "sha256": "f7a4cd885798dad2d7f6646b78631ca64113071aa44e28a23c5cd280eec9a541",
+  "bones": 22,
+  "skins": 1,
+  "animations": 10,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-832673360940-b7da090332/model.glb",
+  "note": "Quaternius 低多邊形角色 · CC0 · 🦴 骨骼綁定（22 根骨骼） · 🎬 10 組動畫",
+  "downloadedAt": "2027-01-01T11:16:35.181598+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/Vuena/free-game-assets-mega-starter-cc0/HEAD/Characters/GLB/blocky_06_pirate.glb"
+}

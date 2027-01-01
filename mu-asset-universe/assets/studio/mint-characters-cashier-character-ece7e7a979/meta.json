@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cashier-character",
+  "safeId": "mint-characters-cashier-character-ece7e7a979",
+  "name": "Cashier Character",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/e95a419121840d38e262068f33645bb835383076fe8be726440936ed3f16586a",
+  "bytes": 1226888,
+  "sha256": "8a29fdcf165054d515a1e371279d3e08dcf2b5a6f81806d2b485c002f46a96f8",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cashier-character-ece7e7a979/model.glb",
+  "note": "角色 · 19,712 三角 · 0.69×1.90×0.53 m",
+  "downloadedAt": "2027-01-01T10:33:54.177413+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/e95a419121840d38e262068f33645bb835383076fe8be726440936ed3f16586a"
+}

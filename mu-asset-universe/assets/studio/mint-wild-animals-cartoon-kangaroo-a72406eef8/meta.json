@@ -1,0 +1,21 @@
+{
+  "id": "mint-wild-animals-cartoon-kangaroo",
+  "safeId": "mint-wild-animals-cartoon-kangaroo-a72406eef8",
+  "name": "Cartoon Kangaroo",
+  "cat": "BOSS",
+  "sub": "boss_beast",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/003ea067897189fae9dce5a612a4c56518fec601cd58bbf684f32f2e17f3804a",
+  "bytes": 1402284,
+  "sha256": "f2c1fc4c11e0d8757670677b9df3b3e551e35a14f84d670a4fc2f3c96e092686",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-wild-animals-cartoon-kangaroo-a72406eef8/model.glb",
+  "note": "野生動物 · 19,746 三角 · 1.01×1.90×1.13 m",
+  "downloadedAt": "2026-12-31T10:20:21.257888+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/003ea067897189fae9dce5a612a4c56518fec601cd58bbf684f32f2e17f3804a"
+}
