@@ -19,8 +19,8 @@
 import * as THREE from 'three';
 import { OrbitControls } from './vendor/OrbitControls.js?v=20260104';
 import { GLTFLoader } from './vendor/GLTFLoader.js?v=20260104';
-import { WarehouseManager } from './warehouse.js?v=20260105';
-import { saveStudioAsset, applyStudioSaved } from './studio-catalog.js?v=20260104';
+import { WarehouseManager } from './warehouse.js?v=20260108';
+import { saveStudioAsset, applyStudioSaved } from './studio-catalog.js?v=20260108';
 import { HeroCombatFX } from './hero-effects.js?v=20260104';
 
 const ROOT = '..';                                   // preview/ 的上一層就是專案根

@@ -281,10 +281,10 @@ export async function saveStudioAsset(item, options = {}) {
         if (!payload.url || !payload.bytes) throw new Error('下載服務沒有回傳有效的本地 GLB');
         return { ...payload, storage: 'project' };
       } catch (error) {
-        serviceAvailable = false;
-        // 預覽伺服器若沒有 API，改由瀏覽器下載；GLB 仍會做相同結構檢查。
-        if (!/JSON|HTTP 404|HTTP 405|Failed to fetch|NetworkError|Load failed/i.test(error.message)) {
-          // 後端明確判定的格式錯誤也交給前端檢查，避免純靜態預覽被誤判為不可用。
+        // 只有「服務不存在／連不上」才停用後端保存；內容層級錯誤（例如 400 素材本身
+        // 有外部資源）不能讓後端保存整個失效，否則後續素材都只能存到瀏覽器。
+        if (/HTTP 404|HTTP 405|HTTP 502|HTTP 503|Failed to fetch|NetworkError|Load failed|沒有回應 JSON/i.test(error.message)) {
+          serviceAvailable = false;
         }
       }
     }
@@ -298,7 +298,8 @@ export async function saveStudioAsset(item, options = {}) {
 export function studioMeta(item) {
   return {
     key: item.safeId, studio: true, reconstructed: Boolean(item.reconstructed), zh: item.name, en: item.source,
-    file: item.localUrl, bytes: item.bytes,
+    // 貼圖外掛、無法單檔保存的素材：改用來源網址直接預覽（相對 URI 由來源目錄解析）。
+    file: item.previewSourceUrl || item.localUrl, bytes: item.bytes,
     tag: `${item.sourceCat}／${item.sourceSubLabel}`,
     weapon: item.reconstructed ? '本地重建素材，不套用職業武器' : '原始素材，不套用職業武器',
     source_name: item.source, license_note: item.license,

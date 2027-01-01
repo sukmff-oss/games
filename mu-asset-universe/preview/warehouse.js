@@ -230,10 +230,12 @@ export class WarehouseManager {
   location(item) { return this.store.locations[item.id] || item.warehouse; }
   thumbUrl(item) { return window.MU_OFFLINE?.thumbs?.[item.thumb] || item.thumb; }
   studioSavedLabel(item) {
+    if (item.previewOnly && item.previewSourceUrl) return '來源網址預覽';
     return ({ project: '專案已保存', browser: '瀏覽器已保存', memory: '本次已載入' })[item.savedKind] || (item.saved ? '已保存' : '未保存');
   }
   studioDetailState(item) {
     if (item.pending) return '下載與檢查中';
+    if (item.previewOnly && item.previewSourceUrl) return '貼圖外掛素材：以來源網址預覽（未落地保存）';
     if (item.savedKind === 'project') return '已保存到專案';
     if (item.savedKind === 'browser') return '已保存到這個瀏覽器';
     if (item.savedKind === 'memory') return '已載入（重新整理後需重新下載）';
@@ -554,6 +556,46 @@ export class WarehouseManager {
     }
   }
 
+  async resolveStudioPreview(item) {
+    // 已保存 → 直接用本機 GLB
+    if (item.saved && item.localUrl && !item.downloadError) return item.localUrl;
+    // 已用來源網址預覽過 → 直接重用（貼圖外掛的素材重整頁就失效）
+    if (item.previewOnly && item.previewSourceUrl) return item.previewSourceUrl;
+    if (this.pendingStudio.has(item.id)) return '';
+    this.pendingStudio.add(item.id);
+    item.pending = true;
+    this.renderDetail(); this.renderGrid();
+    try {
+      try {
+        // 1) 先嘗試真正保存到專案（貼圖外掛的素材也會一併存下來）
+        const saved = await saveStudioAsset(item);
+        applyStudioSaved(item, saved);
+        this.renderNav();
+        this.clearStudioIssue(item);
+        return item.localUrl;
+      } catch (error) {
+        // 2) 保存不了（例如貼圖外掛）→ 改用來源網址直接預覽，不落地也能看
+        const preview = await saveStudioAsset(item, { allowExternal: true });
+        if (preview?.previewOnly && preview.url) {
+          item.previewSourceUrl = preview.url;
+          item.previewOnly = true;
+          item.downloadError = '';
+          item.previewError = '';
+          return preview.url;
+        }
+        throw error;
+      }
+    } catch (error) {
+      this.recordStudioIssue(item, 'download', error.message);
+      this.toast(`無法預覽「${item.name}」：${error.message}`);
+      return '';
+    } finally {
+      this.pendingStudio.delete(item.id);
+      item.pending = false;
+      this.renderDetail(); this.renderGrid();
+    }
+  }
+
   async preview(item, announce = true) {
     if (!item || this.deleted.has(item.id) || (item.studio && item.pending)) return;
     const token = ++this.token;
@@ -561,10 +603,8 @@ export class WarehouseManager {
     this.updateViewerNav();
     this.renderDetail();
     if (item.studio) {
-      if (!item.saved || !item.localUrl || item.downloadError) {
-        const ready = await this.ensureStudio(item);
-        if (!ready || token !== this.token) return;
-      }
+      const url = await this.resolveStudioPreview(item);
+      if (!url || token !== this.token) return;
       this.host.state.err = ''; this.host.state.warehouseItem = item;
       await this.host.loadClass(studioMeta(item));
       if (token !== this.token) return;
@@ -678,6 +718,7 @@ export class WarehouseManager {
   }
 
   async purgeLegacyDeleted() {
+    if (!await this.detectBackend()) return;              // 線上唯讀版不發任何刪除請求
     const ids = [...this.store.deleted];
     if (!ids.length) return;
     const key = `mu:purge-legacy:${ids.join(',')}`;
