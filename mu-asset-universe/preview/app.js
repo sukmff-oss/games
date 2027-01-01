@@ -17,11 +17,11 @@
  *                   逐聲聽得出誰對誰，用來驗節拍表本身對不對
  */
 import * as THREE from 'three';
-import { OrbitControls } from './vendor/OrbitControls.js?v=20260103';
-import { GLTFLoader } from './vendor/GLTFLoader.js?v=20260103';
-import { WarehouseManager } from './warehouse.js?v=20260103';
-import { saveStudioAsset, applyStudioSaved } from './studio-catalog.js?v=20260103';
-import { HeroCombatFX } from './hero-effects.js?v=20260103';
+import { OrbitControls } from './vendor/OrbitControls.js?v=20260104';
+import { GLTFLoader } from './vendor/GLTFLoader.js?v=20260104';
+import { WarehouseManager } from './warehouse.js?v=20260104';
+import { saveStudioAsset, applyStudioSaved } from './studio-catalog.js?v=20260104';
+import { HeroCombatFX } from './hero-effects.js?v=20260104';
 
 const ROOT = '..';                                   // preview/ 的上一層就是專案根
 const CLASS_ORDER = ['swordsman', 'mage', 'archer', 'magicword', 'priest'];
@@ -382,7 +382,7 @@ async function loadClass(keyOrMeta) {
       if (OFF && OFF[key]) {                              // 離線版：meta 内嵌
         state.meta = JSON.parse(offText(OFF[key].meta));
       } else {
-        const r = await fetch(`${ROOT}/assets/${key}/meta.json?v=20260103`, { cache: 'no-store' });
+        const r = await fetch(`${ROOT}/assets/${key}/meta.json?v=20260104`, { cache: 'no-store' });
         if (!r.ok) throw new Error(`meta.json ${r.status}`);
         state.meta = await r.json();
       }
@@ -1119,14 +1119,14 @@ async function loadCustomList() {
 
 async function loadBuiltInMeta(key) {
   if (OFF && OFF[key]) return JSON.parse(offText(OFF[key].meta));
-  const r = await fetch(`${ROOT}/assets/${key}/meta.json?v=20260103`, { cache: 'no-store' });
+  const r = await fetch(`${ROOT}/assets/${key}/meta.json?v=20260104`, { cache: 'no-store' });
   if (!r.ok) throw new Error(`${key}/meta.json ${r.status}`);
   return await r.json();
 }
 
 /* 自訂模組的 meta：音效沿用原職業（sfx_key），音效檔沒複製一份，還是指向 assets/sfx */
 async function loadCustomMeta(key) {
-  const r = await fetch(`${ROOT}/assets/custom/${key}/meta.json?v=20260103`, { cache: 'no-store' });
+  const r = await fetch(`${ROOT}/assets/custom/${key}/meta.json?v=20260104`, { cache: 'no-store' });
   if (!r.ok) throw new Error(`custom/${key}/meta.json ${r.status}`);
   return await r.json();
 }
@@ -1443,7 +1443,7 @@ CFG.model.downloadAllClasses = downloadAllClasses;
     if (OFF_MANIFEST) {                                    // 離線版：manifest 也内嵌
       sfx.manifest = OFF_MANIFEST;
     } else {
-      const r = await fetch(`${ROOT}/assets/sfx/manifest.json?v=20260103`, { cache: 'no-store' });
+      const r = await fetch(`${ROOT}/assets/sfx/manifest.json?v=20260104`, { cache: 'no-store' });
       if (!r.ok) throw new Error(`manifest.json ${r.status}`);
       sfx.manifest = (await r.json()).sfx;
     }
@@ -1461,7 +1461,7 @@ CFG.model.downloadAllClasses = downloadAllClasses;
   } else {
     for (const k of CLASS_ORDER) {
       try {
-        const r = await fetch(`${ROOT}/assets/${k}/meta.json?v=20260103`, { cache: 'no-store' });
+        const r = await fetch(`${ROOT}/assets/${k}/meta.json?v=20260104`, { cache: 'no-store' });
         if (!r.ok) throw new Error(String(r.status));
         metas[k] = await r.json();
       } catch (err) {

@@ -35,6 +35,7 @@ export class WarehouseManager {
     this.store = readStore();
     this.favorites = new Set(this.store.favorites);
     this.deleted = new Set(this.store.deleted);
+    setTimeout(() => this.purgeLegacyDeleted(), 900);   // 清理先前只移除卡片、沒刪檔的那些
     this.purchases = new Set(this.store.purchases);
     if (!this.store.chibiFavoritesV1) {
       for (const id of CHIBI_FAVORITES) this.favorites.add(id);
@@ -566,8 +567,45 @@ export class WarehouseManager {
   openMove(item) {
     this.openModal('移動資產到其他倉庫', `<p class="modal-lead">移動 <b>${esc(item.name)}</b>，資產本身與所有屬性都會保留。</p><label class="modal-field">目的倉庫<select id="moveTarget">${this.physicalWarehouses().map((w) => `<option value="${esc(w.id)}" ${w.id === this.location(item) ? 'selected' : ''}>${esc(w.name)}（${this.countFor(w.id)}）</option>`).join('')}</select></label><div class="modal-actions"><button data-modal="cancel">取消</button><button class="primary-action" data-modal="move" data-id="${esc(item.id)}">確認移動</button></div>`);
   }
+  // ── 真實刪除：把已保存的 GLB 檔案真的從磁碟刪掉（釋放空間）──────────
+  async purgeSavedAsset(item) {
+    if (!item) return;
+    const sid = item.sourceId || item.id;          // 介面 id 是 SRC-xxx，後端要的是純 id
+    const safe = item.safeId ? `&safeId=${encodeURIComponent(item.safeId)}` : '';
+    try {
+      const res = await fetch(`/api/studio/local?id=${encodeURIComponent(sid)}${safe}`, { method: 'DELETE' });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = await res.json();
+      const mb = (data.removed || 0) / 1048576;
+      this.toast(mb > 0
+        ? `已刪除「${item.name}」並釋放 ${mb.toFixed(1)} MB 磁碟空間`
+        : `已從倉庫移除「${item.name}」（此素材本來就沒保存檔案）`);
+    } catch {
+      this.toast(`已從倉庫移除「${item.name}」（此環境沒有後端，無法刪除實體檔案）`);
+    }
+  }
+
+  async purgeLegacyDeleted() {
+    const ids = [...this.store.deleted];
+    if (!ids.length) return;
+    const key = `mu:purge-legacy:${ids.join(',')}`;
+    try {
+      if (localStorage.getItem(key)) return;            // 同一批清單已清過
+      const res = await fetch('/api/studio/purge', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ids })
+      });
+      if (!res.ok) return;
+      const data = await res.json();
+      localStorage.setItem(key, '1');
+      const freed = (data.purged || []).reduce((a, x) => a + (x.removed || 0), 0);
+      const n = (data.purged || []).filter((x) => x.ok && x.removed > 0).length;
+      if (n > 0) setTimeout(() => this.toast(`已清理先前移除的 ${n} 個素材檔（釋放 ${(freed / 1048576).toFixed(1)} MB）`), 1200);
+    } catch { /* 線上靜態版沒有後端 → 略過 */ }
+  }
+
   openDelete(item) {
-    this.openModal('確認刪除資產', `<p class="modal-lead">要從倉庫移除 <b>${esc(item.name)}</b> 嗎？</p><p class="modal-note">即使名稱或外觀相同，也只會移除這一張卡片；其他重複素材與已保存 GLB 都不會刪除。之後可用「重設倉庫」復原。</p><div class="modal-actions"><button data-modal="cancel">取消</button><button class="danger solid" data-modal="delete" data-id="${esc(item.id)}">確認刪除</button></div>`);
+    this.openModal('確認刪除資產', `<p class="modal-lead">要從倉庫移除 <b>${esc(item.name)}</b> 嗎？</p><p class="modal-note">會同時<b>實體刪除</b>這個素材已保存的 GLB 檔案（釋放磁碟空間），並從保存清單移除。其他重複素材不受影響。之後可用「重設倉庫」復原卡片列表，但已刪除的檔案無法復原。</p><div class="modal-actions"><button data-modal="cancel">取消</button><button class="danger solid" data-modal="delete" data-id="${esc(item.id)}">確認刪除</button></div>`);
   }
   openAddWarehouse() {
     this.openModal('新增專屬倉庫', '<label class="modal-field">倉庫名稱<input id="newWarehouseName" maxlength="16" placeholder="例如：活動限定、待整理"></label><p class="modal-note">新增後可從資產詳情的「移動倉庫」，或直接拖放卡片到左側倉庫。</p><div class="modal-actions"><button data-modal="cancel">取消</button><button class="primary-action" data-modal="add">建立倉庫</button></div>');
@@ -595,6 +633,7 @@ export class WarehouseManager {
         this.renderDetail(); this.setPanels(false, false);
       }
       this.toast(`已刪除：${item.name}`);
+      this.purgeSavedAsset(item);          // 真的把磁碟上的 GLB 刪掉
     } else if (action === 'add') {
       const name = $('newWarehouseName').value.trim(); if (!name) { $('newWarehouseName').focus(); return; }
       const id = `custom-${Date.now().toString(36)}`; this.store.customWarehouses.push({ id, name }); this.save(); this.closeModal(); this.selectWarehouse(id); this.toast(`已建立「${name}」專屬倉庫。`);
