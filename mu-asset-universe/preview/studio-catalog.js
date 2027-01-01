@@ -1,5 +1,5 @@
-const CATALOG_URL = '../assets/studio/catalog.json?v=20260101';
-const LOCAL_INDEX_URL = '../assets/studio/local-index.json?v=20260101';
+const CATALOG_URL = '../assets/studio/catalog.json?v=20260102';
+const LOCAL_INDEX_URL = '../assets/studio/local-index.json?v=20260102';
 const MAX_BYTES = 160 * 1024 * 1024;
 const DB_NAME = 'mu-studio-assets-v1';
 const DB_STORE = 'models';
@@ -202,8 +202,16 @@ async function downloadInBrowser(item, options = {}) {
   return { ...metadata, url: URL.createObjectURL(new Blob([buffer], { type: 'model/gltf-binary' })), storage };
 }
 
+/* 舊快取的 local-index.json 可能是絕對路徑（'/assets/...'），在子路徑部署下
+   會解析成網域根目錄而 404 → 一律正規化成相對於 preview/ 的路徑。 */
+function normalizeLocalUrl(url) {
+  if (typeof url !== 'string') return url;
+  if (url.startsWith('/assets/')) return `../${url.slice(1)}`;
+  return url;
+}
+
 export async function loadStudioCatalog() {
-  const response = await fetch(CATALOG_URL);
+  const response = await fetch(CATALOG_URL, { cache: 'no-store' });
   if (!response.ok) throw new Error(`素材目錄讀取失敗（HTTP ${response.status}）`);
   const data = await response.json();
   let local = { items: [] };
@@ -217,13 +225,14 @@ export async function loadStudioCatalog() {
   } catch {
     serviceAvailable = false;
     try {
-      const localResponse = await fetch(LOCAL_INDEX_URL);
+      const localResponse = await fetch(LOCAL_INDEX_URL, { cache: 'no-store' });
       if (localResponse.ok) local = await localResponse.json();
     } catch { /* 目錄與瀏覽器保存仍可使用 */ }
     localError = '目前使用瀏覽器保存模式：可見卡片會自動下載並顯示 3D 預覽，模型保存在此瀏覽器。';
   }
   const browser = await readBrowserAssets();
-  const project = new Map((local.items || []).map((item) => [item.id, { ...item, storage: 'project' }]));
+  const project = new Map((local.items || []).map((item) => [item.id,
+    { ...item, storage: 'project', url: normalizeLocalUrl(item.url) }]));
   const items = data.items.map((raw) => {
     const disk = project.get(raw.id) || browser.get(raw.id);
     const sourceRigged = Boolean(raw.rigged) || (raw.tags || []).some((tag) => String(tag).includes('骨架'));

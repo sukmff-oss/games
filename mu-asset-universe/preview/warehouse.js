@@ -1,6 +1,6 @@
-import { BASE_WAREHOUSES, CHIBI_FAVORITES, PHOTO_MAGE_FAVORITES, CLASS_GENDERS, ELEMENTS, createCatalog, formatNumber } from './warehouse-data.js?v=20260101';
-import { ModelThumbnailManager } from './model-thumbnails.js?v=20260101';
-import { loadStudioCatalog, saveStudioAsset, applyStudioSaved, studioMeta, personStyle, hasRealSkeleton } from './studio-catalog.js?v=20260101';
+import { BASE_WAREHOUSES, CHIBI_FAVORITES, PHOTO_MAGE_FAVORITES, CLASS_GENDERS, ELEMENTS, createCatalog, formatNumber } from './warehouse-data.js?v=20260102';
+import { ModelThumbnailManager } from './model-thumbnails.js?v=20260102';
+import { loadStudioCatalog, saveStudioAsset, applyStudioSaved, studioMeta, personStyle, hasRealSkeleton } from './studio-catalog.js?v=20260102';
 
 const STORE_KEY = 'mu.asset.warehouse.v1';
 const PAGE_SIZE = 24;
