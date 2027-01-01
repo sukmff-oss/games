@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 701,
+  "count": 703,
   "items": [
     {
       "id": "robot",
@@ -13583,6 +13583,44 @@
       "extensionsRequired": [],
       "url": "../assets/studio/new-d4b67c3b13ea-5484f97e7d/model.glb",
       "note": "有骨骼綁定 · 5 組動畫 · 1,030 三角面"
+    },
+    {
+      "id": "mint-characters-cartoon-farmer-character",
+      "safeId": "mint-characters-cartoon-farmer-character-3640c117d0",
+      "name": "Cartoon Farmer Character",
+      "cat": "人物",
+      "sub": "human_cartoon",
+      "source": "mint.gg",
+      "license": "CC0",
+      "sourceUrl": "https://cdn.mint.gg/owned-artifacts/534d629bf4a3fc5be18c0acf370c06660d787b51e53f7be3722b30f137d18e8b",
+      "bytes": 1537764,
+      "sha256": "d984bef20bb163e98fc51d7cb553e7b76ce1be74efd31e8e832aad07276ad8f7",
+      "bones": 0,
+      "skins": 0,
+      "animations": 0,
+      "meshes": 1,
+      "extensionsRequired": [],
+      "url": "../assets/studio/mint-characters-cartoon-farmer-character-3640c117d0/model.glb",
+      "note": "角色 · 19,662 三角 · 1.52×1.90×1.19 m"
+    },
+    {
+      "id": "mint-characters-chibi-knight-character",
+      "safeId": "mint-characters-chibi-knight-character-2e748858cf",
+      "name": "Chibi Knight Character",
+      "cat": "人物",
+      "sub": "human_style",
+      "source": "mint.gg",
+      "license": "CC0",
+      "sourceUrl": "https://cdn.mint.gg/owned-artifacts/57288d45cf222a7b338066cd388a0a23ea4e5a801882ce35d6ed6634e6be8188",
+      "bytes": 1594456,
+      "sha256": "33b9b7f01a26f5704c0fcffe42b66868f51d40056a31682c871949fbdfa0235e",
+      "bones": 0,
+      "skins": 0,
+      "animations": 0,
+      "meshes": 1,
+      "extensionsRequired": [],
+      "url": "../assets/studio/mint-characters-chibi-knight-character-2e748858cf/model.glb",
+      "note": "角色 · 19,856 三角 · 1.24×1.90×1.40 m"
     }
   ]
 }

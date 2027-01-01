@@ -36,6 +36,7 @@ export class WarehouseManager {
     this.favorites = new Set(this.store.favorites);
     this.deleted = new Set(this.store.deleted);
     setTimeout(() => this.purgeLegacyDeleted(), 900);   // 清理先前只移除卡片、沒刪檔的那些
+    this.loadSharedPreset();                            // 套用共用倉庫設定（自訂分類 / 我的最愛 / 已刪除清單）
     this.purchases = new Set(this.store.purchases);
     if (!this.store.chibiFavoritesV1) {
       for (const id of CHIBI_FAVORITES) this.favorites.add(id);
@@ -75,6 +76,17 @@ export class WarehouseManager {
       localNote: $('studioLocalNote'), pagination: $('assetPagination'),
     };
     this.createExtraFilters();
+    // 線上（沒有後端）→ 唯讀模式：只能檢視與下載，變更只能在標準版做，線上刷新即同步
+    this.hasBackend = null;
+    this.readOnly = false;
+    this.detectBackend().then((ok) => {
+      this.readOnly = !ok;
+      const addBtn = $('addWarehouseBtn'), resetBtn = $('resetVaultBtn');
+      if (addBtn) addBtn.disabled = this.readOnly;
+      if (resetBtn) resetBtn.disabled = this.readOnly;
+      this.renderGrid();
+      if (this.current) this.renderDetail();
+    });
   }
 
   createExtraFilters() {
@@ -139,7 +151,81 @@ export class WarehouseManager {
   save() {
     this.store.favorites = [...this.favorites]; this.store.deleted = [...this.deleted]; this.store.purchases = [...this.purchases];
     try { localStorage.setItem(STORE_KEY, JSON.stringify(this.store)); } catch { this.toast('瀏覽器儲存空間不足，這次變更未能保存。'); }
+    this.pushSharedPreset();
   }
+
+  // ---------------------------------------------------------------- 唯讀模式
+  // 線上（GitHub Pages）沒有後端 → 只能檢視與下載；任何會改動倉庫狀態的動作
+  // 都只能在標準版（localhost:7100）做，做完線上刷新就會透過共用設定同步。
+  async detectBackend() {
+    if (this.hasBackend !== null && this.hasBackend !== undefined) return this.hasBackend;
+    try { const r = await fetch('/api/ping', { cache: 'no-store' }); this.hasBackend = !!r.ok; }
+    catch { this.hasBackend = false; }
+    return this.hasBackend;
+  }
+
+  async ensureWritable(action = '變更倉庫') {
+    if (await this.detectBackend()) return true;
+    this.toast(`線上版唯讀：只能檢視與下載。請到標準版（http://localhost:7100/preview/）${action}，完成後線上刷新就會同步。`);
+    return false;
+  }
+
+  // ---------------------------------------------------------------- 共用倉庫設定
+  // 自訂分類倉庫 / 資產位置 / 我的最愛 / 已刪除清單原本只存在瀏覽器 localStorage，
+  // localhost 與 GitHub Pages 不同網域 → 各自一份，線上永遠看不到本機的自訂倉庫。
+  // 改成讀 assets/studio/warehouse-preset.json（跟著程式部署，兩邊同一份），
+  // 本機 localStorage 仍可覆寫，最後再回寫這份檔案。
+  async loadSharedPreset() {
+    let preset = null;
+    try {
+      const res = await fetch('../assets/studio/warehouse-preset.json', { cache: 'no-store' });
+      if (!res.ok) return;
+      preset = await res.json();
+    } catch { return; }
+    if (!preset || typeof preset !== 'object') return;
+    let changed = false;
+    const known = new Set(this.store.customWarehouses.map((w) => w.id));
+    for (const w of preset.customWarehouses || []) {
+      if (!w || typeof w.id !== 'string' || typeof w.name !== 'string' || known.has(w.id)) continue;
+      this.store.customWarehouses.push({ id: w.id, name: w.name });
+      known.add(w.id); changed = true;
+    }
+    const locs = preset.locations && typeof preset.locations === 'object' ? preset.locations : {};
+    for (const [assetId, wh] of Object.entries(locs)) {
+      if (typeof assetId !== 'string' || typeof wh !== 'string') continue;
+      if (this.store.locations[assetId] === undefined) { this.store.locations[assetId] = wh; changed = true; }
+    }
+    for (const id of preset.favorites || []) {
+      if (typeof id === 'string' && !this.favorites.has(id)) { this.favorites.add(id); changed = true; }
+    }
+    for (const id of preset.deleted || []) {
+      if (typeof id === 'string' && !this.deleted.has(id)) { this.deleted.add(id); changed = true; }
+    }
+    if (!changed) return;
+    this.save();
+    this.renderNav(); this.renderGrid();
+    this.toast(`已套用共用倉庫設定（自訂分類 ${(preset.customWarehouses || []).length} 個）`);
+  }
+
+  // 標準版（localhost 有後端）把變更回寫來源，讓部署版下次更新時一致
+  pushSharedPreset() {
+    clearTimeout(this._presetTimer);
+    this._presetTimer = setTimeout(async () => {
+      try {
+        await fetch('/api/warehouse/preset', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            customWarehouses: this.store.customWarehouses,
+            locations: this.store.locations,
+            favorites: [...this.favorites],
+            deleted: [...this.deleted],
+          }),
+        });
+      } catch { /* 線上靜態版沒有後端，忽略 */ }
+    }, 1500);
+  }
+
   location(item) { return this.store.locations[item.id] || item.warehouse; }
   thumbUrl(item) { return window.MU_OFFLINE?.thumbs?.[item.thumb] || item.thumb; }
   studioSavedLabel(item) {
@@ -536,7 +622,9 @@ export class WarehouseManager {
     const issue = item.downloadError || item.previewError;
     const issueHtml = issue ? `<div class="source-error"><b>${item.saved ? '預覽不相容' : '無法保存'}／問題素材</b><p>${esc(issue)}</p><span>點選卡片可重試；不會改用未驗證的遠端模型。</span></div>` : '';
     const sourceHtml = item.studio ? `<p class="source-note">只播放 GLB 內建動畫；不會假裝有職業技能、音效或轉階招式。</p><div class="source-links">${item.saved ? `<a href="${esc(item.localUrl)}" download="${esc(item.safeId)}.glb">下載已保存 GLB</a>` : ''}${item.reconstructed ? '' : `<a href="${esc(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">原始模型來源</a>`}<a href="${esc(item.sourcePage)}" target="_blank" rel="noopener noreferrer">素材頁與授權</a></div>` : '';
-    this.els.detail.innerHTML = `<div class="detail-kicker">${esc(item.id)} · ${esc(item.rarity || item.type)}</div><h2>${esc(item.name)}</h2><p>${esc(item.subtitle)}</p>${issueHtml}<dl class="detail-stats">${stats.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>${sourceHtml}${shop}<div class="asset-actions"><button data-action="favorite" class="${this.favorites.has(item.id) ? 'favorite-on' : ''}">★ ${this.favorites.has(item.id) ? '移出最愛' : '加入最愛'}</button><button data-action="move">⇄ 移動倉庫</button><button data-action="delete" class="danger">刪除</button></div>`;
+    const ro = this.readOnly ? ' disabled' : '';
+    const roNote = this.readOnly ? '<p class="detail-readonly">線上版唯讀：只能檢視與下載。刪除／移動／收藏請到標準版（http://localhost:7100/preview/）操作，線上刷新就會同步。</p>' : '';
+    this.els.detail.innerHTML = `<div class="detail-kicker">${esc(item.id)} · ${esc(item.rarity || item.type)}</div><h2>${esc(item.name)}</h2><p>${esc(item.subtitle)}</p>${issueHtml}<dl class="detail-stats">${stats.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>${sourceHtml}${shop}<div class="asset-actions"><button data-action="favorite" class="${this.favorites.has(item.id) ? 'favorite-on' : ''}"${ro}>★ ${this.favorites.has(item.id) ? '移出最愛' : '加入最愛'}</button><button data-action="move"${ro}>⇄ 移動倉庫</button><button data-action="delete" class="danger"${ro}>刪除</button></div>${roNote}`;
   }
 
   async detailAction(e) {
@@ -548,14 +636,16 @@ export class WarehouseManager {
     else if (b.dataset.action === 'shop') this.openShop(item);
   }
 
-  toggleFavorite(item) {
+  async toggleFavorite(item) {
     if (!item) return;
+    if (!(await this.ensureWritable('收藏／取消收藏'))) return;
     if (this.favorites.has(item.id)) this.favorites.delete(item.id); else this.favorites.add(item.id);
     this.save(); this.renderNav(); this.renderGrid(); if (this.current?.id === item.id) this.renderDetail();
     this.toast(this.favorites.has(item.id) ? `已加入最愛：${item.name}` : `已移出最愛：${item.name}`);
   }
 
-  moveItem(item, warehouseId) {
+  async moveItem(item, warehouseId) {
+    if (!(await this.ensureWritable('移動倉庫'))) return;
     const w = this.physicalWarehouses().find((x) => x.id === warehouseId);
     if (!w) { this.toast('最愛、總覽與骨骼分類是自動檢視，請選擇實體倉庫。'); return; }
     this.store.locations[item.id] = warehouseId; this.save(); this.closeModal(); this.renderNav(); this.renderGrid(); this.renderDetail();
@@ -564,7 +654,8 @@ export class WarehouseManager {
 
   openModal(title, html) { this.els.modalTitle.textContent = title; this.els.modalBody.innerHTML = html; this.els.modal.hidden = false; }
   closeModal() { this.els.modal.hidden = true; this.els.modalBody.innerHTML = ''; }
-  openMove(item) {
+  async openMove(item) {
+    if (!(await this.ensureWritable('移動倉庫'))) return;
     this.openModal('移動資產到其他倉庫', `<p class="modal-lead">移動 <b>${esc(item.name)}</b>，資產本身與所有屬性都會保留。</p><label class="modal-field">目的倉庫<select id="moveTarget">${this.physicalWarehouses().map((w) => `<option value="${esc(w.id)}" ${w.id === this.location(item) ? 'selected' : ''}>${esc(w.name)}（${this.countFor(w.id)}）</option>`).join('')}</select></label><div class="modal-actions"><button data-modal="cancel">取消</button><button class="primary-action" data-modal="move" data-id="${esc(item.id)}">確認移動</button></div>`);
   }
   // ── 真實刪除：把已保存的 GLB 檔案真的從磁碟刪掉（釋放空間）──────────
@@ -581,7 +672,7 @@ export class WarehouseManager {
         ? `已刪除「${item.name}」並釋放 ${mb.toFixed(1)} MB 磁碟空間`
         : `已從倉庫移除「${item.name}」（此素材本來就沒保存檔案）`);
     } catch {
-      this.toast(`已從倉庫移除「${item.name}」（此環境沒有後端，無法刪除實體檔案）`);
+      this.toast(`線上版唯讀：無法刪除「${item.name}」的實體檔案。請到標準版（http://localhost:7100/preview/）刪除，線上刷新就會同步。`);
     }
   }
 
@@ -604,23 +695,27 @@ export class WarehouseManager {
     } catch { /* 線上靜態版沒有後端 → 略過 */ }
   }
 
-  openDelete(item) {
+  async openDelete(item) {
+    if (!(await this.ensureWritable('刪除素材'))) return;
     this.openModal('確認刪除資產', `<p class="modal-lead">要從倉庫移除 <b>${esc(item.name)}</b> 嗎？</p><p class="modal-note">會同時<b>實體刪除</b>這個素材已保存的 GLB 檔案（釋放磁碟空間），並從保存清單移除。其他重複素材不受影響。之後可用「重設倉庫」復原卡片列表，但已刪除的檔案無法復原。</p><div class="modal-actions"><button data-modal="cancel">取消</button><button class="danger solid" data-modal="delete" data-id="${esc(item.id)}">確認刪除</button></div>`);
   }
-  openAddWarehouse() {
+  async openAddWarehouse() {
+    if (!(await this.ensureWritable('新增專屬倉庫'))) return;
     this.openModal('新增專屬倉庫', '<label class="modal-field">倉庫名稱<input id="newWarehouseName" maxlength="16" placeholder="例如：活動限定、待整理"></label><p class="modal-note">新增後可從資產詳情的「移動倉庫」，或直接拖放卡片到左側倉庫。</p><div class="modal-actions"><button data-modal="cancel">取消</button><button class="primary-action" data-modal="add">建立倉庫</button></div>');
     setTimeout(() => $('newWarehouseName')?.focus(), 0);
   }
-  openReset() {
+  async openReset() {
+    if (!(await this.ensureWritable('重設倉庫'))) return;
     this.openModal('重設所有倉庫', '<p class="modal-lead">恢復預設資產、最愛、倉庫位置與商店紀錄？</p><p class="modal-note">原始 GLB、音效、已保存素材與專案檔案不受影響；問題素材標記也會清除。</p><div class="modal-actions"><button data-modal="cancel">取消</button><button class="danger solid" data-modal="reset">確認重設</button></div>');
   }
 
-  modalAction(e) {
+  async modalAction(e) {
     const b = e.target.closest('button[data-modal]'); if (!b) return;
     const action = b.dataset.modal;
     if (action === 'cancel') this.closeModal();
     else if (action === 'move') { const item = this.byId.get(b.dataset.id); if (item) this.moveItem(item, $('moveTarget').value); }
     else if (action === 'delete') {
+      if (!(await this.ensureWritable('刪除素材'))) return;
       const item = this.byId.get(b.dataset.id); if (!item) return;
       this.deleted.add(item.id); this.favorites.delete(item.id);
       if (item.id === `CHR-${item.classKey}`) document.querySelector(`#classList [data-k="${item.classKey}"]`)?.remove();
@@ -635,10 +730,15 @@ export class WarehouseManager {
       this.toast(`已刪除：${item.name}`);
       this.purgeSavedAsset(item);          // 真的把磁碟上的 GLB 刪掉
     } else if (action === 'add') {
+      if (!(await this.ensureWritable('新增專屬倉庫'))) return;
       const name = $('newWarehouseName').value.trim(); if (!name) { $('newWarehouseName').focus(); return; }
       const id = `custom-${Date.now().toString(36)}`; this.store.customWarehouses.push({ id, name }); this.save(); this.closeModal(); this.selectWarehouse(id); this.toast(`已建立「${name}」專屬倉庫。`);
-    } else if (action === 'reset') { localStorage.removeItem(STORE_KEY); location.reload(); }
+    } else if (action === 'reset') {
+      if (!(await this.ensureWritable('重設倉庫'))) return;
+      localStorage.removeItem(STORE_KEY); location.reload();
+    }
     else if (action === 'buy') {
+      if (!(await this.ensureWritable('購買角色'))) return;
       const classKey = b.dataset.class; const product = this.catalog.find((x) => x.classKey === classKey && x.type === 'character');
       if (!product || this.purchases.has(classKey)) return;
       if (this.store.gold < product.price) { this.toast('金幣不足，無法購買。'); return; }

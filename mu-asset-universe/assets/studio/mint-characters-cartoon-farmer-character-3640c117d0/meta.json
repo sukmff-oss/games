@@ -1,0 +1,21 @@
+{
+  "id": "mint-characters-cartoon-farmer-character",
+  "safeId": "mint-characters-cartoon-farmer-character-3640c117d0",
+  "name": "Cartoon Farmer Character",
+  "cat": "人物",
+  "sub": "human_cartoon",
+  "source": "mint.gg",
+  "license": "CC0",
+  "sourceUrl": "https://cdn.mint.gg/owned-artifacts/534d629bf4a3fc5be18c0acf370c06660d787b51e53f7be3722b30f137d18e8b",
+  "bytes": 1537764,
+  "sha256": "d984bef20bb163e98fc51d7cb553e7b76ce1be74efd31e8e832aad07276ad8f7",
+  "bones": 0,
+  "skins": 0,
+  "animations": 0,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/mint-characters-cartoon-farmer-character-3640c117d0/model.glb",
+  "note": "角色 · 19,662 三角 · 1.52×1.90×1.19 m",
+  "downloadedAt": "2027-01-01T10:22:24.062169+00:00",
+  "finalUrl": "https://cdn.mint.gg/owned-artifacts/534d629bf4a3fc5be18c0acf370c06660d787b51e53f7be3722b30f137d18e8b"
+}

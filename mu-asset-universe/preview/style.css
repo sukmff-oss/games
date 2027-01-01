@@ -447,6 +447,12 @@ button:focus-visible, input:focus-visible, select:focus-visible, .asset-card:foc
 .asset-actions button:first-child { grid-column: 1 / -1; }
 .asset-actions button:hover { border-color: var(--accent); color: var(--ink); }
 .asset-actions .favorite-on { color: #ffd75e; border-color: #8d6c25; }
+/* 線上版唯讀：沒有後端 → 禁用所有會改動倉庫狀態的按鈕 */
+.asset-actions button[disabled],
+.add-vault[disabled],
+.reset-vault[disabled] { opacity: .34; cursor: not-allowed; border-color: #2b333d; color: #58636e; }
+.asset-actions button[disabled]:hover { border-color: #2b333d; color: #58636e; }
+.detail-readonly { margin: 10px 0 0; padding: 8px 10px; border: 1px solid #38503f; border-radius: 4px; background: rgba(72, 120, 88, .14); color: #9cc6a9; font-size: 10px; line-height: 1.65; }
 .asset-actions .danger, .danger.solid { color: #ef8b81; border-color: #6e3836; }
 .danger.solid { background: #7e2f2b; color: #fff; border: 0; border-radius: 4px; padding: 8px 16px; cursor: pointer; }
 .skill-section, .equipped-box { margin-top: 13px; padding-top: 10px; border-top: 1px solid var(--line); }
