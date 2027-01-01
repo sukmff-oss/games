@@ -208,9 +208,10 @@ export class WarehouseManager {
   }
 
   // 標準版（localhost 有後端）把變更回寫來源，讓部署版下次更新時一致
-  pushSharedPreset() {
+  async pushSharedPreset() {
     clearTimeout(this._presetTimer);
     this._presetTimer = setTimeout(async () => {
+      if (!await this.detectBackend()) return;          // 線上靜態版沒有後端 → 不回寫
       try {
         await fetch('/api/warehouse/preset', {
           method: 'POST',
