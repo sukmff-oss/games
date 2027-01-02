@@ -1,5 +1,5 @@
-const CATALOG_URL = '../assets/studio/catalog.json?v=20260110';
-const LOCAL_INDEX_URL = '../assets/studio/local-index.json?v=20260110';
+const CATALOG_URL = '../assets/studio/catalog.json?v=20260111';
+const LOCAL_INDEX_URL = '../assets/studio/local-index.json?v=20260111';
 const MAX_BYTES = 160 * 1024 * 1024;
 const DB_NAME = 'mu-studio-assets-v1';
 const DB_STORE = 'models';

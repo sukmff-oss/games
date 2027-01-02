@@ -17,11 +17,11 @@
  *                   逐聲聽得出誰對誰，用來驗節拍表本身對不對
  */
 import * as THREE from 'three';
-import { OrbitControls } from './vendor/OrbitControls.js?v=20260110';
-import { GLTFLoader } from './vendor/GLTFLoader.js?v=20260110';
-import { WarehouseManager } from './warehouse.js?v=20260110';
-import { saveStudioAsset, applyStudioSaved } from './studio-catalog.js?v=20260110';
-import { HeroCombatFX } from './hero-effects.js?v=20260110';
+import { OrbitControls } from './vendor/OrbitControls.js?v=20260111';
+import { GLTFLoader } from './vendor/GLTFLoader.js?v=20260111';
+import { WarehouseManager } from './warehouse.js?v=20260111';
+import { saveStudioAsset, applyStudioSaved } from './studio-catalog.js?v=20260111';
+import { HeroCombatFX } from './hero-effects.js?v=20260111';
 
 const ROOT = '..';                                   // preview/ 的上一層就是專案根
 const CLASS_ORDER = ['swordsman', 'mage', 'archer', 'magicword', 'priest'];
@@ -382,7 +382,7 @@ async function loadClass(keyOrMeta) {
       if (OFF && OFF[key]) {                              // 離線版：meta 内嵌
         state.meta = JSON.parse(offText(OFF[key].meta));
       } else {
-        const r = await fetch(`${ROOT}/assets/${key}/meta.json?v=20260110`, { cache: 'no-store' });
+        const r = await fetch(`${ROOT}/assets/${key}/meta.json?v=20260111`, { cache: 'no-store' });
         if (!r.ok) throw new Error(`meta.json ${r.status}`);
         state.meta = await r.json();
       }
@@ -405,12 +405,28 @@ async function loadClass(keyOrMeta) {
     });
     if (m.chibi || m.studio) {
       // Tripo 輸出的原點不固定；只調整整體位置，不複製或改寫人物網格。
+      // 不可用 Box3.setFromObject()：它對 SkinnedMesh 會改用動態包盒
+      // (computeBoundingBox)，骨架 bind pose 常回傳 NaN → Root_Scene.position
+      // 變成 NaN，整個怪物模型就看不見（點選後視窗沒有預覽圖）。
+      // 改用與 frameCamera() 相同的「原始網格空間」包盒，並檢查是否為有限值。
       gltf.scene.updateMatrixWorld(true);
-      const box = new THREE.Box3().setFromObject(gltf.scene);
-      const center = box.getCenter(new THREE.Vector3());
-      gltf.scene.position.x -= center.x;
-      gltf.scene.position.y -= box.min.y;
-      gltf.scene.position.z -= center.z;
+      const box = new THREE.Box3();
+      gltf.scene.traverse((o) => {
+        if (!o.isMesh || !o.geometry?.attributes?.position) return;
+        if (!o.geometry.boundingBox) o.geometry.computeBoundingBox();
+        const local = o.geometry.boundingBox;
+        if (local && !local.isEmpty()) box.union(local.clone().applyMatrix4(o.matrixWorld));
+      });
+      if (!box.isEmpty()) {
+        const c = box.getCenter(new THREE.Vector3());
+        const finite = Number.isFinite(c.x) && Number.isFinite(c.y)
+          && Number.isFinite(c.z) && Number.isFinite(box.min.y);
+        if (finite) {
+          gltf.scene.position.x -= c.x;
+          gltf.scene.position.y -= box.min.y;
+          gltf.scene.position.z -= c.z;
+        }
+      }
     }
     scene.add(gltf.scene);
     frameCamera(gltf.scene);
@@ -1119,14 +1135,14 @@ async function loadCustomList() {
 
 async function loadBuiltInMeta(key) {
   if (OFF && OFF[key]) return JSON.parse(offText(OFF[key].meta));
-  const r = await fetch(`${ROOT}/assets/${key}/meta.json?v=20260110`, { cache: 'no-store' });
+  const r = await fetch(`${ROOT}/assets/${key}/meta.json?v=20260111`, { cache: 'no-store' });
   if (!r.ok) throw new Error(`${key}/meta.json ${r.status}`);
   return await r.json();
 }
 
 /* 自訂模組的 meta：音效沿用原職業（sfx_key），音效檔沒複製一份，還是指向 assets/sfx */
 async function loadCustomMeta(key) {
-  const r = await fetch(`${ROOT}/assets/custom/${key}/meta.json?v=20260110`, { cache: 'no-store' });
+  const r = await fetch(`${ROOT}/assets/custom/${key}/meta.json?v=20260111`, { cache: 'no-store' });
   if (!r.ok) throw new Error(`custom/${key}/meta.json ${r.status}`);
   return await r.json();
 }
@@ -1443,7 +1459,7 @@ CFG.model.downloadAllClasses = downloadAllClasses;
     if (OFF_MANIFEST) {                                    // 離線版：manifest 也内嵌
       sfx.manifest = OFF_MANIFEST;
     } else {
-      const r = await fetch(`${ROOT}/assets/sfx/manifest.json?v=20260110`, { cache: 'no-store' });
+      const r = await fetch(`${ROOT}/assets/sfx/manifest.json?v=20260111`, { cache: 'no-store' });
       if (!r.ok) throw new Error(`manifest.json ${r.status}`);
       sfx.manifest = (await r.json()).sfx;
     }
@@ -1461,7 +1477,7 @@ CFG.model.downloadAllClasses = downloadAllClasses;
   } else {
     for (const k of CLASS_ORDER) {
       try {
-        const r = await fetch(`${ROOT}/assets/${k}/meta.json?v=20260110`, { cache: 'no-store' });
+        const r = await fetch(`${ROOT}/assets/${k}/meta.json?v=20260111`, { cache: 'no-store' });
         if (!r.ok) throw new Error(String(r.status));
         metas[k] = await r.json();
       } catch (err) {
