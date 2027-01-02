@@ -1,6 +1,6 @@
-import { BASE_WAREHOUSES, CHIBI_FAVORITES, PHOTO_MAGE_FAVORITES, CLASS_GENDERS, ELEMENTS, createCatalog, formatNumber } from './warehouse-data.js?v=20260102';
-import { ModelThumbnailManager } from './model-thumbnails.js?v=20260102';
-import { loadStudioCatalog, saveStudioAsset, applyStudioSaved, studioMeta, personStyle, hasRealSkeleton } from './studio-catalog.js?v=20260102';
+import { BASE_WAREHOUSES, CHIBI_FAVORITES, PHOTO_MAGE_FAVORITES, CLASS_GENDERS, ELEMENTS, createCatalog, formatNumber } from './warehouse-data.js?v=20260110';
+import { ModelThumbnailManager } from './model-thumbnails.js?v=20260110';
+import { loadStudioCatalog, saveStudioAsset, applyStudioSaved, studioMeta, personStyle, hasRealSkeleton } from './studio-catalog.js?v=20260110';
 
 const STORE_KEY = 'mu.asset.warehouse.v1';
 const PAGE_SIZE = 24;
@@ -159,9 +159,15 @@ export class WarehouseManager {
   // 都只能在標準版（localhost:7100）做，做完線上刷新就會透過共用設定同步。
   async detectBackend() {
     if (this.hasBackend !== null && this.hasBackend !== undefined) return this.hasBackend;
-    try { const r = await fetch('/api/ping', { cache: 'no-store' }); this.hasBackend = !!r.ok; }
-    catch { this.hasBackend = false; }
-    return this.hasBackend;
+    // 同時只探測一次：標準版與線上版共用這段，避免重複打 /api/ping
+    if (!this._backendProbe) {
+      this._backendProbe = (async () => {
+        try { const r = await fetch('/api/ping', { cache: 'no-store' }); this.hasBackend = !!r.ok; }
+        catch { this.hasBackend = false; }
+        return this.hasBackend;
+      })();
+    }
+    return this._backendProbe;
   }
 
   async ensureWritable(action = '變更倉庫') {
@@ -184,6 +190,32 @@ export class WarehouseManager {
     } catch { return; }
     if (!preset || typeof preset !== 'object') return;
     let changed = false;
+    // 線上版（GitHub Pages，沒有後端）→ 共用設定是唯一權威來源，必須「覆寫」而不是「只補缺」。
+    // 否則舊的「勇者大陸地圖」等殘留倉庫會永遠留在瀏覽器裡，本機新增的「待改骨骼」也永遠看不到。
+    if (!(await this.detectBackend())) {
+      const baseFavorites = [...CHIBI_FAVORITES, ...PHOTO_MAGE_FAVORITES];
+      const warehouses = (preset.customWarehouses || [])
+        .filter((w) => w && typeof w.id === 'string' && typeof w.name === 'string')
+        .map((w) => ({ id: w.id, name: w.name }));
+      const locations = {};
+      const presetLocs = preset.locations && typeof preset.locations === 'object' ? preset.locations : {};
+      for (const [assetId, wh] of Object.entries(presetLocs)) {
+        if (typeof assetId === 'string' && typeof wh === 'string') locations[assetId] = wh;
+      }
+      const favorites = [...new Set([...baseFavorites, ...(preset.favorites || []).filter((id) => typeof id === 'string')])];
+      const deleted = [...new Set((preset.deleted || []).filter((id) => typeof id === 'string'))];
+      const sameLoc = JSON.stringify(Object.entries(this.store.locations).sort()) === JSON.stringify(Object.entries(locations).sort());
+      const sameFav = JSON.stringify([...this.favorites].sort()) === JSON.stringify([...favorites].sort());
+      const sameDel = JSON.stringify([...this.deleted].sort()) === JSON.stringify([...deleted].sort());
+      if (JSON.stringify(this.store.customWarehouses) !== JSON.stringify(warehouses)) { this.store.customWarehouses = warehouses; changed = true; }
+      if (!sameLoc) { this.store.locations = locations; changed = true; }
+      if (!sameFav) { this.favorites = new Set(favorites); changed = true; }
+      if (!sameDel) { this.deleted = new Set(deleted); changed = true; }
+      if (!changed) return;
+      this.save();
+      if (this.els) { this.renderNav(); this.renderGrid(); this.toast(`已同步共用倉庫設定（自訂分類 ${warehouses.length} 個）`); }
+      return;
+    }
     const known = new Set(this.store.customWarehouses.map((w) => w.id));
     for (const w of preset.customWarehouses || []) {
       if (!w || typeof w.id !== 'string' || typeof w.name !== 'string' || known.has(w.id)) continue;

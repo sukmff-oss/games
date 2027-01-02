@@ -1,0 +1,24 @@
+{
+  "id": "rig-character-ghost-61",
+  "safeId": "rig-character-ghost-61-511703ea24",
+  "name": "character ghost",
+  "cat": "怪物",
+  "sub": "mon_demon",
+  "source": "Kenney",
+  "license": "依 Kenney 原始授權",
+  "sourceUrl": "https://raw.githubusercontent.com/shorepine/kenney/main/3d/graveyard/character-ghost.glb",
+  "bytes": 114016,
+  "sha256": "d4334bc0c7c0ca27924e238b47fe5b0984f4f6bbaeaa55f7e75d0287e8935895",
+  "bones": 0,
+  "skins": 0,
+  "animations": 32,
+  "meshes": 3,
+  "extensionsRequired": [],
+  "external": [
+    "Textures/colormap.png"
+  ],
+  "url": "../assets/studio/rig-character-ghost-61-511703ea24/model.glb",
+  "note": "真實 GLB · static / idle / walk",
+  "downloadedAt": "2027-01-01T18:06:46.886977+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/shorepine/kenney/main/3d/graveyard/character-ghost.glb"
+}

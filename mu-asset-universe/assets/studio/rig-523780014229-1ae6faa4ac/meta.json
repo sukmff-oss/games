@@ -1,0 +1,21 @@
+{
+  "id": "rig-523780014229",
+  "safeId": "rig-523780014229-1ae6faa4ac",
+  "name": "Wasp",
+  "cat": "動物",
+  "sub": "animal_insect",
+  "source": "Quaternius",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/easy_enemies_pack/Wasp.glb",
+  "bytes": 441256,
+  "sha256": "050fe9f39c61f62c00691303fa44f85cbd6548d385f27d95011fa9936d2b48a3",
+  "bones": 29,
+  "skins": 1,
+  "animations": 3,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-523780014229-1ae6faa4ac/model.glb",
+  "note": "Quaternius 動畫包 · CC0 · 🦴 骨骼綁定（29 根骨骼） · 🎬 3 組動畫",
+  "downloadedAt": "2027-01-02T05:06:35.574446+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/easy_enemies_pack/Wasp.glb"
+}

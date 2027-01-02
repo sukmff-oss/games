@@ -1,0 +1,21 @@
+{
+  "id": "rig-character-119",
+  "safeId": "rig-character-119-ccb8e5e6de",
+  "name": "Character",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "Quaternius",
+  "license": "依 Quaternius 原始授權",
+  "sourceUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/platformer_game_pack/Character.glb",
+  "bytes": 453384,
+  "sha256": "140d72d10993ebe83815170fc0a061a9190b499e41b63ded0e10c8c4ec876108",
+  "bones": 29,
+  "skins": 4,
+  "animations": 18,
+  "meshes": 4,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-character-119-ccb8e5e6de/model.glb",
+  "note": "真實 GLB · CharacterArmature|Death / CharacterArmature|Duck / CharacterArmature|HitReact",
+  "downloadedAt": "2027-01-02T05:06:37.564416+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/platformer_game_pack/Character.glb"
+}

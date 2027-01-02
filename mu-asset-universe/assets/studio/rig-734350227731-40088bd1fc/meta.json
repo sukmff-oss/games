@@ -1,0 +1,21 @@
+{
+  "id": "rig-734350227731",
+  "safeId": "rig-734350227731-40088bd1fc",
+  "name": "Skull",
+  "cat": "怪物",
+  "sub": "mon_beast",
+  "source": "Quaternius",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/platformer_game_pack/Skull.glb",
+  "bytes": 121376,
+  "sha256": "3d8e50d4c94b0f3b9c55414d68c8e71776272cc685035cc430b3284121fe7050",
+  "bones": 5,
+  "skins": 1,
+  "animations": 10,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-734350227731-40088bd1fc/model.glb",
+  "note": "Quaternius 動畫包 · CC0 · 🦴 骨骼綁定（5 根骨骼） · 🎬 10 組動畫",
+  "downloadedAt": "2027-01-01T17:21:01.908413+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/platformer_game_pack/Skull.glb"
+}

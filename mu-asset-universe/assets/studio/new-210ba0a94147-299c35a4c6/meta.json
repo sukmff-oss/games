@@ -1,0 +1,21 @@
+{
+  "id": "new-210ba0a94147",
+  "safeId": "new-210ba0a94147-299c35a4c6",
+  "name": "Skeleton Minion",
+  "cat": "人物",
+  "sub": "human_blocky",
+  "source": "KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0/main/addons/kaykit_character_pack_skeletons/Characters/gltf/Skeleton_Minion.glb",
+  "bytes": 4814296,
+  "sha256": "6ffc003f895bed0b074791e0e490846210a2e2f8fc7da300aba53cc185f95968",
+  "bones": 41,
+  "skins": 1,
+  "animations": 95,
+  "meshes": 9,
+  "extensionsRequired": [],
+  "url": "../assets/studio/new-210ba0a94147-299c35a4c6/model.glb",
+  "note": "有骨骼綁定 · 95 組動畫 · 5,288 三角面",
+  "downloadedAt": "2027-01-02T05:06:33.588409+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0/main/addons/kaykit_character_pack_skeletons/Characters/gltf/Skeleton_Minion.glb"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rig-364374193218",
+  "safeId": "rig-364374193218-faf5a014c3",
+  "name": "Snake",
+  "cat": "動物",
+  "sub": "animal_wild",
+  "source": "Quaternius",
+  "license": "CC0",
+  "sourceUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/easy_enemies_pack/Snake.glb",
+  "bytes": 216696,
+  "sha256": "70b4af1088dec939e167b07c0a5e69992a4851beac8bd24a9da1189b65ae101c",
+  "bones": 15,
+  "skins": 1,
+  "animations": 4,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-364374193218-faf5a014c3/model.glb",
+  "note": "Quaternius 動畫包 · CC0 · 🦴 骨骼綁定（15 根骨骼） · 🎬 4 組動畫",
+  "downloadedAt": "2027-01-01T17:21:02.835900+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/HEAD/public/glb/easy_enemies_pack/Snake.glb"
+}

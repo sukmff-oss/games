@@ -1,0 +1,21 @@
+{
+  "id": "rig-242305688159",
+  "safeId": "rig-242305688159-0644e1b8d6",
+  "name": "小老鼠",
+  "cat": "人物",
+  "sub": "human_real",
+  "source": "Babylon.js",
+  "license": "各模型原始授權（詳見來源）",
+  "sourceUrl": "https://raw.githubusercontent.com/BabylonJS/Assets/HEAD/mixamo/Animations/Mousey_walking.glb",
+  "bytes": 30976408,
+  "sha256": "cf39154d60b1cb88ac5b4b4660ed6fc7a3f932ed1fe64764f4eaa15901c76954",
+  "bones": 57,
+  "skins": 1,
+  "animations": 1,
+  "meshes": 1,
+  "extensionsRequired": [],
+  "url": "../assets/studio/rig-242305688159-0644e1b8d6/model.glb",
+  "note": "Babylon.js 官方資產庫 · 🦴 骨骼綁定（57 根骨骼） · 🎬 1 組動畫",
+  "downloadedAt": "2027-01-01T11:14:42.310970+00:00",
+  "finalUrl": "https://raw.githubusercontent.com/BabylonJS/Assets/HEAD/mixamo/Animations/Mousey_walking.glb"
+}
