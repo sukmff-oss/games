@@ -82,7 +82,21 @@ export class WarehouseManager {
     this.detectBackend().then((ok) => {
       this.readOnly = !ok;
       const addBtn = $('addWarehouseBtn'), resetBtn = $('resetVaultBtn');
-      if (addBtn) addBtn.disabled = this.readOnly;
+      if (addBtn) {
+        addBtn.disabled = this.readOnly;
+        // 線上版（唯讀）→ 直接隱藏「新增專屬倉庫」按鈕。
+        // 只 disable 會讓按鈕仍以灰色可見，使用者以為能點；
+        // 隱藏後線上版只保留瀏覽與下載，符合唯讀設計。
+        if (this.readOnly) {
+          addBtn.hidden = true;
+          addBtn.style.display = 'none';
+          addBtn.setAttribute('aria-hidden', 'true');
+        } else {
+          addBtn.hidden = false;
+          addBtn.style.display = '';
+          addBtn.removeAttribute('aria-hidden');
+        }
+      }
       if (resetBtn) resetBtn.disabled = this.readOnly;
       this.renderGrid();
       if (this.current) this.renderDetail();
@@ -774,6 +788,7 @@ export class WarehouseManager {
     this.openModal('確認刪除資產', `<p class="modal-lead">要從倉庫移除 <b>${esc(item.name)}</b> 嗎？</p><p class="modal-note">會同時<b>實體刪除</b>這個素材已保存的 GLB 檔案（釋放磁碟空間），並從保存清單移除。其他重複素材不受影響。之後可用「重設倉庫」復原卡片列表，但已刪除的檔案無法復原。</p><div class="modal-actions"><button data-modal="cancel">取消</button><button class="danger solid" data-modal="delete" data-id="${esc(item.id)}">確認刪除</button></div>`);
   }
   async openAddWarehouse() {
+    // 線上版（唯讀）→ 禁止建立新倉庫。按鈕已隱藏，這裡再擋一次防止被繞過。
     if (!(await this.ensureWritable('新增專屬倉庫'))) return;
     this.openModal('新增專屬倉庫', '<label class="modal-field">倉庫名稱<input id="newWarehouseName" maxlength="16" placeholder="例如：活動限定、待整理"></label><p class="modal-note">新增後可從資產詳情的「移動倉庫」，或直接拖放卡片到左側倉庫。</p><div class="modal-actions"><button data-modal="cancel">取消</button><button class="primary-action" data-modal="add">建立倉庫</button></div>');
     setTimeout(() => $('newWarehouseName')?.focus(), 0);
@@ -787,7 +802,11 @@ export class WarehouseManager {
     const b = e.target.closest('button[data-modal]'); if (!b) return;
     const action = b.dataset.modal;
     if (action === 'cancel') this.closeModal();
-    else if (action === 'move') { const item = this.byId.get(b.dataset.id); if (item) this.moveItem(item, $('moveTarget').value); }
+    else if (action === 'move') {
+      // 移動資產會改動倉庫狀態 → 線上版（唯讀）必須擋下
+      if (!(await this.ensureWritable('移動資產'))) return;
+      const item = this.byId.get(b.dataset.id); if (item) this.moveItem(item, $('moveTarget').value);
+    }
     else if (action === 'delete') {
       if (!(await this.ensureWritable('刪除素材'))) return;
       const item = this.byId.get(b.dataset.id); if (!item) return;
